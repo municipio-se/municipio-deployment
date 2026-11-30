@@ -19,7 +19,7 @@ define('S3_UPLOADS_KEY', 'minioadmin');
 define('S3_UPLOADS_SECRET', 'minioadmin');
 define('S3_UPLOADS_REGION', 'us-east-1');
 define('S3_UPLOADS_CUSTOM_ENDPOINT', 'http://minio:9000');
-define('S3_UPLOADS_BUCKET_URL', 'http://localhost:9000/municipio');
+define('S3_UPLOADS_BUCKET_URL', 'http://localhost:19000/municipio');
 
 /**
 * Set upload max file size. This may

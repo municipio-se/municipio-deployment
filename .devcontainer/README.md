@@ -24,13 +24,13 @@ This guide covers setting up a local WordPress site, cloning a remote site, and 
     composer devcontainer:reset
     ```
 
-5. Open [http://localhost:8080](http://localhost:8080) and sign in. The default administrator credentials are `superadmin` / `superadmin` unless overridden in `.devcontainer/.env`.
+5. Open [http://localhost:18080](http://localhost:18080) and sign in. The default administrator credentials are `superadmin` / `superadmin` unless overridden in `.devcontainer/.env`.
 
 VS Code shows a configuration status banner when you attach to the container. Run `.devcontainer/scripts/status.sh` to see it again.
 
 ### Xdebug
 
-Start the `Listen for Xdebug` configuration in VS Code before triggering a session. Web requests start a session when requested with `?XDEBUG_TRIGGER=1` (or with an `XDEBUG_TRIGGER=1` cookie). For example, open `http://localhost:8080/?XDEBUG_TRIGGER=1`. CLI sessions can be triggered with:
+Start the `Listen for Xdebug` configuration in VS Code before triggering a session. Web requests start a session when requested with `?XDEBUG_TRIGGER=1` (or with an `XDEBUG_TRIGGER=1` cookie). For example, open `http://localhost:18080/?XDEBUG_TRIGGER=1`. CLI sessions can be triggered with:
 
 ```bash
 XDEBUG_TRIGGER=1 wp post list --allow-root
@@ -50,13 +50,23 @@ On each container start, `CODESPACE_NAME` and `GITHUB_CODESPACES_PORT_FORWARDING
 
 | Service | Address | Purpose |
 | --- | --- | --- |
-| WordPress | [http://localhost:8080](http://localhost:8080) | Local site |
-| MariaDB | `localhost:8306` | WordPress database |
-| phpMyAdmin | [http://localhost:8090](http://localhost:8090) | Database administration |
-| Valkey | `localhost:6379` | Object cache |
-| Typesense | `localhost:8108` | Search service |
-| MinIO API | `localhost:9000` | S3-compatible object storage |
-| MinIO console | [http://localhost:9091](http://localhost:9091) | Object storage administration |
+| WordPress | [http://localhost:18080](http://localhost:18080) | Local site |
+| MariaDB | `localhost:18306` | WordPress database |
+| phpMyAdmin | [http://localhost:18090](http://localhost:18090) | Database administration |
+| Valkey | `redis:6379` (inside Docker) | Object cache |
+| Typesense | `localhost:18108` | Search service |
+| MinIO API | `localhost:19000` | S3-compatible object storage |
+| MinIO console | [http://localhost:19091](http://localhost:19091) | Object storage administration |
+
+For an existing installation, rebuild the dev container, then copy the updated configuration and migrate stored URLs without resetting the database:
+
+```bash
+cp .devcontainer/config/wp-config/{domain,upload}.php config/
+wp search-replace 'http://localhost:8080' 'http://localhost:18080' --all-tables-with-prefix --precise --allow-root
+wp search-replace 'http://localhost:9000/municipio' 'http://localhost:19000/municipio' --all-tables-with-prefix --precise --allow-root
+```
+
+Back up the database first. Existing clone mappings in `.devcontainer/sites.json` also need their target URLs updated.
 
 The MinIO development credentials are `minioadmin` / `minioadmin`. The `municipio` bucket is created automatically.
 
@@ -70,7 +80,7 @@ The dev environment intentionally differs from production in these ways:
 - Xdebug, Composer, Node.js, WP-CLI, the GitHub CLI and Docker are added as dev container features.
 - The source is bind-mounted rather than built into the image, and WordPress configuration comes from `config-example/` and `.devcontainer/config/wp-config/` instead of `WP_CONF_*` variables.
 
-The shared vhost rules redirect page URLs without a trailing slash to `https://`, as in production. On `http://localhost:8080`, include the trailing slash (for example `/somesite/`, not `/somesite`), or the redirect lands on an `https://` URL that the dev server does not serve.
+The shared vhost rules redirect page URLs without a trailing slash to `https://`, as in production. On `http://localhost:18080`, include the trailing slash (for example `/somesite/`, not `/somesite`), or the redirect lands on an `https://` URL that the dev server does not serve.
 
 ## Local Site Setup
 
@@ -92,7 +102,7 @@ Use this workflow after setting up the local site. You need access to the remote
     cp .devcontainer/sites.example.json .devcontainer/sites.json
     ```
 
-2. Edit `.devcontainer/sites.json`. Each entry in `mappings` pairs a remote `source_url` with a local `target` (the example uses `http://localhost:8080/somesite`). Set `username_env` and `application_password_env` to the *names* of environment variables holding the remote username and application password, not the credentials themselves. Set `keep_remote_media_urls` to `true` to reference remote media instead of copying it.
+2. Edit `.devcontainer/sites.json`. Each entry in `mappings` pairs a remote `source_url` with a local `target` (the example uses `http://localhost:18080/somesite`). Set `username_env` and `application_password_env` to the *names* of environment variables holding the remote username and application password, not the credentials themselves. Set `keep_remote_media_urls` to `true` to reference remote media instead of copying it.
 
 3. Export those variables in the terminal running Composer. The example expects `MUNICIPIO_CLONE_USERNAME` and `MUNICIPIO_CLONE_APPLICATION_PASSWORD`. Then run:
 

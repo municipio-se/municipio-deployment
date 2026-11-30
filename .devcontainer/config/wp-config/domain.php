@@ -15,6 +15,6 @@ if (!function_exists('municipio_get_site_url')) {
             }
         }
 
-        return 'http://localhost:8080';
+        return 'http://localhost:18080';
     }
 }
