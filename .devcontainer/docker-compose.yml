@@ -31,7 +31,7 @@ services:
       createbuckets:
         condition: service_completed_successfully
     ports:
-      - 18080:80
+      - 8080:80
     volumes:
       - ..:/var/www/vhosts/localhost/html
       - ${HOME}/.ssh:/home/vscode/.ssh:ro
@@ -54,7 +54,7 @@ services:
     volumes:
       - mariadb-data:/var/lib/mysql
     ports:
-      - 18306:3306
+      - 8306:3306
     environment:
       MYSQL_ROOT_PASSWORD: mariadb
       MYSQL_DATABASE: mariadb
@@ -70,7 +70,7 @@ services:
     image: phpmyadmin:latest
     restart: always
     ports:
-      - 18090:80
+      - 8090:80
     environment:
       PMA_HOST: db
       MYSQL_ROOT_PASSWORD: mariadb
@@ -79,7 +79,7 @@ services:
     image: typesense/typesense:30.2
     restart: always
     ports:
-      - 18108:8108
+      - 8108:8108
     volumes:
       - typesense-data:/data
     command: '--data-dir /data --api-key=xyz --enable-cors'
@@ -98,8 +98,8 @@ services:
       MINIO_ROOT_USER: minioadmin
       MINIO_ROOT_PASSWORD: minioadmin
     ports:
-      - "19000:9000"
-      - "19091:9091"
+      - "9000:9000"
+      - "9091:9091"
     volumes:
       - minio-data:/data
     healthcheck:
