@@ -93,7 +93,6 @@
     "helsingborg-stad/wp-search-statistics": "1.0.8",
     "helsingborg-stad/wpmu-acf-fatal-error-when-used-too-early": "0.2.0",
     "helsingborg-stad/wpmu-acf-google-maps-key": "1.0.1",
-    "helsingborg-stad/wpmu-allow-sentry-agent": "0.1.2",
     "helsingborg-stad/wpmu-correct-file-paths": "1.2.2",
     "helsingborg-stad/wpmu-disable-media-delete": "0.2.2",
     "helsingborg-stad/wpmu-focus-point": "0.2.6",
@@ -110,7 +109,6 @@
     "municipio-se/modularity-noticeboard": "1.1.0",
     "roots/wordpress-core-installer": "v4.0.0",
     "roots/wordpress-no-content": "7.1.5",
-    "sentry/sentry-agent": "1.0.0",
     "wp-plugin/autodescription": "5.2.3",
     "wp-plugin/cookies-and-content-security-policy": "2.42",
     "wp-plugin/fakerpress": "0.10.3",
@@ -131,7 +129,6 @@
     "wp-plugin/wordpress-importer": "0.9.7",
     "wp-plugin/wp-multi-network": "3.2.0",
     "wp-plugin/wp-nested-pages": "3.3.6",
-    "wp-plugin/wp-sentry-integration": "8.12.0",
     "wpengine/advanced-custom-fields-pro": "6.8.12"
   },
   "extra": {
