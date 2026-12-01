@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "3aeeb4ed2a9952c2fe1abf01d0ea8a05",
+    "content-hash": "e6121829e4dafcf15f4a07f8ab33731e",
     "packages": [
         {
             "name": "adbario/php-dot-notation",
@@ -3744,16 +3744,16 @@
         },
         {
             "name": "helsingborg-stad/municipio",
-            "version": "7.98.2",
+            "version": "7.98.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/Municipio.git",
-                "reference": "271ead00a938bd3be14e2f1c7e21c331c4f4ab5e"
+                "reference": "7e6a1ac688f75ae5faf59ac519af4e1974c23625"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/Municipio/zipball/271ead00a938bd3be14e2f1c7e21c331c4f4ab5e",
-                "reference": "271ead00a938bd3be14e2f1c7e21c331c4f4ab5e",
+                "url": "https://api.github.com/repos/helsingborg-stad/Municipio/zipball/7e6a1ac688f75ae5faf59ac519af4e1974c23625",
+                "reference": "7e6a1ac688f75ae5faf59ac519af4e1974c23625",
                 "shasum": ""
             },
             "require": {
@@ -3845,9 +3845,9 @@
             "description": "A bootstrap theme for creating municipality sites.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/Municipio/issues",
-                "source": "https://github.com/helsingborg-stad/Municipio/tree/7.98.2"
+                "source": "https://github.com/helsingborg-stad/Municipio/tree/7.98.4"
             },
-            "time": "2026-12-01T12:40:05+00:00"
+            "time": "2026-12-01T14:00:55+00:00"
         },
         {
             "name": "helsingborg-stad/municipio-clone",
@@ -4865,16 +4865,16 @@
         },
         {
             "name": "helsingborg-stad/wpmu-security",
-            "version": "1.12.3",
+            "version": "1.12.13",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/wpmu-security.git",
-                "reference": "3b6be42ebada6352c1bcbbba4b5977b269f5c0d0"
+                "reference": "2fb2509c7567f5d9ec561365dfae62443f4b3981"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/wpmu-security/zipball/3b6be42ebada6352c1bcbbba4b5977b269f5c0d0",
-                "reference": "3b6be42ebada6352c1bcbbba4b5977b269f5c0d0",
+                "url": "https://api.github.com/repos/helsingborg-stad/wpmu-security/zipball/2fb2509c7567f5d9ec561365dfae62443f4b3981",
+                "reference": "2fb2509c7567f5d9ec561365dfae62443f4b3981",
                 "shasum": ""
             },
             "require": {
@@ -4911,9 +4911,9 @@
             "description": "A WordPress MU Plugin for security enhancements",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/wpmu-security/issues",
-                "source": "https://github.com/helsingborg-stad/wpmu-security/tree/1.12.3"
+                "source": "https://github.com/helsingborg-stad/wpmu-security/tree/1.12.13"
             },
-            "time": "2026-12-01T09:11:41+00:00"
+            "time": "2026-12-01T14:23:34+00:00"
         },
         {
             "name": "helsingborg-stad/wpservice",
