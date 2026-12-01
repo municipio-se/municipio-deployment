@@ -95,6 +95,7 @@
     "helsingborg-stad/wpmu-acf-google-maps-key": "1.0.1",
     "helsingborg-stad/wpmu-allow-sentry-agent": "0.1.2",
     "helsingborg-stad/wpmu-correct-file-paths": "1.2.2",
+    "helsingborg-stad/wpmu-disable-media-delete": "0.2.2",
     "helsingborg-stad/wpmu-focus-point": "0.2.6",
     "helsingborg-stad/wpmu-invalidate-login-pagecache": "1.1.1",
     "helsingborg-stad/wpmu-litespeed-common-settings": "2.0.2",

@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "a8ad4007cf282159e88e79eb09f8a597",
+    "content-hash": "9467db453d152bbd6a1058889a8f9d08",
     "packages": [
         {
             "name": "adbario/php-dot-notation",
@@ -268,16 +268,16 @@
         },
         {
             "name": "aws/aws-sdk-php",
-            "version": "3.409.1",
+            "version": "3.410.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/aws/aws-sdk-php.git",
-                "reference": "ddc528aa4c2d82a41eeaac106fa15291aa2a1666"
+                "reference": "ce81f471ccab17772531048c4531c3a8ab2e196b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/ddc528aa4c2d82a41eeaac106fa15291aa2a1666",
-                "reference": "ddc528aa4c2d82a41eeaac106fa15291aa2a1666",
+                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/ce81f471ccab17772531048c4531c3a8ab2e196b",
+                "reference": "ce81f471ccab17772531048c4531c3a8ab2e196b",
                 "shasum": ""
             },
             "require": {
@@ -359,10 +359,10 @@
             "support": {
                 "forum": "https://github.com/aws/aws-sdk-php/discussions",
                 "issues": "https://github.com/aws/aws-sdk-php/issues",
-                "source": "https://github.com/aws/aws-sdk-php/tree/3.409.1"
+                "source": "https://github.com/aws/aws-sdk-php/tree/3.410.0"
             },
-            "time": "2026-11-30T06:18:38+00:00",
-            "published-time": "2026-11-30T06:26:48+00:00"
+            "time": "2026-12-01T02:21:37+00:00",
+            "published-time": "2026-12-01T02:29:27+00:00"
         },
         {
             "name": "brick/math",
@@ -4661,6 +4661,51 @@
             "published-time": "2026-01-23T12:20:38+00:00"
         },
         {
+            "name": "helsingborg-stad/wpmu-disable-media-delete",
+            "version": "0.2.2",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/helsingborg-stad/wpmu-disable-media-delete.git",
+                "reference": "c95142b81ece2950e931ea112202c7573e585d2e"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/helsingborg-stad/wpmu-disable-media-delete/zipball/c95142b81ece2950e931ea112202c7573e585d2e",
+                "reference": "c95142b81ece2950e931ea112202c7573e585d2e",
+                "shasum": ""
+            },
+            "require": {
+                "helsingborg-stad/wpservice": "^2.0"
+            },
+            "require-dev": {
+                "carthage-software/mago": "^1.6",
+                "phpunit/phpunit": "^11.5"
+            },
+            "type": "wordpress-muplugin",
+            "autoload": {
+                "psr-4": {
+                    "WpmuDisableMediaDelete\\": "source/php/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Thor Brink @ Helsingborg Stad",
+                    "email": "thor.brink@helsingborg.se"
+                }
+            ],
+            "description": "Disable media delete by config. Typically useful in staging environments using same media files as production.",
+            "support": {
+                "issues": "https://github.com/helsingborg-stad/wpmu-disable-media-delete/issues",
+                "source": "https://github.com/helsingborg-stad/wpmu-disable-media-delete/tree/0.2.2"
+            },
+            "time": "2026-12-01T09:51:46+00:00",
+            "published-time": "2026-12-01T09:51:52+00:00"
+        },
+        {
             "name": "helsingborg-stad/wpmu-focus-point",
             "version": "0.2.6",
             "source": {
@@ -5893,12 +5938,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/advanced-custom-fields-table-field.git",
-                "reference": "1807a23c4baca0c147529b23f8a4223633369be2"
+                "reference": "2bc9f91107e735c80c8948008cb2a5e7fac18dc4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/advanced-custom-fields-table-field/zipball/1807a23c4baca0c147529b23f8a4223633369be2",
-                "reference": "1807a23c4baca0c147529b23f8a4223633369be2",
+                "url": "https://api.github.com/repos/helsingborg-stad/advanced-custom-fields-table-field/zipball/2bc9f91107e735c80c8948008cb2a5e7fac18dc4",
+                "reference": "2bc9f91107e735c80c8948008cb2a5e7fac18dc4",
                 "shasum": ""
             },
             "default-branch": true,
@@ -5917,8 +5962,8 @@
             "support": {
                 "source": "https://github.com/helsingborg-stad/advanced-custom-fields-table-field/tree/master"
             },
-            "time": "2023-10-18T14:34:10+00:00",
-            "published-time": "2025-08-19T16:12:08+00:00"
+            "time": "2026-11-30T14:45:20+00:00",
+            "published-time": "2026-11-30T14:45:26+00:00"
         },
         {
             "name": "justinrainbow/json-schema",
