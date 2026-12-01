@@ -1,5 +1,5 @@
 ---
-model: 'GPT-5.6 Terra',
+model: 'GPT-6.1 Terra',
 agent: 'agent',
 tools: ['edit', 'search', 'runCommands', 'changes', 'fetch', 'githubRepo']
 description: 'Prompt template for generating release logs based on composer.json changes.'
