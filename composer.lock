@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "276392512496a35e921a0cf428c8e5e0",
+    "content-hash": "9a3095472deb468feeb8f0a10c2d107e",
     "packages": [
         {
             "name": "adbario/php-dot-notation",
@@ -4623,16 +4623,16 @@
         },
         {
             "name": "helsingborg-stad/wpmu-disable-media-delete",
-            "version": "0.2.2",
+            "version": "0.2.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/wpmu-disable-media-delete.git",
-                "reference": "c95142b81ece2950e931ea112202c7573e585d2e"
+                "reference": "f1992b950d7f73c4cf07bd3897bfe5b5cda8c755"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/wpmu-disable-media-delete/zipball/c95142b81ece2950e931ea112202c7573e585d2e",
-                "reference": "c95142b81ece2950e931ea112202c7573e585d2e",
+                "url": "https://api.github.com/repos/helsingborg-stad/wpmu-disable-media-delete/zipball/f1992b950d7f73c4cf07bd3897bfe5b5cda8c755",
+                "reference": "f1992b950d7f73c4cf07bd3897bfe5b5cda8c755",
                 "shasum": ""
             },
             "require": {
@@ -4661,10 +4661,10 @@
             "description": "Disable media delete by config. Typically useful in staging environments using same media files as production.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/wpmu-disable-media-delete/issues",
-                "source": "https://github.com/helsingborg-stad/wpmu-disable-media-delete/tree/0.2.2"
+                "source": "https://github.com/helsingborg-stad/wpmu-disable-media-delete/tree/0.2.3"
             },
-            "time": "2026-12-01T09:51:46+00:00",
-            "published-time": "2026-12-01T09:51:52+00:00"
+            "time": "2026-12-01T10:03:58+00:00",
+            "published-time": "2026-12-01T10:04:04+00:00"
         },
         {
             "name": "helsingborg-stad/wpmu-focus-point",
