@@ -8,9 +8,34 @@ Acquire::http::Timeout "30";
 Acquire::https::Timeout "30";
 APT
 
+# GitHub's hosted runners can time out connecting to the default Ubuntu
+# archive. Prefer its Azure mirror and use HTTPS for the security archive.
+ubuntu_sources=/etc/apt/sources.list.d/ubuntu.sources
+grep -q '^URIs: http://archive.ubuntu.com/ubuntu/$' "$ubuntu_sources"
+grep -q '^URIs: http://security.ubuntu.com/ubuntu/$' "$ubuntu_sources"
+sed -i \
+  -e 's|^URIs: http://archive.ubuntu.com/ubuntu/$|URIs: https://azure.archive.ubuntu.com/ubuntu/|' \
+  -e 's|^URIs: http://security.ubuntu.com/ubuntu/$|URIs: https://security.ubuntu.com/ubuntu/|' \
+  "$ubuntu_sources"
+
+update_packages() {
+  if apt-get -o APT::Update::Error-Mode=any update; then
+    return
+  fi
+
+  if grep -q '^URIs: https://azure.archive.ubuntu.com/ubuntu/$' "$ubuntu_sources"; then
+    echo "Package index update failed; retrying with the official Ubuntu archive." >&2
+    sed -i 's|^URIs: https://azure.archive.ubuntu.com/ubuntu/$|URIs: https://archive.ubuntu.com/ubuntu/|' "$ubuntu_sources"
+    apt-get -o APT::Update::Error-Mode=any update
+  else
+    echo "Package index update failed with the official Ubuntu archive." >&2
+    return 1
+  fi
+}
+
 # The vendor image already includes OLS, lsphp, curl, cron, tzdata, and the
 # PHP extensions Municipio needs other than Tidy and Tideways.
-apt-get update
+update_packages
 apt-get install -y --no-install-recommends python3 less zip "$PHP_VERSION-tidy"
 
 # Pin the repository key and scope it to the Tideways repository.
@@ -20,7 +45,7 @@ curl -fsSL --retry 3 --connect-timeout 30 \
 echo "$TIDEWAYS_KEY_SHA256  /usr/share/keyrings/tideways.asc" | sha256sum -c -
 echo 'deb [signed-by=/usr/share/keyrings/tideways.asc] https://packages.tideways.com/apt-packages-main any-version main' \
   > /etc/apt/sources.list.d/tideways.list
-apt-get update
+update_packages
 apt-get install -y --no-install-recommends tideways-php
 
 # Resolve the lsphp ini path (the PHP minor-version subdir is glob-expanded).
