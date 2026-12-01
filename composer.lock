@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "fe21d0fe898c7684d86aa97ea08b058c",
+    "content-hash": "3aeeb4ed2a9952c2fe1abf01d0ea8a05",
     "packages": [
         {
             "name": "adbario/php-dot-notation",
@@ -3744,16 +3744,16 @@
         },
         {
             "name": "helsingborg-stad/municipio",
-            "version": "7.97.2",
+            "version": "7.98.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/Municipio.git",
-                "reference": "e8339ee9b835baa671c480a21b2fa034c746497f"
+                "reference": "271ead00a938bd3be14e2f1c7e21c331c4f4ab5e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/Municipio/zipball/e8339ee9b835baa671c480a21b2fa034c746497f",
-                "reference": "e8339ee9b835baa671c480a21b2fa034c746497f",
+                "url": "https://api.github.com/repos/helsingborg-stad/Municipio/zipball/271ead00a938bd3be14e2f1c7e21c331c4f4ab5e",
+                "reference": "271ead00a938bd3be14e2f1c7e21c331c4f4ab5e",
                 "shasum": ""
             },
             "require": {
@@ -3845,9 +3845,9 @@
             "description": "A bootstrap theme for creating municipality sites.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/Municipio/issues",
-                "source": "https://github.com/helsingborg-stad/Municipio/tree/7.97.2"
+                "source": "https://github.com/helsingborg-stad/Municipio/tree/7.98.2"
             },
-            "time": "2026-12-01T10:18:14+00:00"
+            "time": "2026-12-01T12:40:05+00:00"
         },
         {
             "name": "helsingborg-stad/municipio-clone",
