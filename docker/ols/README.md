@@ -32,6 +32,11 @@ A healthy empty OLS layer answers `404` with `Server: LiteSpeed` on port 80. The
 
 The pinned base image currently provides OpenLiteSpeed 1.9.4 and lsphp83 on Ubuntu 26.04 for both amd64 and arm64. To update either, select and verify a new vendor tag and multi-architecture digest in the Dockerfile.
 
+Package installation uses the Ubuntu Azure archive mirror and the official
+security archive over HTTPS. If an index update fails, it retries using the
+official Ubuntu archive; incomplete index updates fail the build rather than
+continuing with stale package lists.
+
 The OpenLiteSpeed WebAdmin listener is disabled on every start, including when
 using an existing server config volume. The upstream image advertises port 7080
 in its inherited image metadata, but Municipio does not listen on that port.
