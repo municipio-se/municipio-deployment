@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "e6121829e4dafcf15f4a07f8ab33731e",
+    "content-hash": "984aa1b67a8ee46405b26765bac95a84",
     "packages": [
         {
             "name": "adbario/php-dot-notation",
@@ -264,16 +264,16 @@
         },
         {
             "name": "aws/aws-sdk-php",
-            "version": "3.410.0",
+            "version": "3.411.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/aws/aws-sdk-php.git",
-                "reference": "ce81f471ccab17772531048c4531c3a8ab2e196b"
+                "reference": "7da2589f6e396740dd6528110f8bced4e6db4707"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/ce81f471ccab17772531048c4531c3a8ab2e196b",
-                "reference": "ce81f471ccab17772531048c4531c3a8ab2e196b",
+                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/7da2589f6e396740dd6528110f8bced4e6db4707",
+                "reference": "7da2589f6e396740dd6528110f8bced4e6db4707",
                 "shasum": ""
             },
             "require": {
@@ -355,9 +355,9 @@
             "support": {
                 "forum": "https://github.com/aws/aws-sdk-php/discussions",
                 "issues": "https://github.com/aws/aws-sdk-php/issues",
-                "source": "https://github.com/aws/aws-sdk-php/tree/3.410.0"
+                "source": "https://github.com/aws/aws-sdk-php/tree/3.411.0"
             },
-            "time": "2026-12-01T02:21:37+00:00"
+            "time": "2026-12-01T15:20:45+00:00"
         },
         {
             "name": "brick/math",
@@ -1351,16 +1351,16 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "8.6.0",
+            "version": "8.6.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "ba6574fd975ab16f87dc356729a36777c03851e8"
+                "reference": "d55f64afcb060d98a911f6c078e87059092f2aea"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/ba6574fd975ab16f87dc356729a36777c03851e8",
-                "reference": "ba6574fd975ab16f87dc356729a36777c03851e8",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/d55f64afcb060d98a911f6c078e87059092f2aea",
+                "reference": "d55f64afcb060d98a911f6c078e87059092f2aea",
                 "shasum": ""
             },
             "require": {
@@ -1458,7 +1458,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/8.6.0"
+                "source": "https://github.com/guzzle/guzzle/tree/8.6.2"
             },
             "funding": [
                 {
@@ -1474,7 +1474,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-22T16:48:13+00:00"
+            "time": "2026-12-01T23:28:28+00:00"
         },
         {
             "name": "guzzlehttp/promises",
@@ -3744,16 +3744,16 @@
         },
         {
             "name": "helsingborg-stad/municipio",
-            "version": "7.98.4",
+            "version": "7.100.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/Municipio.git",
-                "reference": "7e6a1ac688f75ae5faf59ac519af4e1974c23625"
+                "reference": "d90a65c713aa1d92bca33b5c748c993decda83e1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/Municipio/zipball/7e6a1ac688f75ae5faf59ac519af4e1974c23625",
-                "reference": "7e6a1ac688f75ae5faf59ac519af4e1974c23625",
+                "url": "https://api.github.com/repos/helsingborg-stad/Municipio/zipball/d90a65c713aa1d92bca33b5c748c993decda83e1",
+                "reference": "d90a65c713aa1d92bca33b5c748c993decda83e1",
                 "shasum": ""
             },
             "require": {
@@ -3769,7 +3769,7 @@
                 "helsingborg-stad/acf-select-image-field": "1.6.2",
                 "helsingborg-stad/acfservice": "^1.0.0",
                 "helsingborg-stad/schema-library": "1.0.0",
-                "helsingborg-stad/styleguide": "3.52.8",
+                "helsingborg-stad/styleguide": "3.53.0",
                 "helsingborg-stad/wpservice": "^2.0",
                 "helsingborg-stad/wputilservice": "0.3.5",
                 "jeradin/acf-dynamic-table-field": "dev-master",
@@ -3845,9 +3845,9 @@
             "description": "A bootstrap theme for creating municipality sites.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/Municipio/issues",
-                "source": "https://github.com/helsingborg-stad/Municipio/tree/7.98.4"
+                "source": "https://github.com/helsingborg-stad/Municipio/tree/7.100.7"
             },
-            "time": "2026-12-01T14:00:55+00:00"
+            "time": "2026-12-02T09:53:22+00:00"
         },
         {
             "name": "helsingborg-stad/municipio-clone",
@@ -4139,16 +4139,16 @@
         },
         {
             "name": "helsingborg-stad/styleguide",
-            "version": "3.52.8",
+            "version": "3.53.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/styleguide.git",
-                "reference": "61df011bfd7fa3efd95f9c1f77bbbdc4d4304817"
+                "reference": "eea41154b4a1b149a6f5b02581675be23c5691f2"
             },
             "dist": {
                 "type": "zip",
                 "url": "https://github.com/helsingborg-stad/styleguide/releases/download/%prettyVersion%/styleguide-%prettyVersion%.zip",
-                "reference": "61df011bfd7fa3efd95f9c1f77bbbdc4d4304817"
+                "reference": "eea41154b4a1b149a6f5b02581675be23c5691f2"
             },
             "require": {
                 "erusev/parsedown": "^1.7",
@@ -4211,9 +4211,9 @@
             ],
             "support": {
                 "issues": "https://github.com/helsingborg-stad/styleguide/issues",
-                "source": "https://github.com/helsingborg-stad/styleguide/tree/3.52.8"
+                "source": "https://github.com/helsingborg-stad/styleguide/tree/3.53.0"
             },
-            "time": "2026-11-27T09:36:16+00:00"
+            "time": "2026-12-02T08:05:59+00:00"
         },
         {
             "name": "helsingborg-stad/visit-custom-posttypes-taxonomies",
