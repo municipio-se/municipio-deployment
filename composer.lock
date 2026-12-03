@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "064a157d5a93c118e9fb0227a7e03dc4",
+    "content-hash": "0e100fc56565575c06256dba29e10926",
     "packages": [
         {
             "name": "adbario/php-dot-notation",
@@ -268,16 +268,16 @@
         },
         {
             "name": "aws/aws-sdk-php",
-            "version": "3.411.0",
+            "version": "3.411.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/aws/aws-sdk-php.git",
-                "reference": "7da2589f6e396740dd6528110f8bced4e6db4707"
+                "reference": "78e62e72b3863f6fde996d63a21c6c8aa3e405ba"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/7da2589f6e396740dd6528110f8bced4e6db4707",
-                "reference": "7da2589f6e396740dd6528110f8bced4e6db4707",
+                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/78e62e72b3863f6fde996d63a21c6c8aa3e405ba",
+                "reference": "78e62e72b3863f6fde996d63a21c6c8aa3e405ba",
                 "shasum": ""
             },
             "require": {
@@ -359,10 +359,10 @@
             "support": {
                 "forum": "https://github.com/aws/aws-sdk-php/discussions",
                 "issues": "https://github.com/aws/aws-sdk-php/issues",
-                "source": "https://github.com/aws/aws-sdk-php/tree/3.411.0"
+                "source": "https://github.com/aws/aws-sdk-php/tree/3.411.1"
             },
-            "time": "2026-12-01T15:20:45+00:00",
-            "published-time": "2026-12-01T15:28:07+00:00"
+            "time": "2026-12-02T16:21:07+00:00",
+            "published-time": "2026-12-02T16:28:45+00:00"
         },
         {
             "name": "brick/math",
@@ -2322,16 +2322,16 @@
         },
         {
             "name": "helsingborg-stad/broken-link-detector",
-            "version": "4.2.32",
+            "version": "4.2.34",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/broken-link-detector.git",
-                "reference": "6658c7509d992e5e3c0b4ea477911b03a07b06c9"
+                "reference": "a8f289bbb198b1960c3d279847b16b0352260102"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/broken-link-detector/zipball/6658c7509d992e5e3c0b4ea477911b03a07b06c9",
-                "reference": "6658c7509d992e5e3c0b4ea477911b03a07b06c9",
+                "url": "https://api.github.com/repos/helsingborg-stad/broken-link-detector/zipball/a8f289bbb198b1960c3d279847b16b0352260102",
+                "reference": "a8f289bbb198b1960c3d279847b16b0352260102",
                 "shasum": ""
             },
             "require": {
@@ -2384,23 +2384,23 @@
             "description": "Detects broken links",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/broken-link-detector/issues",
-                "source": "https://github.com/helsingborg-stad/broken-link-detector/tree/4.2.32"
+                "source": "https://github.com/helsingborg-stad/broken-link-detector/tree/4.2.34"
             },
-            "time": "2026-09-09T12:51:14+00:00",
-            "published-time": "2026-09-09T12:51:19+00:00"
+            "time": "2026-12-03T06:20:15+00:00",
+            "published-time": "2026-12-03T06:20:21+00:00"
         },
         {
             "name": "helsingborg-stad/component-library",
-            "version": "5.49.0",
+            "version": "5.50.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/component-library.git",
-                "reference": "1695346257064965c28228991c1eabb9be68788d"
+                "reference": "d8851441867d12a534b6d754f81494f19926d7de"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/component-library/zipball/1695346257064965c28228991c1eabb9be68788d",
-                "reference": "1695346257064965c28228991c1eabb9be68788d",
+                "url": "https://api.github.com/repos/helsingborg-stad/component-library/zipball/d8851441867d12a534b6d754f81494f19926d7de",
+                "reference": "d8851441867d12a534b6d754f81494f19926d7de",
                 "shasum": ""
             },
             "require": {
@@ -2433,10 +2433,10 @@
             "description": "A library of components for use in WordPress",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/component-library/issues",
-                "source": "https://github.com/helsingborg-stad/component-library/tree/5.49.0"
+                "source": "https://github.com/helsingborg-stad/component-library/tree/5.50.1"
             },
-            "time": "2026-11-27T07:31:53+00:00",
-            "published-time": "2026-11-27T07:32:02+00:00"
+            "time": "2026-12-03T06:12:27+00:00",
+            "published-time": "2026-12-03T06:12:36+00:00"
         },
         {
             "name": "helsingborg-stad/coordinate-transformation-library",
@@ -2537,16 +2537,16 @@
         },
         {
             "name": "helsingborg-stad/customer-feedback",
-            "version": "4.2.14",
+            "version": "4.2.16",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/Customer-feedback.git",
-                "reference": "c425ce2b161983a10548ad468b379d6a586eb87b"
+                "reference": "e00109805861bdfca24a47c063577ec1a30581a6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/Customer-feedback/zipball/c425ce2b161983a10548ad468b379d6a586eb87b",
-                "reference": "c425ce2b161983a10548ad468b379d6a586eb87b",
+                "url": "https://api.github.com/repos/helsingborg-stad/Customer-feedback/zipball/e00109805861bdfca24a47c063577ec1a30581a6",
+                "reference": "e00109805861bdfca24a47c063577ec1a30581a6",
                 "shasum": ""
             },
             "require": {
@@ -2581,10 +2581,10 @@
             "description": "This WordPress plugin adds a feedback form to the end of every page (or any other activated post type).",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/Customer-feedback/issues",
-                "source": "https://github.com/helsingborg-stad/Customer-feedback/tree/4.2.14"
+                "source": "https://github.com/helsingborg-stad/Customer-feedback/tree/4.2.16"
             },
-            "time": "2026-11-20T15:12:35+00:00",
-            "published-time": "2026-11-20T15:12:40+00:00"
+            "time": "2026-12-03T06:19:32+00:00",
+            "published-time": "2026-12-03T06:19:38+00:00"
         },
         {
             "name": "helsingborg-stad/force-ssl",
@@ -3808,16 +3808,16 @@
         },
         {
             "name": "helsingborg-stad/municipio",
-            "version": "7.100.19",
+            "version": "7.100.21",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/Municipio.git",
-                "reference": "e4b82f36bbdcb9fb8a20bf6d29630c53f191ed19"
+                "reference": "98e40fb84a9de55d79a9b2178403d02d0972e2a2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/Municipio/zipball/e4b82f36bbdcb9fb8a20bf6d29630c53f191ed19",
-                "reference": "e4b82f36bbdcb9fb8a20bf6d29630c53f191ed19",
+                "url": "https://api.github.com/repos/helsingborg-stad/Municipio/zipball/98e40fb84a9de55d79a9b2178403d02d0972e2a2",
+                "reference": "98e40fb84a9de55d79a9b2178403d02d0972e2a2",
                 "shasum": ""
             },
             "require": {
@@ -3833,7 +3833,7 @@
                 "helsingborg-stad/acf-select-image-field": "1.6.2",
                 "helsingborg-stad/acfservice": "^1.0.0",
                 "helsingborg-stad/schema-library": "1.0.0",
-                "helsingborg-stad/styleguide": "3.53.0",
+                "helsingborg-stad/styleguide": "3.53.1",
                 "helsingborg-stad/wpservice": "^2.0",
                 "helsingborg-stad/wputilservice": "0.3.5",
                 "jeradin/acf-dynamic-table-field": "dev-master",
@@ -3909,10 +3909,10 @@
             "description": "A bootstrap theme for creating municipality sites.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/Municipio/issues",
-                "source": "https://github.com/helsingborg-stad/Municipio/tree/7.100.19"
+                "source": "https://github.com/helsingborg-stad/Municipio/tree/7.100.21"
             },
-            "time": "2026-12-02T13:22:48+00:00",
-            "published-time": "2026-12-02T13:23:09+00:00"
+            "time": "2026-12-03T06:39:23+00:00",
+            "published-time": "2026-12-03T06:39:40+00:00"
         },
         {
             "name": "helsingborg-stad/municipio-clone",
@@ -4211,20 +4211,20 @@
         },
         {
             "name": "helsingborg-stad/styleguide",
-            "version": "3.53.0",
+            "version": "3.53.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/styleguide.git",
-                "reference": "eea41154b4a1b149a6f5b02581675be23c5691f2"
+                "reference": "c4e6c45a5a60451b9228feb87fe3acfb76b39670"
             },
             "dist": {
                 "type": "zip",
                 "url": "https://github.com/helsingborg-stad/styleguide/releases/download/%prettyVersion%/styleguide-%prettyVersion%.zip",
-                "reference": "eea41154b4a1b149a6f5b02581675be23c5691f2"
+                "reference": "c4e6c45a5a60451b9228feb87fe3acfb76b39670"
             },
             "require": {
                 "erusev/parsedown": "^1.7",
-                "helsingborg-stad/component-library": "5.49.0",
+                "helsingborg-stad/component-library": "5.50.1",
                 "php": "^8.2",
                 "ramsey/uuid": "4.10.0"
             },
@@ -4283,10 +4283,10 @@
             ],
             "support": {
                 "issues": "https://github.com/helsingborg-stad/styleguide/issues",
-                "source": "https://github.com/helsingborg-stad/styleguide/tree/3.53.0"
+                "source": "https://github.com/helsingborg-stad/styleguide/tree/3.53.1"
             },
-            "time": "2026-12-02T08:05:59+00:00",
-            "published-time": "2026-12-02T08:09:07+00:00"
+            "time": "2026-12-03T06:29:32+00:00",
+            "published-time": "2026-12-03T06:32:37+00:00"
         },
         {
             "name": "helsingborg-stad/visit-custom-posttypes-taxonomies",
