@@ -127,7 +127,7 @@
     "wp-plugin/varnish-http-purge": "5.13.0",
     "wp-plugin/worddown": "1.2.5",
     "wp-plugin/wordpress-importer": "0.9.7",
-    "wp-plugin/wp-multi-network": "3.2.0",
+    "wp-plugin/wp-multi-network": "3.2.1",
     "wp-plugin/wp-nested-pages": "3.4.0",
     "wpengine/advanced-custom-fields-pro": "6.8.12"
   },

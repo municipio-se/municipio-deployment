@@ -86,6 +86,38 @@ RUN --mount=type=secret,id=acf_pro_key,required=true \
     rm -rf .git config-example docker && \
     chmod -R 755 .
 
+# Translations. Kept in its own layer so changes here do not rebuild the
+# Composer/npm layer above. Neither step needs a database or a WP install.
+#
+# 1. WordPress core language packs from wordpress.org, matching the bundled
+#    core version. The packs already contain .l10n.php files.
+# 2. PHP translation files (.l10n.php) for bundled plugins, mu-plugins and
+#    themes that only ship .po/.mo. WordPress 6.5+ prefers .l10n.php.
+ARG WP_LOCALES="sv_SE"
+RUN <<EOT
+  set -eu
+  wp_version="$(php -r 'include "wp/wp-includes/version.php"; echo $wp_version;')"
+  translations="$(curl -fsSL "https://api.wordpress.org/translations/core/1.0/?version=${wp_version}")"
+  mkdir -p wp-content/languages
+  for locale in ${WP_LOCALES}; do
+    package="$(printf '%s' "$translations" | php -r '
+      $data = json_decode(stream_get_contents(STDIN), true);
+      foreach ($data["translations"] ?? [] as $t) {
+        if ($t["language"] === $argv[1]) { echo $t["package"]; exit(0); }
+      }
+      exit(1);' "$locale")" || { echo "No core language pack for ${locale} (WordPress ${wp_version})" >&2; exit 1; }
+    echo "Installing core language pack ${locale}: ${package}"
+    curl -fsSL -o /tmp/lang.zip "$package"
+    unzip -oq /tmp/lang.zip -d wp-content/languages
+    rm /tmp/lang.zip
+  done
+
+  find wp-content/plugins wp-content/mu-plugins wp-content/themes \
+       -name '*.po' -not -path '*/node_modules/*' -not -path '*/vendor/*' \
+       -printf '%h\n' | sort -u | \
+    xargs -r -n1 wp i18n make-php --allow-root
+EOT
+
 # --- Final image ----------------------------------------------------------------
 # Start from the ols stage above so build tools and package manager caches do
 # not become part of the deployed image.

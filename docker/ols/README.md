@@ -2,7 +2,7 @@
 
 This directory configures the OpenLiteSpeed + lsphp layer that the Municipio image runs on. It contains no application code. [`../Dockerfile`](../Dockerfile) starts from LiteSpeed's official OpenLiteSpeed image, adds Municipio-specific server configuration, and builds the application on top; the layers are built together into **one** image, and the configured OLS layer is not published on its own.
 
-The OLS and PHP base image is pinned by version and multi-architecture digest in [`../Dockerfile`](../Dockerfile). The stage adds only the PHP Tidy extension, Tideways, Python for Municipio's setup scripts, and Municipio's server/PHP configuration.
+The OLS and PHP base image is pinned by version and multi-architecture digest in [`../Dockerfile`](../Dockerfile). The stage adds the PHP Tidy extension, Tideways, Relay, Python for Municipio's setup scripts, and Municipio's server/PHP configuration.
 
 ## What is built where
 
@@ -31,6 +31,11 @@ docker build --secret id=acf_pro_key,env=ACF_PRO_KEY -f docker/Dockerfile -t mun
 A healthy empty OLS layer answers `404` with `Server: LiteSpeed` on port 80. The site is served from `/var/www/vhosts/localhost/html/`, with `.htaccess` rewrites enabled. The base image version and digest are pinned in the Dockerfile; `install-extensions.sh` adds only what Municipio needs beyond that image.
 
 The pinned base image currently provides OpenLiteSpeed 1.9.4 and lsphp83 on Ubuntu 26.04 for both amd64 and arm64. To update either, select and verify a new vendor tag and multi-architecture digest in the Dockerfile.
+
+Package installation uses the Ubuntu Azure archive mirror and the official
+security archive over HTTPS. If an index update fails, it retries using the
+official Ubuntu archive; incomplete index updates fail the build rather than
+continuing with stale package lists.
 
 The OpenLiteSpeed WebAdmin listener is disabled on every start, including when
 using an existing server config volume. The upstream image advertises port 7080
@@ -107,7 +112,28 @@ In Kubernetes, a multi-line value is easiest to manage as a Secret or ConfigMap 
 
 ## PHP extensions
 
-The image always loads the extensions Municipio needs: OPcache, cURL, Imagick, intl, MySQL, tidy and Tideways. The base image provides the common extensions; [`scripts/install-extensions.sh`](scripts/install-extensions.sh) adds Tidy and Tideways. There is no runtime toggle.
+The image always loads the extensions Municipio needs: OPcache, cURL, Imagick, intl, MySQL, Redis, tidy, Tideways and Relay. The base image provides the common extensions; [`scripts/install-extensions.sh`](scripts/install-extensions.sh) adds Tidy, Tideways and Relay. There is no runtime toggle.
+
+### Relay staging configuration
+
+Relay 0.62.0 is installed for lsphp 8.3 on amd64 and arm64. It is loaded with `relay.maxmemory = 0` by default, and the image does not select it as the Redis Object Cache client. PhpRedis remains available and the existing Redis/Valkey connection settings stay in effect.
+
+To try Relay in staging, add the following to the existing environment, merging the directives with any existing `PHP_INI_SETTINGS` rather than replacing them:
+
+```yaml
+environment:
+  WP_CONF_EXTRA_WP_REDIS_CLIENT: relay
+  PHP_INI_SETTINGS: |
+    relay.maxmemory=16M
+    relay.eviction_policy=lru
+    relay.environment=staging
+```
+
+Keep the current Valkey host, port, authentication and other connection settings. Restart the container after changing the environment. The drop-in's Relay connector supports a single endpoint, not its sharding or cluster configuration. Check the effective client and connection using the plugin's diagnostics, and test cache operations and reconnect behavior against an isolated staging backend.
+
+Relay's allocation is outside PHP's per-request `memory_limit`; account for it and any additional PHP processes when sizing the container. The automatic worker calculation reserves 512M for shared overhead but does not separately reserve Relay memory. Review worker count and headroom before enabling it. Check Relay's licensing and memory limits for the chosen allocation.
+
+To switch back, restore the previous `WP_CONF_EXTRA_WP_REDIS_CLIENT` value (or remove it if previously unset) and remove the Relay directives from `PHP_INI_SETTINGS` or set `relay.maxmemory=0`. Preserve any unrelated ini directives and the existing Valkey settings, then restart and verify the original client. No cache flush is required merely to change clients.
 
 ### Tideways
 

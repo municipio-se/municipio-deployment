@@ -8,9 +8,34 @@ Acquire::http::Timeout "30";
 Acquire::https::Timeout "30";
 APT
 
+# GitHub's hosted runners can time out connecting to the default Ubuntu
+# archive. Prefer its Azure mirror and use HTTPS for the security archive.
+ubuntu_sources=/etc/apt/sources.list.d/ubuntu.sources
+grep -q '^URIs: http://archive.ubuntu.com/ubuntu/$' "$ubuntu_sources"
+grep -q '^URIs: http://security.ubuntu.com/ubuntu/$' "$ubuntu_sources"
+sed -i \
+  -e 's|^URIs: http://archive.ubuntu.com/ubuntu/$|URIs: https://azure.archive.ubuntu.com/ubuntu/|' \
+  -e 's|^URIs: http://security.ubuntu.com/ubuntu/$|URIs: https://security.ubuntu.com/ubuntu/|' \
+  "$ubuntu_sources"
+
+update_packages() {
+  if apt-get -o APT::Update::Error-Mode=any update; then
+    return
+  fi
+
+  if grep -q '^URIs: https://azure.archive.ubuntu.com/ubuntu/$' "$ubuntu_sources"; then
+    echo "Package index update failed; retrying with the official Ubuntu archive." >&2
+    sed -i 's|^URIs: https://azure.archive.ubuntu.com/ubuntu/$|URIs: https://archive.ubuntu.com/ubuntu/|' "$ubuntu_sources"
+    apt-get -o APT::Update::Error-Mode=any update
+  else
+    echo "Package index update failed with the official Ubuntu archive." >&2
+    return 1
+  fi
+}
+
 # The vendor image already includes OLS, lsphp, curl, cron, tzdata, and the
 # PHP extensions Municipio needs other than Tidy and Tideways.
-apt-get update
+update_packages
 apt-get install -y --no-install-recommends python3 less zip "$PHP_VERSION-tidy"
 
 # Pin the repository key and scope it to the Tideways repository.
@@ -20,7 +45,7 @@ curl -fsSL --retry 3 --connect-timeout 30 \
 echo "$TIDEWAYS_KEY_SHA256  /usr/share/keyrings/tideways.asc" | sha256sum -c -
 echo 'deb [signed-by=/usr/share/keyrings/tideways.asc] https://packages.tideways.com/apt-packages-main any-version main' \
   > /etc/apt/sources.list.d/tideways.list
-apt-get update
+update_packages
 apt-get install -y --no-install-recommends tideways-php
 
 # Resolve the lsphp ini path (the PHP minor-version subdir is glob-expanded).
@@ -66,6 +91,40 @@ ln -sf "$tideways_extension" "$extension_dir/tideways.so"
 for ext in tidy tideways; do
   [ -f "$php_etc/mods-available/$ext.ini" ] || { echo "Missing $ext.ini in $php_etc/mods-available" >&2; exit 1; }
 done
+
+# Relay's packaged build bundles hiredis and Concurrency Kit. Pin both the
+# PHP 8.3 ABI and the archive checksum; fail rather than guess on a new base.
+readonly RELAY_VERSION=v0.62.0
+lsphp="$LS_FD/$PHP_VERSION/bin/lsphp"
+relay_tmp=$(mktemp -d)
+printf '%s\n' '<?php echo PHP_MAJOR_VERSION, ".", PHP_MINOR_VERSION, ":", PHP_ZTS;' > "$relay_tmp/version.php"
+[ "$("$lsphp" -q "$relay_tmp/version.php")" = '8.3:0' ] ||
+  { echo "Relay requires non-ZTS lsphp 8.3" >&2; exit 1; }
+case "$(dpkg --print-architecture)" in
+  amd64) relay_arch=x86-64; relay_sha256=70f7a3ccdf34227e995cc2a3c74f7f31dcf9311b8bed6dad5f3ca1c48c4f98d8 ;;
+  arm64) relay_arch=aarch64; relay_sha256=01a84e77608cd8828bc0a8703d1704026b347e2108049fb4688cf78899fbb87e ;;
+  *) echo "Unsupported Relay architecture" >&2; exit 1 ;;
+esac
+curl -fsSL --retry 3 --connect-timeout 30 \
+  "https://builds.r2.relay.so/$RELAY_VERSION/relay-$RELAY_VERSION-php8.3-debian-$relay_arch+libssl3.tar.gz" \
+  -o "$relay_tmp/relay.tar.gz"
+echo "$relay_sha256  $relay_tmp/relay.tar.gz" | sha256sum -c -
+tar -xzf "$relay_tmp/relay.tar.gz" --strip-components=1 -C "$relay_tmp"
+printf '%s\n' '<?php echo ini_get("extension_dir");' > "$relay_tmp/extension-dir.php"
+relay_extension_dir=$("$lsphp" -q "$relay_tmp/extension-dir.php")
+install -m 755 "$relay_tmp/relay-pkg.so" "$relay_extension_dir/relay.so"
+sed -i "s/00000000-0000-0000-0000-000000000000/$(cat /proc/sys/kernel/random/uuid)/g" "$relay_extension_dir/relay.so"
+ldd "$relay_extension_dir/relay.so" > "$relay_tmp/dependencies"
+if grep -q 'not found' "$relay_tmp/dependencies"; then
+  cat "$relay_tmp/dependencies" >&2
+  exit 1
+fi
+# The vendor image scans mods-available for lsphp. Load after serializers and
+# before 60-hbg-ini-settings.ini, so runtime overrides take precedence.
+printf 'extension = relay.so\nrelay.maxmemory = 0\n' > "$php_etc/mods-available/50-hbg-relay.ini"
+printf '%s\n' '<?php if (!extension_loaded("relay") || phpversion("relay") !== "0.62.0" || ini_get("relay.maxmemory") !== "0") exit(1);' > "$relay_tmp/check.php"
+"$lsphp" -q "$relay_tmp/check.php"
+rm -rf "$relay_tmp"
 
 # Cleanup
 apt-get clean
