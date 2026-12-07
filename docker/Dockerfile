@@ -3,17 +3,30 @@
 #
 #   docker build --secret id=acf_pro_key,env=ACF_PRO_KEY -f docker/Dockerfile -t municipio:local .
 #
+# PHP_VERSION selects the PHP minor version for both the server layer (lsphp)
+# and the builder. 8.3 is the production default; 8.4 and 8.5 are available for
+# testing, e.g. `--build-arg PHP_VERSION=8.4`. Each supported version has a
+# digest-pinned ols-php<version> alias stage below; any other value fails the
+# build. See docker/ols/README.md for adding a version.
+#
 # Stages:
 #   ols      OpenLiteSpeed + lsphp server layer; configuration lives in docker/ols/.
 #   node     Node.js binaries for the builder.
 #   builder  Builds Municipio with Composer and npm.
 #   runtime  The final image: the ols stage plus the built Municipio.
 
-# --- OpenLiteSpeed server layer (docker/ols/) -------------------------------
-ARG OLS_IMAGE=litespeedtech/openlitespeed:1.9.4-lsphp83@sha256:628ae67acd413213d28bfa553bd333e1bd2f655aad0919a2f000eb16103dda83
-FROM ${OLS_IMAGE} AS ols
+ARG PHP_VERSION=8.3
 
-ARG PHP_VERSION=lsphp83
+# --- OpenLiteSpeed server layer (docker/ols/) -------------------------------
+# One vendor base per supported PHP version, each pinned by tag and
+# multi-architecture digest. BuildKit only pulls the stage PHP_VERSION selects.
+FROM litespeedtech/openlitespeed:1.9.4-lsphp83@sha256:628ae67acd413213d28bfa553bd333e1bd2f655aad0919a2f000eb16103dda83 AS ols-php8.3
+FROM litespeedtech/openlitespeed:1.9.4-lsphp84@sha256:7a181565c3caa4122fe0a90c6e5de238bb886ec892d4c8c1a33463a11e495263 AS ols-php8.4
+FROM litespeedtech/openlitespeed:1.9.4-lsphp85@sha256:bd06211f175cba46573194876c0e47525e692034a5a7dc8d35dbca267f2f9535 AS ols-php8.5
+
+FROM ols-php${PHP_VERSION} AS ols
+
+ARG PHP_VERSION
 
 # The vendor image provides OpenLiteSpeed, lsphp, and the common PHP extensions.
 # Add only Municipio-specific packages and PHP configuration.
@@ -47,7 +60,7 @@ FROM node:24-bookworm-slim AS node
 
 # The build stage only needs PHP CLI, Composer, Node.js and Git. It uses the
 # slim official PHP image rather than the OpenLiteSpeed runtime image.
-FROM php:8.3-cli-bookworm AS builder
+FROM php:${PHP_VERSION}-cli-bookworm AS builder
 
 # Git lets Composer fetch VCS packages; unzip lets it extract dist archives
 # (the PHP image ships neither unzip nor ext-zip).

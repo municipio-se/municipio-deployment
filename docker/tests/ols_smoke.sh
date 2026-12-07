@@ -2,6 +2,7 @@
 # Smoke test for a built image: runtime tuning defaults, overrides, restarts
 # and validation.
 #   docker/tests/ols_smoke.sh municipio-ols:local
+# Set EXPECTED_PHP_VERSION (e.g. 8.4) to also assert the web PHP version.
 set -euo pipefail
 
 if [ "$#" -ne 1 ]; then
@@ -123,6 +124,10 @@ expect_settings 1 1 5 512M "600m limit"
 echo "== overrides"
 start --memory 3g -e OLS_PHP_CHILDREN=6 -e OLS_PHP_KEEPALIVE_TIMEOUT=30 -e PHP_MEMORY_LIMIT=1G
 expect_settings 1 6 30 1G overrides
+
+if [ -n "${EXPECTED_PHP_VERSION:-}" ]; then
+  expect_web "web PHP is $EXPECTED_PHP_VERSION" 'PHP_MAJOR_VERSION . "." . PHP_MINOR_VERSION' "$EXPECTED_PHP_VERSION"
+fi
 
 echo "== extensions are always loaded"
 for ext in tidy tideways redis relay; do

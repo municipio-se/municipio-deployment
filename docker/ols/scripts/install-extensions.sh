@@ -1,6 +1,20 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+# PHP_VERSION is the dotted minor version (8.3, 8.4, ...) from the Dockerfile;
+# the vendor image installs it as lsphp<major><minor> under $LS_FD.
+: "${PHP_VERSION:?PHP_VERSION must be set, e.g. 8.3}"
+readonly lsphp_name="lsphp${PHP_VERSION//./}"
+readonly lsphp="$LS_FD/$lsphp_name/bin/lsphp"
+[ -x "$lsphp" ] ||
+  { echo "Base image has no $lsphp_name (expected $lsphp for PHP_VERSION=$PHP_VERSION)" >&2; exit 1; }
+php_check_tmp=$(mktemp)
+printf '%s\n' '<?php echo PHP_MAJOR_VERSION, ".", PHP_MINOR_VERSION;' > "$php_check_tmp"
+actual_php_version=$("$lsphp" -q "$php_check_tmp")
+rm -f "$php_check_tmp"
+[ "$actual_php_version" = "$PHP_VERSION" ] ||
+  { echo "$lsphp reports PHP $actual_php_version, expected $PHP_VERSION" >&2; exit 1; }
+
 # Fail fast on slow or unreachable mirrors instead of hanging the build.
 cat > /etc/apt/apt.conf.d/80-hbg-network <<'APT'
 Acquire::Retries "5";
@@ -36,7 +50,7 @@ update_packages() {
 # The vendor image already includes OLS, lsphp, curl, cron, tzdata, and the
 # PHP extensions Municipio needs other than Tidy and Tideways.
 update_packages
-apt-get install -y --no-install-recommends python3 less zip "$PHP_VERSION-tidy"
+apt-get install -y --no-install-recommends python3 less zip "$lsphp_name-tidy"
 
 # Pin the repository key and scope it to the Tideways repository.
 readonly TIDEWAYS_KEY_SHA256=828bd5238e7fd404e28c392ad362fc85f80958f86267903bdad925009bcc7b7d
@@ -49,12 +63,12 @@ update_packages
 apt-get install -y --no-install-recommends tideways-php
 
 # Resolve the lsphp ini path (the PHP minor-version subdir is glob-expanded).
-php_ini_candidates=("$LS_FD/$PHP_VERSION"/etc/php/*/litespeed/php.ini)
+php_ini_candidates=("$LS_FD/$lsphp_name"/etc/php/*/litespeed/php.ini)
 [ "${#php_ini_candidates[@]}" -eq 1 ] ||
-  { echo "Expected one lsphp php.ini under $LS_FD/$PHP_VERSION/etc/php/" >&2; exit 1; }
+  { echo "Expected one lsphp php.ini under $LS_FD/$lsphp_name/etc/php/" >&2; exit 1; }
 php_ini=${php_ini_candidates[0]}
 if [ ! -f "$php_ini" ]; then
-  echo "Could not locate lsphp php.ini under $LS_FD/$PHP_VERSION/etc/php/" >&2
+  echo "Could not locate lsphp php.ini under $LS_FD/$lsphp_name/etc/php/" >&2
   exit 1
 fi
 
@@ -93,20 +107,24 @@ for ext in tidy tideways; do
 done
 
 # Relay's packaged build bundles hiredis and Concurrency Kit. Pin both the
-# PHP 8.3 ABI and the archive checksum; fail rather than guess on a new base.
+# PHP ABI and the archive checksum per PHP version and architecture; fail
+# rather than guess on a new base. Adding a PHP version needs both entries.
 readonly RELAY_VERSION=v0.62.0
-lsphp="$LS_FD/$PHP_VERSION/bin/lsphp"
 relay_tmp=$(mktemp -d)
-printf '%s\n' '<?php echo PHP_MAJOR_VERSION, ".", PHP_MINOR_VERSION, ":", PHP_ZTS;' > "$relay_tmp/version.php"
-[ "$("$lsphp" -q "$relay_tmp/version.php")" = '8.3:0' ] ||
-  { echo "Relay requires non-ZTS lsphp 8.3" >&2; exit 1; }
-case "$(dpkg --print-architecture)" in
-  amd64) relay_arch=x86-64; relay_sha256=70f7a3ccdf34227e995cc2a3c74f7f31dcf9311b8bed6dad5f3ca1c48c4f98d8 ;;
-  arm64) relay_arch=aarch64; relay_sha256=01a84e77608cd8828bc0a8703d1704026b347e2108049fb4688cf78899fbb87e ;;
-  *) echo "Unsupported Relay architecture" >&2; exit 1 ;;
+printf '%s\n' '<?php echo PHP_MAJOR_VERSION, ".", PHP_MINOR_VERSION, ":", (int) PHP_ZTS;' > "$relay_tmp/version.php"
+[ "$("$lsphp" -q "$relay_tmp/version.php")" = "$PHP_VERSION:0" ] ||
+  { echo "Relay requires non-ZTS lsphp $PHP_VERSION" >&2; exit 1; }
+case "$PHP_VERSION/$(dpkg --print-architecture)" in
+  8.3/amd64) relay_arch=x86-64; relay_sha256=70f7a3ccdf34227e995cc2a3c74f7f31dcf9311b8bed6dad5f3ca1c48c4f98d8 ;;
+  8.3/arm64) relay_arch=aarch64; relay_sha256=01a84e77608cd8828bc0a8703d1704026b347e2108049fb4688cf78899fbb87e ;;
+  8.4/amd64) relay_arch=x86-64; relay_sha256=2f72012af213a384d311673c0f1a56494279b1006b5124e9dbbb2cd0c525e04b ;;
+  8.4/arm64) relay_arch=aarch64; relay_sha256=8d62919b16f5a5edb4ceaca576beb5976660c50cbce04b063179771c3e89f261 ;;
+  8.5/amd64) relay_arch=x86-64; relay_sha256=b979d32f9521a6cb256dac9dc0e654362e91a5487667147524b6bcee5c94f886 ;;
+  8.5/arm64) relay_arch=aarch64; relay_sha256=6a311feae17b1cd0b6c76364dc9868f48cb465b0d60226627ba9de26fdc2e1bd ;;
+  *) echo "Unsupported PHP version/architecture for Relay: $PHP_VERSION/$(dpkg --print-architecture)" >&2; exit 1 ;;
 esac
 curl -fsSL --retry 3 --connect-timeout 30 \
-  "https://builds.r2.relay.so/$RELAY_VERSION/relay-$RELAY_VERSION-php8.3-debian-$relay_arch+libssl3.tar.gz" \
+  "https://builds.r2.relay.so/$RELAY_VERSION/relay-$RELAY_VERSION-php$PHP_VERSION-debian-$relay_arch+libssl3.tar.gz" \
   -o "$relay_tmp/relay.tar.gz"
 echo "$relay_sha256  $relay_tmp/relay.tar.gz" | sha256sum -c -
 tar -xzf "$relay_tmp/relay.tar.gz" --strip-components=1 -C "$relay_tmp"

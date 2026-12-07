@@ -30,7 +30,33 @@ docker build --secret id=acf_pro_key,env=ACF_PRO_KEY -f docker/Dockerfile -t mun
 
 A healthy empty OLS layer answers `404` with `Server: LiteSpeed` on port 80. The site is served from `/var/www/vhosts/localhost/html/`, with `.htaccess` rewrites enabled. The base image version and digest are pinned in the Dockerfile; `install-extensions.sh` adds only what Municipio needs beyond that image.
 
-The pinned base image currently provides OpenLiteSpeed 1.9.4 and lsphp83 on Ubuntu 26.04 for both amd64 and arm64. To update either, select and verify a new vendor tag and multi-architecture digest in the Dockerfile.
+The pinned base images provide OpenLiteSpeed 1.9.4 on Ubuntu 26.04 for both amd64 and arm64. To update one, select and verify a new vendor tag and multi-architecture digest in the Dockerfile.
+
+### PHP versions
+
+The `PHP_VERSION` build argument selects the lsphp version. Supported values:
+
+| `PHP_VERSION` | Vendor base | Use |
+| --- | --- | --- |
+| `8.3` (default) | `openlitespeed:1.9.4-lsphp83` | Production |
+| `8.4` | `openlitespeed:1.9.4-lsphp84` | Testing |
+| `8.5` | `openlitespeed:1.9.4-lsphp85` | Testing |
+
+```sh
+docker build --target ols --build-arg PHP_VERSION=8.4 -f docker/Dockerfile -t municipio-ols:php8.4 .
+EXPECTED_PHP_VERSION=8.4 docker/tests/ols_smoke.sh municipio-ols:php8.4
+```
+
+Each version has its own digest-pinned `ols-php<version>` alias stage in the Dockerfile, and BuildKit pulls only the selected one. `install-extensions.sh` fails the build if the base image's lsphp does not match `PHP_VERSION`.
+
+To add a version:
+
+1. Add `FROM litespeedtech/openlitespeed:<ols>-lsphp<NN>@sha256:<digest> AS ols-php<N.N>` next to the existing alias stages. Use the multi-architecture digest.
+2. Add Relay checksums for that version on amd64 and arm64 to the `case` in `install-extensions.sh`.
+3. Check that a `php:<N.N>-cli-bookworm` image exists for the builder stage, that LiteSpeed's repository has `lsphp<NN>-tidy`, and that Tideways ships `tideways-php-<N.N>.so`.
+4. Update the table above, the list in `.devcontainer/.env.example` and the Dockerfile header.
+
+PHP 8.6 is pending: as of December 2026, LiteSpeed has not published an `lsphp86` image, and its lsphp86 packages lack Imagick, Redis, igbinary and msgpack. Relay, Tideways and the `php:8.6` builder image already support it.
 
 Package installation uses the Ubuntu Azure archive mirror and the official
 security archive over HTTPS. If an index update fails, it retries using the
@@ -116,7 +142,7 @@ The image always loads the extensions Municipio needs: OPcache, cURL, Imagick, i
 
 ### Relay staging configuration
 
-Relay 0.62.0 is installed for lsphp 8.3 on amd64 and arm64. It is loaded with `relay.maxmemory = 0` by default, and the image does not select it as the Redis Object Cache client. PhpRedis remains available and the existing Redis/Valkey connection settings stay in effect.
+Relay 0.62.0 is installed for every supported lsphp version (8.3, 8.4 and 8.5) on amd64 and arm64. It is loaded with `relay.maxmemory = 0` by default, and the image does not select it as the Redis Object Cache client. PhpRedis remains available and the existing Redis/Valkey connection settings stay in effect.
 
 To try Relay in staging, add the following to the existing environment, merging the directives with any existing `PHP_INI_SETTINGS` rather than replacing them:
 

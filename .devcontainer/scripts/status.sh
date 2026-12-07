@@ -72,6 +72,14 @@ else
     printf '%s✓ Package credentials are configured.%s\n' "$GREEN" "$RESET"
 fi
 
+RUNNING_PHP_VERSION="$(php -r 'echo PHP_MAJOR_VERSION, ".", PHP_MINOR_VERSION;' 2>/dev/null || true)"
+if [ -n "$RUNNING_PHP_VERSION" ]; then
+    printf '%s✓ PHP %s%s\n' "$GREEN" "$(php -r 'echo PHP_VERSION;')" "$RESET"
+    if [ -n "${PHP_VERSION:-}" ] && [ "$PHP_VERSION" != "$RUNNING_PHP_VERSION" ]; then
+        printf '%s⚠ .devcontainer/.env sets PHP_VERSION=%s; run "Dev Containers: Rebuild Container" to switch.%s\n' "$YELLOW" "$PHP_VERSION" "$RESET"
+    fi
+fi
+
 printf '\n%s%sUseful commands:%s\n' "$BOLD" "$CYAN" "$RESET"
 printf '  %s•%s composer devcontainer:reset   Set up or reset WordPress\n' "$CYAN" "$RESET"
 printf '  %s•%s composer dev                  Develop a package\n' "$CYAN" "$RESET"
