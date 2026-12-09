@@ -15,6 +15,45 @@ function openModularityEditor($page)
 }
 
 /**
+ * Log in and open the Modularity editor for a post type's archive, through
+ * "Archive modules" ("Arkivmoduler") in the post type's admin menu.
+ */
+function openArchiveModulesEditor(string $postType)
+{
+    $menu = sprintf('#menu-posts-%s', $postType);
+    // The submenu also has "Post type modules", which opens the editor too.
+    $link = sprintf('%s .wp-submenu a[href*="id=archive-%s"]', $menu, $postType);
+
+    return loginAsSuperadmin()
+        // Opening the post type's list expands its submenu, so the link is visible.
+        ->click($menu . ' > a')
+        ->click($link)
+        ->assertSee('Modularity editor')
+        ->assertSee('archive-' . $postType);
+}
+
+/**
+ * Add a Text module to an area in the open Modularity editor. The module
+ * shows in the area afterwards; the editor still has to be saved.
+ */
+function addTextModule($page, string $areaId, string $title, string $content)
+{
+    dragModuleToArea($page, 'mod-text', $areaId);
+    openModuleForm($page, $areaId);
+
+    $page->withinFrame('.modularity-modal-iframe', function ($frame) use ($title, $content) {
+        $frame->assertSee('Add new Text')
+            ->fill('[name="post_title"]', $title)
+            // Use the "Code" tab: the Visual editor hides the #content textarea.
+            ->click('#content-html')
+            ->fill('#content', $content)
+            ->click('#publish');
+    });
+
+    return $page->assertSee($title);
+}
+
+/**
  * Drag a module from "Enabled modules" into a module area.
  *
  * Modularity uses jQuery UI drag-and-drop, which Playwright's drag() can't
