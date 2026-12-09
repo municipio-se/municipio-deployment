@@ -23,6 +23,5 @@ it('allows adding a module to a page', function () {
     // View the page. After saving there is no "View Page" link, so go by ID.
     $page->navigate(siteUrl('/?page_id=' . modularityEditorPostId($page)))
         ->assertSee('Test Text Module')
-        ->assertSee('This is a test text module.')
-        ->screenshot(fullPage: true);
+        ->assertSee('This is a test text module.');
 });
