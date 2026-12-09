@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "dbd77a814c33cecb94c32cdfffc20346",
+    "content-hash": "2cdfa8a0ef8f6813a8416c4c8fc4e8fc",
     "packages": [
         {
             "name": "adbario/php-dot-notation",
@@ -3822,16 +3822,16 @@
         },
         {
             "name": "helsingborg-stad/municipio",
-            "version": "8.8.0",
+            "version": "8.8.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/Municipio.git",
-                "reference": "484b2a3728f04d715a4145f8e24f470a535ce570"
+                "reference": "b00ecff88176770bd6a82119e2e2f48d92c456b2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/Municipio/zipball/484b2a3728f04d715a4145f8e24f470a535ce570",
-                "reference": "484b2a3728f04d715a4145f8e24f470a535ce570",
+                "url": "https://api.github.com/repos/helsingborg-stad/Municipio/zipball/b00ecff88176770bd6a82119e2e2f48d92c456b2",
+                "reference": "b00ecff88176770bd6a82119e2e2f48d92c456b2",
                 "shasum": ""
             },
             "require": {
@@ -3924,10 +3924,10 @@
             "description": "A bootstrap theme for creating municipality sites.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/Municipio/issues",
-                "source": "https://github.com/helsingborg-stad/Municipio/tree/8.8.0"
+                "source": "https://github.com/helsingborg-stad/Municipio/tree/8.8.2"
             },
-            "time": "2026-12-09T12:00:49+00:00",
-            "published-time": "2026-12-09T12:01:07+00:00"
+            "time": "2026-12-09T14:04:01+00:00",
+            "published-time": "2026-12-09T14:04:19+00:00"
         },
         {
             "name": "helsingborg-stad/municipio-clone",
