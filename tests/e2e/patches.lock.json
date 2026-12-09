@@ -1,0 +1,17 @@
+{
+    "_hash": "c3c2ac018626418ac38d07ab4637e9b96e8308e3e047207fb14cb82c5281fcad",
+    "patches": {
+        "pestphp/pest-plugin-browser": [
+            {
+                "package": "pestphp/pest-plugin-browser",
+                "description": "Pass null to ReflectionProperty::setValue() for a static property (PHP 8.3+ deprecation; fixed upstream in 5.x, which needs PHP 8.4)",
+                "url": "patches/pest-plugin-browser-static-setvalue.patch",
+                "sha256": "30f3ef4b1f7e8f56b04e64b74eb31514f1e2c6e71cb9db80fefe88fb38504e92",
+                "depth": 1,
+                "extra": {
+                    "provenance": "root"
+                }
+            }
+        ]
+    }
+}

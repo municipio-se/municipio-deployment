@@ -1,0 +1,8 @@
+{
+  "name": "municipio-deployment-e2e",
+  "private": true,
+  "description": "Playwright runtime for the Pest browser plugin.",
+  "devDependencies": {
+    "playwright": "^1.59.1"
+  }
+}

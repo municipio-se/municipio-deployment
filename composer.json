@@ -182,6 +182,7 @@
     ],
     "devcontainer:clone": "wp municipio clone-batch --config=.devcontainer/sites.json && composer devcontainer:deactivate-ssl",
     "devcontainer:reset": ".devcontainer/scripts/setup.sh",
-    "devcontainer:deactivate-ssl": "wp site list --field=url | xargs -i wp plugin deactivate force-ssl --url={}"
+    "devcontainer:deactivate-ssl": "wp site list --field=url | xargs -i wp plugin deactivate force-ssl --url={}",
+    "test:e2e": "composer --working-dir=tests/e2e test --"
   }
 }

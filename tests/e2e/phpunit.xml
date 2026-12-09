@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="vendor/phpunit/phpunit/phpunit.xsd"
+         bootstrap="vendor/autoload.php"
+         colors="true">
+    <testsuites>
+        <testsuite name="Browser">
+            <directory>tests/Browser</directory>
+        </testsuite>
+    </testsuites>
+    <php>
+        <!--
+            Defaults for the dev container site. A real environment variable
+            wins (force="false"), e.g. E2E_BASE_URL=https://stage.example.se
+        -->
+        <env name="E2E_BASE_URL" value="http://localhost:8080" force="false"/>
+        <env name="E2E_ADMIN_USER" value="superadmin" force="false"/>
+        <env name="E2E_ADMIN_PASSWORD" value="superadmin" force="false"/>
+    </php>
+</phpunit>
