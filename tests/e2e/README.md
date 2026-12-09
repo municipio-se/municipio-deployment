@@ -108,4 +108,6 @@ Selectors must start with `#`, `.` or `[`, or contain CSS combinators. A bare wo
 
 - `pest-plugin-browser-static-setvalue.patch` fixes a PHP 8.3+ deprecation (`ReflectionProperty::setValue()` called with a class name) that plugin 4.x raises whenever an assertion is retried. Plugin 5.x fixes it upstream but needs PHP 8.4, so drop this patch when you upgrade.
 
+- `pest-plugin-browser-fail-fast.patch` makes failing steps fail within about the browser timeout (`pest()->browser()->timeout()` in `tests/Pest.php`). With Playwright 1.65, which this project needs (1.59 has no Chromium for Ubuntu 26.04 on arm64), Playwright never answers a `click()` or `fill()` on an element that doesn't exist, and the plugin waited for that answer forever. The patch stops waiting shortly after the request's timeout. It also makes the plugin's final retry after the timeout quick, instead of waiting the whole timeout a second time.
+
 After changing a patch, run `composer patches-relock && composer patches-repatch`.

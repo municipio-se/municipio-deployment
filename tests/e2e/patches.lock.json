@@ -1,5 +1,5 @@
 {
-    "_hash": "c3c2ac018626418ac38d07ab4637e9b96e8308e3e047207fb14cb82c5281fcad",
+    "_hash": "ab40cf6e65e14736e92ad5781a0103acc217031e4df4d8ea1c4d9614edb8d703",
     "patches": {
         "pestphp/pest-plugin-browser": [
             {
@@ -7,6 +7,16 @@
                 "description": "Pass null to ReflectionProperty::setValue() for a static property (PHP 8.3+ deprecation; fixed upstream in 5.x, which needs PHP 8.4)",
                 "url": "patches/pest-plugin-browser-static-setvalue.patch",
                 "sha256": "30f3ef4b1f7e8f56b04e64b74eb31514f1e2c6e71cb9db80fefe88fb38504e92",
+                "depth": 1,
+                "extra": {
+                    "provenance": "root"
+                }
+            },
+            {
+                "package": "pestphp/pest-plugin-browser",
+                "description": "Fail fast: stop waiting when Playwright does not answer (a click on a missing element hangs forever with Playwright 1.65), and do not wait the whole timeout again after retrying",
+                "url": "patches/pest-plugin-browser-fail-fast.patch",
+                "sha256": "754cb44f1dd7a323d5d4d6dc178a597a885b472a1b5f58d03741d7abca4067c9",
                 "depth": 1,
                 "extra": {
                     "provenance": "root"
