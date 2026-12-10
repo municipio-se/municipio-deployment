@@ -23,7 +23,9 @@ tests/e2e/
     │   ├── site.php        siteUrl(), requireEnv()
     │   ├── admin.php       loginAsSuperadmin(), createPost(), createPage()
     │   ├── modularity.php  openModularityEditor(), openArchiveModulesEditor(), openPostTypeModulesEditor(), addTextModule(), ...
-    │   └── externalContent.php  setSchemaTypeForPostType(), addJsonExternalContentSource(), syncExternalContent(), fixturePath(), ...
+    │   ├── externalContent.php  setSchemaTypeForPostType(), addJsonExternalContentSource(), syncExternalContent(), fixturePath(), ...
+    │   └── media.php       uploadMediaFile(), setInputFile(), localFixturePath(), imageHasLoaded()
+    ├── Fixtures/        Files the browser sends, e.g. uploads (localFixturePath())
     └── Browser/         Tests, one folder per area
         ├── Frontend/
         ├── Admin/
