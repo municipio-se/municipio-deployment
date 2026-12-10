@@ -33,24 +33,34 @@ function siteUrl(string $path = '/'): string
  * Wait until a JavaScript condition is true in the page, e.g. after a
  * debounced update. Fails when it isn't true within the timeout.
  *
+ * Polls with short scripts: a single script that waits longer than the
+ * browser timeout (tests/Pest.php) would be cut off.
+ *
  * @param string $condition A JavaScript expression.
  */
 function waitUntil($page, string $condition, int $timeoutMs = 10000)
 {
-    $result = $page->script(<<<JS
-        async () => {
-            const deadline = Date.now() + $timeoutMs;
-            while (Date.now() < deadline) {
-                try {
-                    if ($condition) return true;
-                } catch (error) {}
-                await new Promise((resolve) => setTimeout(resolve, 100));
-            }
-            return false;
+    $script = "() => { try { return !!($condition); } catch (error) { return false; } }";
+    $deadline = microtime(true) + $timeoutMs / 1000;
+
+    do {
+        if ($page->script($script) === true) {
+            return $page;
         }
-        JS);
 
-    expect($result)->toBeTrue("Timed out waiting for: {$condition}");
+        usleep(200000);
+    } while (microtime(true) < $deadline);
 
-    return $page;
+    throw new RuntimeException("Timed out after {$timeoutMs} ms waiting for: {$condition}");
+}
+
+/**
+ * Wait until the page has finished loading. A click that opens a page
+ * returns once the new page starts loading; a form on a page that is still
+ * loading ignores a click on its submit button (seen with "Publish" in the
+ * post editor, which runs JavaScript for seconds before it is loaded).
+ */
+function waitForPageLoad($page, int $timeoutMs = 30000)
+{
+    return waitUntil($page, "document.readyState === 'complete'", $timeoutMs);
 }

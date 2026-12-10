@@ -24,9 +24,11 @@ function loginAsSuperadmin()
  */
 function publishFromAdmin(string $menu, string $title)
 {
-    return loginAsSuperadmin()
+    $page = loginAsSuperadmin()
         ->click($menu)
-        ->click('.page-title-action')
+        ->click('.page-title-action');
+
+    return waitForPageLoad($page)
         ->fill('[name="post_title"]', $title)
         ->click('#publish')
         ->assertPresent('#message');

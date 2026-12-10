@@ -66,7 +66,9 @@ function addTextModule($page, string $areaId, string $title, string $content)
     openModuleForm($page, $areaId);
 
     $page->withinFrame('.modularity-modal-iframe', function ($frame) use ($title, $content) {
-        $frame->assertSee('Add new Text')
+        $frame->assertSee('Add new Text');
+
+        waitForPageLoad($frame)
             ->fill('[name="post_title"]', $title)
             // Use the "Code" tab: the Visual editor hides the #content textarea.
             ->click('#content-html')
