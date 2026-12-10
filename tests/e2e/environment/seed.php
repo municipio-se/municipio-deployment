@@ -28,6 +28,9 @@ const MUNICIPIO_POST_TYPES_FIELD = 'field_56b347f3ffb6c';
 
 const MODULARITY_OPTIONS = 'modularity-options';
 
+/** Municipio's block editor option (ACF gutenberg_editor_mode). */
+const MUNICIPIO_GUTENBERG_MODE_FIELD = 'field_619fa3a2befb9';
+
 createMunicipioPostType(E2E_POST_TYPE, 'E2E Post Type');
 createPost(E2E_POST_TYPE, E2E_POST_TITLE);
 createMunicipioPostType(E2E_EVENT_POST_TYPE, 'E2E Event');
@@ -37,6 +40,15 @@ $areas = moduleAreas();
 $modules = availableModules();
 
 enableModularity(['page', E2E_POST_TYPE], $templates, $areas, $modules);
+
+// The block editor only for pages with the "One Page" template, the field's
+// default. A new install stores "disabled" instead (Municipio's upgrade sets
+// it). Other posts and pages keep the classic editor the other tests use.
+update_field(MUNICIPIO_GUTENBERG_MODE_FIELD, 'template', 'option');
+
+foreach (get_super_admins() as $login) {
+    disableBlockEditorWelcomeGuide(get_user_by('login', $login));
+}
 
 WP_CLI::success(sprintf(
     'Seeded %s: %d modules, %d areas on templates %s',
@@ -176,6 +188,27 @@ function moduleAreas(): array
 function availableModules(): array
 {
     return array_keys(\Modularity\ModuleManager::$available);
+}
+
+/**
+ * Don't show the block editor's "Welcome to the editor" guide to a user. It
+ * opens over the editor, on top of what the tests click.
+ */
+function disableBlockEditorWelcomeGuide(WP_User|false $user): void
+{
+    global $wpdb;
+
+    if (!$user) {
+        return;
+    }
+
+    $key = $wpdb->get_blog_prefix() . 'persisted_preferences';
+    $preferences = get_user_meta($user->ID, $key, true) ?: [];
+
+    $preferences['core/edit-post']['welcomeGuide'] = false;
+    $preferences['_modified'] = gmdate('c');
+
+    update_user_meta($user->ID, $key, $preferences);
 }
 
 function mergeUnique(array $first, array $second): array

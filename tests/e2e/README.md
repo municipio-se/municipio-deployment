@@ -20,8 +20,9 @@ tests/e2e/
 └── tests/
     ├── Pest.php         Browser configuration
     ├── Helpers/         Shared helpers, loaded by Pest automatically
-    │   ├── site.php        siteUrl(), requireEnv()
+    │   ├── site.php        siteUrl(), requireEnv(), waitUntil()
     │   ├── admin.php       loginAsSuperadmin(), createPost(), createPage()
+    │   ├── blockEditor.php publishOnePage(), insertBlock(), waitForBlockContent(), saveInBlockEditor()
     │   ├── modularity.php  openModularityEditor(), openArchiveModulesEditor(), openPostTypeModulesEditor(), addTextModule(), ...
     │   ├── externalContent.php  setSchemaTypeForPostType(), addJsonExternalContentSource(), syncExternalContent(), fixturePath(), ...
     │   └── media.php       uploadMediaFile(), setFeaturedImage(), fetchImageInfo(), setInputFile(), localFixturePath(), ...
@@ -79,7 +80,7 @@ Building needs an ACF Pro key. `ACF_PRO_KEY` is used if set; otherwise the key i
 
 After the stack is up, [`environment/seed.php`](environment/seed.php) runs once per network site through `wp eval-file`. Put test data and settings there, such as Modularity options, rather than setting them through the admin UI in tests. It only runs for `test:clean`, not against the dev container site.
 
-Besides Modularity options, the seed creates the `e2e-post-type` post type (through Municipio's custom post types option) with one post, "E2E Post", for the archive modules and post type modules tests. Tests refer to it as `E2E_POST_TYPE`. It also creates an empty `e2e-event` post type (`E2E_EVENT_POST_TYPE`) for the external content test, which connects it to the Event schema type and syncs it from `environment/fixtures/events.json`. Tests that rely on seeded data fail against a site that wasn't seeded.
+Besides Modularity options, the seed creates the `e2e-post-type` post type (through Municipio's custom post types option) with one post, "E2E Post", for the archive modules and post type modules tests. Tests refer to it as `E2E_POST_TYPE`. It also creates an empty `e2e-event` post type (`E2E_EVENT_POST_TYPE`) for the external content test, which connects it to the Event schema type and syncs it from `environment/fixtures/events.json`. It also sets Municipio's block editor option to "Only on template (onepage)", so pages with the One Page template open in the block editor and everything else in the classic editor, and turns off the block editor's welcome guide for the network admins. Tests that rely on seeded data fail against a site that wasn't seeded.
 
 `environment/fixtures/` is mounted read-only at `/e2e-fixtures` in the container, for files that WordPress reads from the server, such as JSON sources. Use `fixturePath('events.json')` to get a file's path as WordPress sees it. The events are dated far in the future, because the event archive hides past events.
 
