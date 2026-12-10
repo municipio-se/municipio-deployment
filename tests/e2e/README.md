@@ -90,6 +90,12 @@ The script sets these for Pest:
 | `E2E_FIXTURES_DIR` | `/e2e-fixtures`, where `environment/fixtures/` is mounted in the container |
 | `E2E_ADMIN_USER` / `E2E_ADMIN_PASSWORD` | `superadmin` / `superadmin`, used both to install the site and to log in |
 
+## CI
+
+[`.github/workflows/e2e-browser-tests.yml`](../../.github/workflows/e2e-browser-tests.yml) runs the suite on every pull request. It builds the image with a layer cache, then runs `environment/test-clean.sh --no-build`. When a test fails, the run's `e2e-failure` artifact holds the screenshots and the container logs.
+
+Pull requests from forks are skipped, because building the image needs the `ACF_PRO_KEY` secret.
+
 ## Writing tests
 
 Put tests in `tests/Browser/<Area>/<Feature>Test.php`, e.g. `tests/Browser/Admin/PostsTest.php`. Add a new area folder when a test doesn't fit an existing one.
