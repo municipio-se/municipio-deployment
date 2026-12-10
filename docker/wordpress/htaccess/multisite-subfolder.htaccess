@@ -11,6 +11,7 @@
 #   /<site>/wp-admin/..., /<site>/wp-includes/..., /<site>/wp-*.php -> wp/...
 #   /<site>/wp-content/...                  -> wp-content/...
 #   /<site>/other.php                       -> other.php
+#   /wp-json/...                            -> index.php (REST API)
 # Both core URL styles are handled, with and without /wp/ in the site URL.
 # Anything else that isn't a file goes to index.php, where WordPress renders
 # the page or its own 404.
@@ -22,6 +23,11 @@
   RewriteCond %{REQUEST_FILENAME} -f [OR]
   RewriteCond %{REQUEST_FILENAME} -d
   RewriteRule ^ - [L]
+  # REST API: straight to WordPress. Without this, /wp-json/wp/v2/... looks
+  # like /<site>/wp/... to the rule below and is sent to the 404 page, which
+  # answers with status 404 and drops the query string. wp-json is reserved,
+  # so it is never a site's slug.
+  RewriteRule ^wp-json(/|$) index.php [L]
   # Already pointing into core but not found: stop, so the server's 404 page
   # applies. OpenLiteSpeed re-applies these rules to a rewritten path, so
   # every rule below must change the path, or a missing file would loop.
