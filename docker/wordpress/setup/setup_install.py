@@ -95,6 +95,12 @@ def main() -> None:
         # Installs core, creates the network row in wp_site, and registers the
         # main site in wp_blogs in a single step (no manual "Network Setup" needed).
         wp("core", "multisite-install", *install_args)
+
+        # multisite-install stores the core URL (…/wp) as the main site's home,
+        # and multisite ignores the WP_HOME constant, so set the option to match.
+        home = env("WP_HOME")
+        if home:
+            wp("option", "update", "home", home)
     else:
         wp("core", "install", *install_args)
 
