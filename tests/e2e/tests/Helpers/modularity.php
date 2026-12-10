@@ -15,21 +15,45 @@ function openModularityEditor($page)
 }
 
 /**
+ * The post type that environment/seed.php creates for the archive modules and
+ * post type modules tests. It has one post, "E2E Post" (slug e2e-post).
+ */
+const E2E_POST_TYPE = 'e2e-post-type';
+
+/**
  * Log in and open the Modularity editor for a post type's archive, through
  * "Archive modules" ("Arkivmoduler") in the post type's admin menu.
  */
 function openArchiveModulesEditor(string $postType)
 {
+    return openEditorFromPostTypeMenu($postType, 'a[href*="id=archive-%s"]', 'archive-' . $postType);
+}
+
+/**
+ * Log in and open the Modularity editor for every single post of a post type,
+ * through "Post type modules" ("Posttyp moduler") in the post type's admin menu.
+ */
+function openPostTypeModulesEditor(string $postType)
+{
+    return openEditorFromPostTypeMenu($postType, 'a[href$="page=modularity-editor-single-%s"]', 'single-' . $postType);
+}
+
+/**
+ * Open a Modularity editor from a link in a post type's admin submenu, and
+ * check that it edits the given id (shown in the editor's title).
+ *
+ * @param string $link Selector for the link in the submenu; %s is the post type.
+ */
+function openEditorFromPostTypeMenu(string $postType, string $link, string $editorId)
+{
     $menu = sprintf('#menu-posts-%s', $postType);
-    // The submenu also has "Post type modules", which opens the editor too.
-    $link = sprintf('%s .wp-submenu a[href*="id=archive-%s"]', $menu, $postType);
 
     return loginAsSuperadmin()
         // Opening the post type's list expands its submenu, so the link is visible.
         ->click($menu . ' > a')
-        ->click($link)
+        ->click($menu . ' .wp-submenu ' . sprintf($link, $postType))
         ->assertSee('Modularity editor')
-        ->assertSee('archive-' . $postType);
+        ->assertSee($editorId);
 }
 
 /**

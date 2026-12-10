@@ -21,7 +21,7 @@ tests/e2e/
     ├── Helpers/         Shared helpers, loaded by Pest automatically
     │   ├── site.php        siteUrl(), requireEnv()
     │   ├── admin.php       loginAsSuperadmin(), createPost(), createPage()
-    │   └── modularity.php  openModularityEditor(), openArchiveModulesEditor(), addTextModule(), ...
+    │   └── modularity.php  openModularityEditor(), openArchiveModulesEditor(), openPostTypeModulesEditor(), addTextModule(), ...
     └── Browser/         Tests, one folder per area
         ├── Frontend/
         ├── Admin/
@@ -74,7 +74,7 @@ Building needs an ACF Pro key. `ACF_PRO_KEY` is used if set; otherwise the key i
 
 After the stack is up, [`environment/seed.php`](environment/seed.php) runs once per network site through `wp eval-file`. Put test data and settings there, such as Modularity options, rather than setting them through the admin UI in tests. It only runs for `test:clean`, not against the dev container site.
 
-Besides Modularity options, the seed creates the `e2e-archive` post type (through Municipio's custom post types option) with one post, for the archive modules tests. Tests that rely on seeded data fail against a site that wasn't seeded.
+Besides Modularity options, the seed creates the `e2e-post-type` post type (through Municipio's custom post types option) with one post, "E2E Post", for the archive modules and post type modules tests. Tests refer to it as `E2E_POST_TYPE`. Tests that rely on seeded data fail against a site that wasn't seeded.
 
 The script sets these for Pest:
 

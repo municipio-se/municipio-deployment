@@ -6,20 +6,21 @@
  * Keep it idempotent.
  */
 
-// A post type with an archive, for testing Modularity's archive modules.
+// A post type for testing Modularity's archive modules and post type modules.
 // Registered through Municipio's custom post types option, which always sets
-// has_archive. Its key must be at most 19 characters.
-const E2E_ARCHIVE_POST_TYPE = 'e2e-archive';
+// has_archive. Its key must be at most 19 characters. Tests use the same name
+// (E2E_POST_TYPE in tests/Helpers/modularity.php).
+const E2E_POST_TYPE = 'e2e-post-type';
 const E2E_POST_TYPES_FIELD = 'field_56b347f3ffb6c'; // avabile_dynamic_post_types
 
 $postTypes = get_field(E2E_POST_TYPES_FIELD, 'option');
 $postTypes = is_array($postTypes) ? $postTypes : [];
 
-if (!in_array(E2E_ARCHIVE_POST_TYPE, array_column($postTypes, 'post_type_name'), true)) {
+if (!in_array(E2E_POST_TYPE, array_column($postTypes, 'post_type_name'), true)) {
     $postTypes[] = [
-        'post_type_name' => E2E_ARCHIVE_POST_TYPE,
-        'display_name' => 'E2E Archive',
-        'slug' => E2E_ARCHIVE_POST_TYPE,
+        'post_type_name' => E2E_POST_TYPE,
+        'display_name' => 'E2E Post Type',
+        'slug' => E2E_POST_TYPE,
         'with_front' => true,
         'menu_position' => '25',
         'public' => true,
@@ -35,33 +36,34 @@ if (!in_array(E2E_ARCHIVE_POST_TYPE, array_column($postTypes, 'post_type_name'),
     update_field(E2E_POST_TYPES_FIELD, $postTypes, 'option');
 
     // The post type registers on the next request. Have WordPress rebuild its
-    // rewrite rules then, so the archive URL resolves.
+    // rewrite rules then, so its URLs resolve.
     delete_option('rewrite_rules');
 }
 
-// Modularity shows no modules on an empty archive, so give it a post.
-$archivePosts = get_posts([
-    'post_type' => E2E_ARCHIVE_POST_TYPE,
+// A post to show the post type modules on. Modularity also shows no modules
+// on an empty archive.
+$posts = get_posts([
+    'post_type' => E2E_POST_TYPE,
     'post_status' => 'any',
     'numberposts' => 1,
     'fields' => 'ids',
 ]);
 
-if (empty($archivePosts)) {
+if (empty($posts)) {
     wp_insert_post([
-        'post_type' => E2E_ARCHIVE_POST_TYPE,
-        'post_title' => 'E2E Archive Post',
+        'post_type' => E2E_POST_TYPE,
+        'post_title' => 'E2E Post', // Slug: e2e-post
         'post_status' => 'publish',
     ]);
 }
 
 $options = get_option('modularity-options') ?: [];
 
-// Modularity: enable modules on pages, and on the archive of the post type
-// above (which adds its "Archive modules" admin page).
+// Modularity: enable modules on pages, and on the post type above (which adds
+// its "Archive modules" and "Post type modules" admin pages).
 $options['enabled-post-types'] = array_values(array_unique(array_merge(
     $options['enabled-post-types'] ?? [],
-    ['page', E2E_ARCHIVE_POST_TYPE]
+    ['page', E2E_POST_TYPE]
 )));
 
 // Modularity: enable every module area on the page templates, so components
@@ -86,12 +88,13 @@ $pageTemplates = array_merge(
     get_page_templates() // Custom page templates, e.g. one-page.blade.php
 );
 
-// Archive templates: the generic one and the one for the post type above.
-// The editor uses the post type's own template ("archive-<post type>") and
-// falls back to "archive" when that has no areas.
-$archiveTemplates = ['archive', 'archive-' . E2E_ARCHIVE_POST_TYPE];
+// Archive and single templates: the generic ones and the ones for the post
+// type above. The editor uses the post type's own template (e.g.
+// "archive-<post type>") and falls back to the generic one when that has no
+// areas.
+$postTypeTemplates = ['archive', 'archive-' . E2E_POST_TYPE, 'single', 'single-' . E2E_POST_TYPE];
 
-foreach (array_merge($pageTemplates, $archiveTemplates) as $template) {
+foreach (array_merge($pageTemplates, $postTypeTemplates) as $template) {
     $options['enabled-areas'][$template] = $areas;
 }
 
@@ -112,5 +115,5 @@ WP_CLI::success(sprintf(
     home_url('/'),
     count($options['enabled-modules']),
     count($areas),
-    implode(', ', array_merge($pageTemplates, $archiveTemplates))
+    implode(', ', array_merge($pageTemplates, $postTypeTemplates))
 ));
