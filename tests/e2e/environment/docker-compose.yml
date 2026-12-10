@@ -56,6 +56,10 @@ services:
         condition: service_healthy
     ports:
       - "${E2E_PORT:-9090}:80"
+    # Test data files, e.g. the JSON source for the external content tests.
+    # Tests get this path as E2E_FIXTURES_DIR.
+    volumes:
+      - ./fixtures:/e2e-fixtures:ro
 
   db:
     image: mariadb:12.0.2

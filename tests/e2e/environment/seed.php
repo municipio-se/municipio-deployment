@@ -16,6 +16,13 @@ const E2E_POST_TYPE = 'e2e-post-type';
 /** The post type's one post. Its slug, e2e-post, is used by the tests. */
 const E2E_POST_TITLE = 'E2E Post';
 
+/**
+ * A post type for testing external content. The tests connect it to the Event
+ * schema type and sync events into it (E2E_EVENT_POST_TYPE in
+ * tests/Helpers/externalContent.php).
+ */
+const E2E_EVENT_POST_TYPE = 'e2e-event';
+
 /** Municipio's custom post types option (ACF repeater avabile_dynamic_post_types). */
 const MUNICIPIO_POST_TYPES_FIELD = 'field_56b347f3ffb6c';
 
@@ -23,6 +30,7 @@ const MODULARITY_OPTIONS = 'modularity-options';
 
 createMunicipioPostType(E2E_POST_TYPE, 'E2E Post Type');
 createPost(E2E_POST_TYPE, E2E_POST_TITLE);
+createMunicipioPostType(E2E_EVENT_POST_TYPE, 'E2E Event');
 
 $templates = array_merge(pageTemplates(), postTypeTemplates(E2E_POST_TYPE));
 $areas = moduleAreas();
