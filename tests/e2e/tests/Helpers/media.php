@@ -93,3 +93,55 @@ function imageHasLoaded($page, string $selector): bool
         }
         JS);
 }
+
+/**
+ * Set an attachment as the featured image of the post open in the classic
+ * editor, through "Set featured image" and the media library modal. The post
+ * still has to be saved.
+ *
+ * Municipio refuses to save a post whose featured image has no alt text, so
+ * this sets the image's alt text in the modal too.
+ */
+function setFeaturedImage($page, int $attachmentId, string $altText)
+{
+    return $page->click('#set-post-thumbnail')
+        // The modal opens on "Upload files" when the post has no media yet.
+        ->click('.media-modal #menu-item-browse')
+        ->click(sprintf('.media-modal .attachments .attachment[data-id="%d"]', $attachmentId))
+        // The alt text is saved to the attachment when the field changes.
+        ->fill('.media-modal #attachment-details-alt-text', $altText)
+        ->keys('.media-modal #attachment-details-alt-text', 'Tab')
+        ->click('.media-modal .media-button-select')
+        // The meta box shows the image and keeps its id for saving.
+        ->assertPresent('#postimagediv img')
+        ->assertValue('#_thumbnail_id', (string) $attachmentId);
+}
+
+/**
+ * Fetch a URL from the page, with the browser's cookies, and describe the
+ * response: its status, Content-Type and the file's real format, read from
+ * its first bytes ("jpeg", "png", "webp" or "unknown").
+ *
+ * @return array{status: int, contentType: string, format: string}
+ */
+function fetchImageInfo($page, string $url): array
+{
+    $urlJs = json_encode($url);
+
+    return $page->script(<<<JS
+        async () => {
+            const response = await fetch($urlJs, { cache: 'no-store' });
+            const bytes = new Uint8Array(await response.arrayBuffer());
+            const ascii = (from, to) => String.fromCharCode(...bytes.slice(from, to));
+            let format = 'unknown';
+            if (bytes[0] === 0xFF && bytes[1] === 0xD8) format = 'jpeg';
+            else if (ascii(1, 4) === 'PNG') format = 'png';
+            else if (ascii(0, 4) === 'RIFF' && ascii(8, 12) === 'WEBP') format = 'webp';
+            return {
+                status: response.status,
+                contentType: response.headers.get('content-type') ?? '',
+                format,
+            };
+        }
+        JS);
+}
