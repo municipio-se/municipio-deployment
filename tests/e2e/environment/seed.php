@@ -1,0 +1,184 @@
+<?php
+/**
+ * Seed data for the clean e2e environment. Runs once per network site via
+ *   wp eval-file - --url=<site>
+ * from environment/test-clean.sh, after WordPress is installed and before Pest runs.
+ * Keep it idempotent.
+ */
+
+/**
+ * A post type for testing Modularity's archive modules and post type modules.
+ * Tests use the same name (E2E_POST_TYPE in tests/Helpers/modularity.php).
+ * Post type keys are at most 19 characters.
+ */
+const E2E_POST_TYPE = 'e2e-post-type';
+
+/** The post type's one post. Its slug, e2e-post, is used by the tests. */
+const E2E_POST_TITLE = 'E2E Post';
+
+/**
+ * A post type for testing external content. The tests connect it to the Event
+ * schema type and sync events into it (E2E_EVENT_POST_TYPE in
+ * tests/Helpers/externalContent.php).
+ */
+const E2E_EVENT_POST_TYPE = 'e2e-event';
+
+/** Municipio's custom post types option (ACF repeater avabile_dynamic_post_types). */
+const MUNICIPIO_POST_TYPES_FIELD = 'field_56b347f3ffb6c';
+
+const MODULARITY_OPTIONS = 'modularity-options';
+
+createMunicipioPostType(E2E_POST_TYPE, 'E2E Post Type');
+createPost(E2E_POST_TYPE, E2E_POST_TITLE);
+createMunicipioPostType(E2E_EVENT_POST_TYPE, 'E2E Event');
+
+$templates = array_merge(pageTemplates(), postTypeTemplates(E2E_POST_TYPE));
+$areas = moduleAreas();
+$modules = availableModules();
+
+enableModularity(['page', E2E_POST_TYPE], $templates, $areas, $modules);
+
+WP_CLI::success(sprintf(
+    'Seeded %s: %d modules, %d areas on templates %s',
+    home_url('/'),
+    count($modules),
+    count($areas),
+    implode(', ', $templates)
+));
+
+/**
+ * Add a post type to Municipio's custom post types, which registers it with an
+ * archive (has_archive).
+ */
+function createMunicipioPostType(string $postType, string $displayName): void
+{
+    $postTypes = get_field(MUNICIPIO_POST_TYPES_FIELD, 'option');
+    $postTypes = is_array($postTypes) ? $postTypes : [];
+
+    if (in_array($postType, array_column($postTypes, 'post_type_name'), true)) {
+        return;
+    }
+
+    $postTypes[] = [
+        'post_type_name' => $postType,
+        'display_name' => $displayName,
+        'slug' => $postType,
+        'with_front' => true,
+        'menu_position' => '25',
+        'public' => true,
+        'exclude_from_search' => false,
+        'show_in_nav_menus' => true,
+        'hierarchical' => false,
+        'place_under_pages_menu' => false,
+        'show_posts_in_sidebar_menu' => false,
+        'supports' => [],
+        'display_age_notification_on_posts' => false,
+    ];
+
+    update_field(MUNICIPIO_POST_TYPES_FIELD, $postTypes, 'option');
+
+    // The post type registers on the next request. Have WordPress rebuild its
+    // rewrite rules then, so the post type's URLs resolve.
+    delete_option('rewrite_rules');
+}
+
+/**
+ * Publish a post, unless the post type already has one. Besides giving the
+ * post type modules a post to show on, this keeps the archive from being
+ * empty: Modularity shows no modules on an empty archive.
+ */
+function createPost(string $postType, string $title): void
+{
+    $existing = get_posts([
+        'post_type' => $postType,
+        'post_status' => 'any',
+        'numberposts' => 1,
+        'fields' => 'ids',
+    ]);
+
+    if (!empty($existing)) {
+        return;
+    }
+
+    wp_insert_post([
+        'post_type' => $postType,
+        'post_title' => $title,
+        'post_status' => 'publish',
+    ]);
+}
+
+/**
+ * Turn on Modularity for the given post types (for one with an archive, this
+ * adds its "Archive modules" and "Post type modules" admin pages), enable the
+ * module areas on the given templates, and enable the modules.
+ *
+ * Like ticking the boxes on Modularity's options page, but only adds: what is
+ * already enabled stays enabled.
+ */
+function enableModularity(array $postTypes, array $templates, array $areas, array $modules): void
+{
+    $options = get_option(MODULARITY_OPTIONS) ?: [];
+
+    $options['enabled-post-types'] = mergeUnique($options['enabled-post-types'] ?? [], $postTypes);
+    $options['enabled-modules'] = mergeUnique($options['enabled-modules'] ?? [], $modules);
+
+    foreach ($templates as $template) {
+        $options['enabled-areas'][$template] = $areas;
+    }
+
+    update_option(MODULARITY_OPTIONS, $options);
+}
+
+/**
+ * Page templates: the theme's front page and page* core templates, and custom
+ * page templates (e.g. one-page.blade.php). Resolved the same way as on
+ * Modularity's options page (Modularity\Options\General).
+ */
+function pageTemplates(): array
+{
+    $coreTemplates = apply_filters('Modularity/CoreTemplatesInTheme', \Modularity\Helper\Wp::getCoreTemplates());
+
+    $corePageTemplates = array_filter(
+        $coreTemplates,
+        static fn (string $template): bool => $template === 'front-page' || str_starts_with($template, 'page')
+    );
+
+    return array_merge($corePageTemplates, get_page_templates());
+}
+
+/**
+ * Archive and single templates for a post type: its own (e.g.
+ * "archive-<post type>") and the generic ones, which the editor falls back to
+ * when the post type's own have no areas.
+ */
+function postTypeTemplates(string $postType): array
+{
+    return ['archive', 'archive-' . $postType, 'single', 'single-' . $postType];
+}
+
+/**
+ * Ids of every module area (sidebar), as Modularity lists them.
+ */
+function moduleAreas(): array
+{
+    global $wp_registered_sidebars;
+
+    return array_column(
+        apply_filters('Modularity/Templates/Sidebars', array_values($wp_registered_sidebars)),
+        'id'
+    );
+}
+
+/**
+ * Ids of every available module. Which exist depends on the active plugins
+ * (e.g. mod-frontend-form comes from a plugin).
+ */
+function availableModules(): array
+{
+    return array_keys(\Modularity\ModuleManager::$available);
+}
+
+function mergeUnique(array $first, array $second): array
+{
+    return array_values(array_unique(array_merge($first, $second)));
+}

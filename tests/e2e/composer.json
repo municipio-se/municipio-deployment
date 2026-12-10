@@ -1,0 +1,47 @@
+{
+  "name": "municipio-se/municipio-deployment-e2e",
+  "description": "Browser end-to-end tests for the Municipio deployment.",
+  "type": "project",
+  "license": "MIT",
+  "require": {
+    "php": "^8.3"
+  },
+  "require-dev": {
+    "cweagans/composer-patches": "^2.0",
+    "pestphp/pest": "^4.7",
+    "pestphp/pest-plugin-browser": "^4.3"
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Tests\\": "tests/"
+    }
+  },
+  "config": {
+    "sort-packages": true,
+    "allow-plugins": {
+      "pestphp/pest-plugin": true,
+      "cweagans/composer-patches": true
+    },
+    "process-timeout": 0
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true,
+  "scripts": {
+    "test": "pest",
+    "setup": [
+      "npm install",
+      "npx playwright install --with-deps chromium"
+    ],
+    "test:clean": "environment/test-clean.sh",
+    "env:up": "docker compose -f environment/docker-compose.yml up -d --build --wait --wait-timeout 300",
+    "env:down": "docker compose -f environment/docker-compose.yml down -v --remove-orphans"
+  },
+  "extra": {
+    "patches": {
+      "pestphp/pest-plugin-browser": {
+        "Pass null to ReflectionProperty::setValue() for a static property (PHP 8.3+ deprecation; fixed upstream in 5.x, which needs PHP 8.4)": "patches/pest-plugin-browser-static-setvalue.patch",
+        "Fail fast: stop waiting when Playwright does not answer (a click on a missing element hangs forever with Playwright 1.65), and do not wait the whole timeout again after retrying": "patches/pest-plugin-browser-fail-fast.patch"
+      }
+    }
+  }
+}

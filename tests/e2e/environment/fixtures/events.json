@@ -1,0 +1,44 @@
+[
+    {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "@id": "e2e-event-concert",
+        "name": "E2E Concert in the Park",
+        "description": "An outdoor concert, synced from a JSON file by the e2e tests.",
+        "eventSchedule": [
+            {
+                "@type": "Schedule",
+                "startDate": "2099-06-01T18:00:00+02:00",
+                "endDate": "2099-06-01T20:00:00+02:00"
+            }
+        ],
+        "location": [
+            {
+                "@type": "Place",
+                "name": "E2E Park",
+                "address": "Parkgatan 1, 251 00 Helsingborg"
+            }
+        ]
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "@id": "e2e-event-lecture",
+        "name": "E2E Lecture at the Library",
+        "description": "A lecture, synced from a JSON file by the e2e tests.",
+        "eventSchedule": [
+            {
+                "@type": "Schedule",
+                "startDate": "2099-09-15T14:00:00+02:00",
+                "endDate": "2099-09-15T15:30:00+02:00"
+            }
+        ],
+        "location": [
+            {
+                "@type": "Place",
+                "name": "E2E Library",
+                "address": "Bibliotekstorget 1, 251 00 Helsingborg"
+            }
+        ]
+    }
+]
