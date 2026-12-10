@@ -13,6 +13,7 @@ tests/e2e/
 ├── package.json         Playwright runtime for the browser plugin
 ├── environment/         Clean Docker environment (composer test:clean)
 │   ├── docker-compose.yml
+│   ├── fixtures/        Files mounted into the container, e.g. events.json
 │   ├── seed.php         Test data, runs once per network site
 │   └── test-clean.sh    Build, start, seed, test, tear down
 ├── patches/             Local fixes to dependencies
@@ -21,10 +22,12 @@ tests/e2e/
     ├── Helpers/         Shared helpers, loaded by Pest automatically
     │   ├── site.php        siteUrl(), requireEnv()
     │   ├── admin.php       loginAsSuperadmin(), createPost(), createPage()
-    │   └── modularity.php  openModularityEditor(), openArchiveModulesEditor(), openPostTypeModulesEditor(), addTextModule(), ...
+    │   ├── modularity.php  openModularityEditor(), openArchiveModulesEditor(), openPostTypeModulesEditor(), addTextModule(), ...
+    │   └── externalContent.php  setSchemaTypeForPostType(), addJsonExternalContentSource(), syncExternalContent(), fixturePath(), ...
     └── Browser/         Tests, one folder per area
         ├── Frontend/
         ├── Admin/
+        ├── ExternalContent/
         └── Modularity/
 ```
 
@@ -74,7 +77,9 @@ Building needs an ACF Pro key. `ACF_PRO_KEY` is used if set; otherwise the key i
 
 After the stack is up, [`environment/seed.php`](environment/seed.php) runs once per network site through `wp eval-file`. Put test data and settings there, such as Modularity options, rather than setting them through the admin UI in tests. It only runs for `test:clean`, not against the dev container site.
 
-Besides Modularity options, the seed creates the `e2e-post-type` post type (through Municipio's custom post types option) with one post, "E2E Post", for the archive modules and post type modules tests. Tests refer to it as `E2E_POST_TYPE`. Tests that rely on seeded data fail against a site that wasn't seeded.
+Besides Modularity options, the seed creates the `e2e-post-type` post type (through Municipio's custom post types option) with one post, "E2E Post", for the archive modules and post type modules tests. Tests refer to it as `E2E_POST_TYPE`. It also creates an empty `e2e-event` post type (`E2E_EVENT_POST_TYPE`) for the external content test, which connects it to the Event schema type and syncs it from `environment/fixtures/events.json`. Tests that rely on seeded data fail against a site that wasn't seeded.
+
+`environment/fixtures/` is mounted read-only at `/e2e-fixtures` in the container, for files that WordPress reads from the server, such as JSON sources. Use `fixturePath('events.json')` to get a file's path as WordPress sees it. The events are dated far in the future, because the event archive hides past events.
 
 The script sets these for Pest:
 
@@ -82,6 +87,7 @@ The script sets these for Pest:
 | --- | --- |
 | `E2E_BASE_URL` | `http://localhost:9090` (`E2E_PORT` changes the port) |
 | `E2E_SUBSITE_PATH` | `/subsite/`; tests that need it are skipped when it is unset |
+| `E2E_FIXTURES_DIR` | `/e2e-fixtures`, where `environment/fixtures/` is mounted in the container |
 | `E2E_ADMIN_USER` / `E2E_ADMIN_PASSWORD` | `superadmin` / `superadmin`, used both to install the site and to log in |
 
 ## Writing tests
