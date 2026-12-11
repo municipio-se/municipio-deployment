@@ -3,17 +3,30 @@
 #
 #   docker build --secret id=acf_pro_key,env=ACF_PRO_KEY -f docker/Dockerfile -t municipio:local .
 #
+# PHP_VERSION selects the PHP minor version for both the server layer (lsphp)
+# and the builder. 8.3 is the production default; 8.4 and 8.5 are available for
+# testing, e.g. `--build-arg PHP_VERSION=8.4`. Each supported version has a
+# digest-pinned ols-php<version> alias stage below; any other value fails the
+# build. See docker/ols/README.md for adding a version.
+#
 # Stages:
 #   ols      OpenLiteSpeed + lsphp server layer; configuration lives in docker/ols/.
 #   node     Node.js binaries for the builder.
 #   builder  Builds Municipio with Composer and npm.
 #   runtime  The final image: the ols stage plus the built Municipio.
 
-# --- OpenLiteSpeed server layer (docker/ols/) -------------------------------
-ARG OLS_IMAGE=litespeedtech/openlitespeed:1.9.4-lsphp83@sha256:628ae67acd413213d28bfa553bd333e1bd2f655aad0919a2f000eb16103dda83
-FROM ${OLS_IMAGE} AS ols
+ARG PHP_VERSION=8.3
 
-ARG PHP_VERSION=lsphp83
+# --- OpenLiteSpeed server layer (docker/ols/) -------------------------------
+# One vendor base per supported PHP version, each pinned by tag and
+# multi-architecture digest. BuildKit only pulls the stage PHP_VERSION selects.
+FROM litespeedtech/openlitespeed:1.9.4-lsphp83@sha256:628ae67acd413213d28bfa553bd333e1bd2f655aad0919a2f000eb16103dda83 AS ols-php8.3
+FROM litespeedtech/openlitespeed:1.9.4-lsphp84@sha256:7a181565c3caa4122fe0a90c6e5de238bb886ec892d4c8c1a33463a11e495263 AS ols-php8.4
+FROM litespeedtech/openlitespeed:1.9.4-lsphp85@sha256:bd06211f175cba46573194876c0e47525e692034a5a7dc8d35dbca267f2f9535 AS ols-php8.5
+
+FROM ols-php${PHP_VERSION} AS ols
+
+ARG PHP_VERSION
 
 # The vendor image provides OpenLiteSpeed, lsphp, and the common PHP extensions.
 # Add only Municipio-specific packages and PHP configuration.
@@ -47,7 +60,7 @@ FROM node:24-bookworm-slim AS node
 
 # The build stage only needs PHP CLI, Composer, Node.js and Git. It uses the
 # slim official PHP image rather than the OpenLiteSpeed runtime image.
-FROM php:8.3-cli-bookworm AS builder
+FROM php:${PHP_VERSION}-cli-bookworm AS builder
 
 # Git lets Composer fetch VCS packages; unzip lets it extract dist archives
 # (the PHP image ships neither unzip nor ext-zip).
@@ -85,6 +98,38 @@ RUN --mount=type=secret,id=acf_pro_key,required=true \
     php ./build.php --cleanup --no-composer-in-child-packages --install-npm && \
     rm -rf .git config-example docker && \
     chmod -R 755 .
+
+# Translations. Kept in its own layer so changes here do not rebuild the
+# Composer/npm layer above. Neither step needs a database or a WP install.
+#
+# 1. WordPress core language packs from wordpress.org, matching the bundled
+#    core version. The packs already contain .l10n.php files.
+# 2. PHP translation files (.l10n.php) for bundled plugins, mu-plugins and
+#    themes that only ship .po/.mo. WordPress 6.5+ prefers .l10n.php.
+ARG WP_LOCALES="sv_SE"
+RUN <<EOT
+  set -eu
+  wp_version="$(php -r 'include "wp/wp-includes/version.php"; echo $wp_version;')"
+  translations="$(curl -fsSL "https://api.wordpress.org/translations/core/1.0/?version=${wp_version}")"
+  mkdir -p wp-content/languages
+  for locale in ${WP_LOCALES}; do
+    package="$(printf '%s' "$translations" | php -r '
+      $data = json_decode(stream_get_contents(STDIN), true);
+      foreach ($data["translations"] ?? [] as $t) {
+        if ($t["language"] === $argv[1]) { echo $t["package"]; exit(0); }
+      }
+      exit(1);' "$locale")" || { echo "No core language pack for ${locale} (WordPress ${wp_version})" >&2; exit 1; }
+    echo "Installing core language pack ${locale}: ${package}"
+    curl -fsSL -o /tmp/lang.zip "$package"
+    unzip -oq /tmp/lang.zip -d wp-content/languages
+    rm /tmp/lang.zip
+  done
+
+  find wp-content/plugins wp-content/mu-plugins wp-content/themes \
+       -name '*.po' -not -path '*/node_modules/*' -not -path '*/vendor/*' \
+       -printf '%h\n' | sort -u | \
+    xargs -r -n1 wp i18n make-php --allow-root
+EOT
 
 # --- Final image ----------------------------------------------------------------
 # Start from the ols stage above so build tools and package manager caches do

@@ -70,6 +70,12 @@ The dev environment intentionally differs from production in these ways:
 - Xdebug, Composer, Node.js, WP-CLI, the GitHub CLI and Docker are added as dev container features.
 - The source is bind-mounted rather than built into the image, and WordPress configuration comes from `config-example/` and `.devcontainer/config/wp-config/` instead of `WP_CONF_*` variables.
 
+### Testing other PHP versions
+
+The `app` container runs PHP 8.3 by default, matching production. To test with a newer version, set `PHP_VERSION` in `.devcontainer/.env` to `8.4` or `8.5` and run `Dev Containers: Rebuild Container`. The rebuild passes the value to the `ols` stage as a build argument, and the Xdebug feature detects the new lsphp. The status banner shows the PHP version that is running, and warns if `.env` asks for a different one because the container has not been rebuilt yet. Set it back to `8.3` and rebuild when you are done.
+
+Editor tooling such as Intelephense stays at PHP 8.3, so code keeps targeting the lowest supported version.
+
 The shared vhost rules redirect page URLs without a trailing slash to `https://`, as in production. On `http://localhost:8080`, include the trailing slash (for example `/somesite/`, not `/somesite`), or the redirect lands on an `https://` URL that the dev server does not serve.
 
 ## Local Site Setup

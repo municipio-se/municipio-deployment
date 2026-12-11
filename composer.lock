@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "eed24a4f0657295f58c17a1f042de10b",
+    "content-hash": "708e6fe724b959b9484338a2b1ec0c67",
     "packages": [
         {
             "name": "adbario/php-dot-notation",
@@ -65,16 +65,16 @@
         },
         {
             "name": "algolia/algoliasearch-client-php",
-            "version": "4.55.1",
+            "version": "4.56.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/algolia/algoliasearch-client-php.git",
-                "reference": "7a3786a9c7266fc7dc17ff7d6a4927ca17389ec1"
+                "reference": "a72a243818600b3f23a00ce2b74f412bc7ed18b8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/algolia/algoliasearch-client-php/zipball/7a3786a9c7266fc7dc17ff7d6a4927ca17389ec1",
-                "reference": "7a3786a9c7266fc7dc17ff7d6a4927ca17389ec1",
+                "url": "https://api.github.com/repos/algolia/algoliasearch-client-php/zipball/a72a243818600b3f23a00ce2b74f412bc7ed18b8",
+                "reference": "a72a243818600b3f23a00ce2b74f412bc7ed18b8",
                 "shasum": ""
             },
             "require": {
@@ -128,9 +128,9 @@
             ],
             "support": {
                 "issues": "https://github.com/algolia/algoliasearch-client-php/issues",
-                "source": "https://github.com/algolia/algoliasearch-client-php/tree/4.55.1"
+                "source": "https://github.com/algolia/algoliasearch-client-php/tree/4.56.0"
             },
-            "time": "2026-12-01T14:51:36+00:00"
+            "time": "2026-12-10T16:55:09+00:00"
         },
         {
             "name": "astrotomic/php-deepface",
@@ -264,16 +264,16 @@
         },
         {
             "name": "aws/aws-sdk-php",
-            "version": "3.411.1",
+            "version": "3.413.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/aws/aws-sdk-php.git",
-                "reference": "78e62e72b3863f6fde996d63a21c6c8aa3e405ba"
+                "reference": "3591cb25c39d7092278e232a7c16fd195efdee5a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/78e62e72b3863f6fde996d63a21c6c8aa3e405ba",
-                "reference": "78e62e72b3863f6fde996d63a21c6c8aa3e405ba",
+                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/3591cb25c39d7092278e232a7c16fd195efdee5a",
+                "reference": "3591cb25c39d7092278e232a7c16fd195efdee5a",
                 "shasum": ""
             },
             "require": {
@@ -355,9 +355,9 @@
             "support": {
                 "forum": "https://github.com/aws/aws-sdk-php/discussions",
                 "issues": "https://github.com/aws/aws-sdk-php/issues",
-                "source": "https://github.com/aws/aws-sdk-php/tree/3.411.1"
+                "source": "https://github.com/aws/aws-sdk-php/tree/3.413.2"
             },
-            "time": "2026-12-02T16:21:07+00:00"
+            "time": "2026-12-10T19:04:36+00:00"
         },
         {
             "name": "brick/math",
@@ -1161,16 +1161,16 @@
         },
         {
             "name": "firebase/php-jwt",
-            "version": "v7.2.2",
+            "version": "v7.3.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/googleapis/php-jwt.git",
-                "reference": "99efeb17d6def8c0295777f2d45b07ff4fdb4e40"
+                "reference": "80013d089d8de1b69c8cf4b495d44c11738d8ef3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/googleapis/php-jwt/zipball/99efeb17d6def8c0295777f2d45b07ff4fdb4e40",
-                "reference": "99efeb17d6def8c0295777f2d45b07ff4fdb4e40",
+                "url": "https://api.github.com/repos/googleapis/php-jwt/zipball/80013d089d8de1b69c8cf4b495d44c11738d8ef3",
+                "reference": "80013d089d8de1b69c8cf4b495d44c11738d8ef3",
                 "shasum": ""
             },
             "require": {
@@ -1179,7 +1179,7 @@
             "require-dev": {
                 "guzzlehttp/guzzle": "^7.4||^8.0",
                 "phpfastcache/phpfastcache": "^9.2",
-                "phpseclib/phpseclib": "~3.0",
+                "phpseclib/phpseclib": "^3.0||^4.0.1",
                 "phpspec/prophecy-phpunit": "^2.2",
                 "phpunit/phpunit": "^9.5",
                 "psr/cache": "^2.0||^3.0",
@@ -1229,9 +1229,9 @@
             ],
             "support": {
                 "issues": "https://github.com/googleapis/php-jwt/issues",
-                "source": "https://github.com/googleapis/php-jwt/tree/v7.2.2"
+                "source": "https://github.com/googleapis/php-jwt/tree/v7.3.0"
             },
-            "time": "2026-11-17T00:25:19+00:00"
+            "time": "2026-12-09T00:57:42+00:00"
         },
         {
             "name": "freshleafmedia/autofocus",
@@ -1351,22 +1351,22 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "8.6.2",
+            "version": "8.7.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "d55f64afcb060d98a911f6c078e87059092f2aea"
+                "reference": "a3ffebc7223679af42c81b7047ae660e854540cc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/d55f64afcb060d98a911f6c078e87059092f2aea",
-                "reference": "d55f64afcb060d98a911f6c078e87059092f2aea",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/a3ffebc7223679af42c81b7047ae660e854540cc",
+                "reference": "a3ffebc7223679af42c81b7047ae660e854540cc",
                 "shasum": ""
             },
             "require": {
                 "ext-json": "*",
                 "guzzlehttp/promises": "^3.2",
-                "guzzlehttp/psr7": "^3.6",
+                "guzzlehttp/psr7": "^3.6.1",
                 "php": "^7.4 || ^8.0",
                 "psr/http-client": "^1.0",
                 "psr/http-factory": "^1.0",
@@ -1458,7 +1458,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/8.6.2"
+                "source": "https://github.com/guzzle/guzzle/tree/8.7.0"
             },
             "funding": [
                 {
@@ -1474,7 +1474,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-01T23:28:28+00:00"
+            "time": "2026-12-10T17:25:11+00:00"
         },
         {
             "name": "guzzlehttp/promises",
@@ -1562,16 +1562,16 @@
         },
         {
             "name": "guzzlehttp/psr7",
-            "version": "3.6.0",
+            "version": "3.6.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/psr7.git",
-                "reference": "1fa0f8319c046b7dec80030460254283d851388e"
+                "reference": "6f23394b2526b93712bd77d2036243304c90beaa"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/psr7/zipball/1fa0f8319c046b7dec80030460254283d851388e",
-                "reference": "1fa0f8319c046b7dec80030460254283d851388e",
+                "url": "https://api.github.com/repos/guzzle/psr7/zipball/6f23394b2526b93712bd77d2036243304c90beaa",
+                "reference": "6f23394b2526b93712bd77d2036243304c90beaa",
                 "shasum": ""
             },
             "require": {
@@ -1663,7 +1663,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/psr7/issues",
-                "source": "https://github.com/guzzle/psr7/tree/3.6.0"
+                "source": "https://github.com/guzzle/psr7/tree/3.6.1"
             },
             "funding": [
                 {
@@ -1679,7 +1679,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-22T00:00:35+00:00"
+            "time": "2026-12-06T00:13:29+00:00"
         },
         {
             "name": "helsingborg-stad/acf-export-manager",
@@ -1756,20 +1756,20 @@
         },
         {
             "name": "helsingborg-stad/acf-openstreetmap-field",
-            "version": "0.81.0",
+            "version": "0.81.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/acf-openstreetmap-field.git",
-                "reference": "56aef2a9ce3ee965f5fba134813183044081fcb4"
+                "reference": "30018868f0abea4c6bb6e7205cc72d22ba333a7e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/acf-openstreetmap-field/zipball/56aef2a9ce3ee965f5fba134813183044081fcb4",
-                "reference": "56aef2a9ce3ee965f5fba134813183044081fcb4",
+                "url": "https://api.github.com/repos/helsingborg-stad/acf-openstreetmap-field/zipball/30018868f0abea4c6bb6e7205cc72d22ba333a7e",
+                "reference": "30018868f0abea4c6bb6e7205cc72d22ba333a7e",
                 "shasum": ""
             },
             "require": {
-                "helsingborg-stad/wpservice": "^2.0",
+                "helsingborg-stad/wpservice": "^3.0",
                 "helsingborg-stad/wputilservice": " ^0.3"
             },
             "type": "wordpress-muplugin",
@@ -1790,9 +1790,9 @@
             ],
             "support": {
                 "issues": "https://github.com/helsingborg-stad/acf-openstreetmap-field/issues",
-                "source": "https://github.com/helsingborg-stad/acf-openstreetmap-field/tree/0.81.0"
+                "source": "https://github.com/helsingborg-stad/acf-openstreetmap-field/tree/0.81.2"
             },
-            "time": "2026-09-09T11:15:49+00:00"
+            "time": "2026-12-07T12:44:23+00:00"
         },
         {
             "name": "helsingborg-stad/acf-phone-number-field",
@@ -1911,20 +1911,20 @@
         },
         {
             "name": "helsingborg-stad/active-directory-api-wp-integration",
-            "version": "3.2.2",
+            "version": "3.2.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/active-directory-api-wp-integration.git",
-                "reference": "524fc4db72bb2c83ee2316f1cc7505bb5860b5dc"
+                "reference": "536cddc4e27f1026217849afc8095eca13afff8b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/active-directory-api-wp-integration/zipball/524fc4db72bb2c83ee2316f1cc7505bb5860b5dc",
-                "reference": "524fc4db72bb2c83ee2316f1cc7505bb5860b5dc",
+                "url": "https://api.github.com/repos/helsingborg-stad/active-directory-api-wp-integration/zipball/536cddc4e27f1026217849afc8095eca13afff8b",
+                "reference": "536cddc4e27f1026217849afc8095eca13afff8b",
                 "shasum": ""
             },
             "require": {
-                "helsingborg-stad/wpservice": "^2.0"
+                "helsingborg-stad/wpservice": "^3.0"
             },
             "require-dev": {
                 "carthage-software/mago": "^1.14.1",
@@ -1952,29 +1952,29 @@
             "description": "Simple plugin for verification of existing WordPress users with api.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/active-directory-api-wp-integration/issues",
-                "source": "https://github.com/helsingborg-stad/active-directory-api-wp-integration/tree/3.2.2"
+                "source": "https://github.com/helsingborg-stad/active-directory-api-wp-integration/tree/3.2.4"
             },
-            "time": "2026-09-10T06:40:53+00:00"
+            "time": "2026-12-07T12:44:12+00:00"
         },
         {
             "name": "helsingborg-stad/api-alarm-integration",
-            "version": "5.0.27",
+            "version": "5.0.29",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/api-alarm-integration.git",
-                "reference": "f344c56c4e290727e50c09c6ee5155b1e1a80505"
+                "reference": "68d88dcfca6d734b8ee2f40825d4f16145f0c814"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/api-alarm-integration/zipball/f344c56c4e290727e50c09c6ee5155b1e1a80505",
-                "reference": "f344c56c4e290727e50c09c6ee5155b1e1a80505",
+                "url": "https://api.github.com/repos/helsingborg-stad/api-alarm-integration/zipball/68d88dcfca6d734b8ee2f40825d4f16145f0c814",
+                "reference": "68d88dcfca6d734b8ee2f40825d4f16145f0c814",
                 "shasum": ""
             },
             "require": {
                 "helsingborg-stad/acf-export-manager": "^1.0.12",
                 "helsingborg-stad/acfservice": "^1.0",
                 "helsingborg-stad/coordinate-transformation-library": "^1.0.1",
-                "helsingborg-stad/wpservice": "^2.0",
+                "helsingborg-stad/wpservice": "^3.0",
                 "helsingborg-stad/wputilservice": "^0.3",
                 "php": ">=8.2"
             },
@@ -2013,33 +2013,33 @@
             ],
             "support": {
                 "issues": "https://github.com/helsingborg-stad/api-alarm-integration/issues",
-                "source": "https://github.com/helsingborg-stad/api-alarm-integration/tree/5.0.27"
+                "source": "https://github.com/helsingborg-stad/api-alarm-integration/tree/5.0.29"
             },
-            "time": "2026-10-20T08:29:10+00:00"
+            "time": "2026-12-07T12:45:36+00:00"
         },
         {
             "name": "helsingborg-stad/api-event-manager-integration",
-            "version": "3.1.20",
+            "version": "3.1.22",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/api-event-manager-integration.git",
-                "reference": "f964e07d4fd14b773a7b4a57dc347e064792d9a7"
+                "reference": "9efdaeefa6e67e12277ee89386fab2946f6ecad8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/api-event-manager-integration/zipball/f964e07d4fd14b773a7b4a57dc347e064792d9a7",
-                "reference": "f964e07d4fd14b773a7b4a57dc347e064792d9a7",
+                "url": "https://api.github.com/repos/helsingborg-stad/api-event-manager-integration/zipball/9efdaeefa6e67e12277ee89386fab2946f6ecad8",
+                "reference": "9efdaeefa6e67e12277ee89386fab2946f6ecad8",
                 "shasum": ""
             },
             "require": {
                 "helsingborg-stad/acf-export-manager": ">=1.0.0",
-                "helsingborg-stad/wpservice": "^2.0",
+                "helsingborg-stad/wpservice": "^3.0",
                 "justinrainbow/json-schema": "^5.2",
-                "php": "^8.0"
+                "php": "^8.2"
             },
             "require-dev": {
                 "10up/wp_mock": "^0.5.0",
-                "helsingborg-stad/municipio": "^7.101.0",
+                "helsingborg-stad/municipio": "^8.4.8",
                 "lucatume/function-mocker": "^1.3"
             },
             "type": "wordpress-plugin",
@@ -2071,9 +2071,9 @@
             "description": "Import and display events from Event Manager API.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/api-event-manager-integration/issues",
-                "source": "https://github.com/helsingborg-stad/api-event-manager-integration/tree/3.1.20"
+                "source": "https://github.com/helsingborg-stad/api-event-manager-integration/tree/3.1.22"
             },
-            "time": "2026-12-03T12:24:16+00:00"
+            "time": "2026-12-07T13:47:27+00:00"
         },
         {
             "name": "helsingborg-stad/api-volunteer-manager-integration",
@@ -2147,20 +2147,20 @@
         },
         {
             "name": "helsingborg-stad/attachment-revisions",
-            "version": "3.0.13",
+            "version": "3.0.15",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/attachment-revisions.git",
-                "reference": "01e8c60710cb8ef210a8cd75673fd5ffa9adbffc"
+                "reference": "4db7bf8053179047e55ef7a57ebe0bdf60c175f0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/attachment-revisions/zipball/01e8c60710cb8ef210a8cd75673fd5ffa9adbffc",
-                "reference": "01e8c60710cb8ef210a8cd75673fd5ffa9adbffc",
+                "url": "https://api.github.com/repos/helsingborg-stad/attachment-revisions/zipball/4db7bf8053179047e55ef7a57ebe0bdf60c175f0",
+                "reference": "4db7bf8053179047e55ef7a57ebe0bdf60c175f0",
                 "shasum": ""
             },
             "require": {
-                "helsingborg-stad/wpservice": "^2.0",
+                "helsingborg-stad/wpservice": "^3.0",
                 "helsingborg-stad/wputilservice": "^0.3",
                 "php": ">=8.2"
             },
@@ -2190,26 +2190,26 @@
             "description": "Enables attachment revisions and media file swapping",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/attachment-revisions/issues",
-                "source": "https://github.com/helsingborg-stad/attachment-revisions/tree/3.0.13"
+                "source": "https://github.com/helsingborg-stad/attachment-revisions/tree/3.0.15"
             },
-            "time": "2026-09-09T11:29:06+00:00"
+            "time": "2026-12-07T12:44:16+00:00"
         },
         {
             "name": "helsingborg-stad/better-post-ui",
-            "version": "3.1.6",
+            "version": "3.1.8",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/better-post-UI.git",
-                "reference": "1a1733a5ebea6cd8f46905b7acc609390255fc07"
+                "reference": "a75a9e2dcb118a814d85d160271d0e412d8ed2c1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/better-post-UI/zipball/1a1733a5ebea6cd8f46905b7acc609390255fc07",
-                "reference": "1a1733a5ebea6cd8f46905b7acc609390255fc07",
+                "url": "https://api.github.com/repos/helsingborg-stad/better-post-UI/zipball/a75a9e2dcb118a814d85d160271d0e412d8ed2c1",
+                "reference": "a75a9e2dcb118a814d85d160271d0e412d8ed2c1",
                 "shasum": ""
             },
             "require": {
-                "helsingborg-stad/wpservice": "^2.0",
+                "helsingborg-stad/wpservice": "^3.0",
                 "helsingborg-stad/wputilservice": "^0.3",
                 "php": ">=8.2"
             },
@@ -2239,26 +2239,27 @@
             "description": "Improves the UI and UX of the WordPress admin post form.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/better-post-UI/issues",
-                "source": "https://github.com/helsingborg-stad/better-post-UI/tree/3.1.6"
+                "source": "https://github.com/helsingborg-stad/better-post-UI/tree/3.1.8"
             },
-            "time": "2026-09-10T06:39:46+00:00"
+            "time": "2026-12-07T12:45:26+00:00"
         },
         {
             "name": "helsingborg-stad/blade",
-            "version": "3.5.2",
+            "version": "3.6.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/Blade.git",
-                "reference": "72358045ae3c537d672541affb1b63d50bcb8742"
+                "reference": "68772cfda069969de138710a528da94eea833da0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/Blade/zipball/72358045ae3c537d672541affb1b63d50bcb8742",
-                "reference": "72358045ae3c537d672541affb1b63d50bcb8742",
+                "url": "https://api.github.com/repos/helsingborg-stad/Blade/zipball/68772cfda069969de138710a528da94eea833da0",
+                "reference": "68772cfda069969de138710a528da94eea833da0",
                 "shasum": ""
             },
             "require": {
-                "illuminate/view": "^8.0.0",
+                "illuminate/config": "^8.0|^11.0|^12.0|^13.0",
+                "illuminate/view": "^8.0|^11.0|^12.0|^13.0",
                 "php": "^7.4|^8.0"
             },
             "require-dev": {
@@ -2293,28 +2294,28 @@
             ],
             "support": {
                 "issues": "https://github.com/helsingborg-stad/blade/issues",
-                "source": "https://github.com/helsingborg-stad/Blade/tree/3.5.2"
+                "source": "https://github.com/helsingborg-stad/Blade/tree/3.6.0"
             },
-            "time": "2026-11-06T09:01:38+00:00"
+            "time": "2026-12-10T09:07:33+00:00"
         },
         {
             "name": "helsingborg-stad/broken-link-detector",
-            "version": "4.2.34",
+            "version": "4.2.36",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/broken-link-detector.git",
-                "reference": "a8f289bbb198b1960c3d279847b16b0352260102"
+                "reference": "27441296f974d4fc7154224e6501ad5543b1f41d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/broken-link-detector/zipball/a8f289bbb198b1960c3d279847b16b0352260102",
-                "reference": "a8f289bbb198b1960c3d279847b16b0352260102",
+                "url": "https://api.github.com/repos/helsingborg-stad/broken-link-detector/zipball/27441296f974d4fc7154224e6501ad5543b1f41d",
+                "reference": "27441296f974d4fc7154224e6501ad5543b1f41d",
                 "shasum": ""
             },
             "require": {
                 "helsingborg-stad/acf-export-manager": ">=1.0.0",
                 "helsingborg-stad/acfservice": "^1.3.0",
-                "helsingborg-stad/wpservice": "^2.0",
+                "helsingborg-stad/wpservice": "^3.0",
                 "helsingborg-stad/wputilservice": "^0.3",
                 "php": ">=8.2",
                 "symfony/polyfill-intl-idn": "1.38.1"
@@ -2361,32 +2362,33 @@
             "description": "Detects broken links",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/broken-link-detector/issues",
-                "source": "https://github.com/helsingborg-stad/broken-link-detector/tree/4.2.34"
+                "source": "https://github.com/helsingborg-stad/broken-link-detector/tree/4.2.36"
             },
-            "time": "2026-12-03T06:20:15+00:00"
+            "time": "2026-12-07T12:45:36+00:00"
         },
         {
             "name": "helsingborg-stad/component-library",
-            "version": "5.52.0",
+            "version": "6.3.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/component-library.git",
-                "reference": "e3643aa8897322ce6b453b8f36c861b5460fae75"
+                "reference": "aa674e2e634127ac36809ccfc4bffe738e9c1208"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/component-library/zipball/e3643aa8897322ce6b453b8f36c861b5460fae75",
-                "reference": "e3643aa8897322ce6b453b8f36c861b5460fae75",
+                "url": "https://api.github.com/repos/helsingborg-stad/component-library/zipball/aa674e2e634127ac36809ccfc4bffe738e9c1208",
+                "reference": "aa674e2e634127ac36809ccfc4bffe738e9c1208",
                 "shasum": ""
             },
             "require": {
                 "helsingborg-stad/blade": "^3.5.0",
                 "helsingborg-stad/material-design-icons-json-svg-font-reduced": "^1.0",
-                "helsingborg-stad/wpservice": "^2.0",
-                "php": "^8.0"
+                "helsingborg-stad/wpservice": "^3.0",
+                "php": "^8.2|^8.3|^8.4|^8.5"
             },
             "require-dev": {
                 "carthage-software/mago": "^1.0.0-rc.3",
+                "doctrine/instantiator": "2.0.*",
                 "mockery/mockery": "^1.6",
                 "phpunit/phpunit": "^9.6"
             },
@@ -2409,9 +2411,9 @@
             "description": "A library of components for use in WordPress",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/component-library/issues",
-                "source": "https://github.com/helsingborg-stad/component-library/tree/5.52.0"
+                "source": "https://github.com/helsingborg-stad/component-library/tree/6.3.1"
             },
-            "time": "2026-12-04T08:09:43+00:00"
+            "time": "2026-12-10T09:35:46+00:00"
         },
         {
             "name": "helsingborg-stad/coordinate-transformation-library",
@@ -2462,20 +2464,20 @@
         },
         {
             "name": "helsingborg-stad/custom-short-links",
-            "version": "3.1.0",
+            "version": "3.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/custom-short-links.git",
-                "reference": "53be3ee929f43ebb155a7ecfc9a8f4effa5a01b0"
+                "reference": "1fa8640e4eb0f5bb0890f5f3916a6dd297a87749"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/custom-short-links/zipball/53be3ee929f43ebb155a7ecfc9a8f4effa5a01b0",
-                "reference": "53be3ee929f43ebb155a7ecfc9a8f4effa5a01b0",
+                "url": "https://api.github.com/repos/helsingborg-stad/custom-short-links/zipball/1fa8640e4eb0f5bb0890f5f3916a6dd297a87749",
+                "reference": "1fa8640e4eb0f5bb0890f5f3916a6dd297a87749",
                 "shasum": ""
             },
             "require": {
-                "helsingborg-stad/wpservice": "^2.0",
+                "helsingborg-stad/wpservice": "^3.0",
                 "helsingborg-stad/wputilservice": "^0.3"
             },
             "require-dev": {
@@ -2504,28 +2506,28 @@
             "description": "Create shortlinks for any type of content",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/custom-short-links/issues",
-                "source": "https://github.com/helsingborg-stad/custom-short-links/tree/3.1.0"
+                "source": "https://github.com/helsingborg-stad/custom-short-links/tree/3.1.2"
             },
-            "time": "2026-09-14T08:45:30+00:00"
+            "time": "2026-12-07T12:44:18+00:00"
         },
         {
             "name": "helsingborg-stad/customer-feedback",
-            "version": "4.2.16",
+            "version": "4.2.18",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/Customer-feedback.git",
-                "reference": "e00109805861bdfca24a47c063577ec1a30581a6"
+                "reference": "561594d845c5e8dc3dabf36e2490c9fee08b37cf"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/Customer-feedback/zipball/e00109805861bdfca24a47c063577ec1a30581a6",
-                "reference": "e00109805861bdfca24a47c063577ec1a30581a6",
+                "url": "https://api.github.com/repos/helsingborg-stad/Customer-feedback/zipball/561594d845c5e8dc3dabf36e2490c9fee08b37cf",
+                "reference": "561594d845c5e8dc3dabf36e2490c9fee08b37cf",
                 "shasum": ""
             },
             "require": {
                 "helsingborg-stad/acf-export-manager": ">=1.0.0",
-                "helsingborg-stad/component-library": "^5.0.0",
-                "helsingborg-stad/wpservice": "^2.0",
+                "helsingborg-stad/component-library": "^6.0.0",
+                "helsingborg-stad/wpservice": "^3.0",
                 "helsingborg-stad/wputilservice": "^0.3"
             },
             "require-dev": {
@@ -2554,9 +2556,9 @@
             "description": "This WordPress plugin adds a feedback form to the end of every page (or any other activated post type).",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/Customer-feedback/issues",
-                "source": "https://github.com/helsingborg-stad/Customer-feedback/tree/4.2.16"
+                "source": "https://github.com/helsingborg-stad/Customer-feedback/tree/4.2.18"
             },
-            "time": "2026-12-03T06:19:32+00:00"
+            "time": "2026-12-07T13:29:56+00:00"
         },
         {
             "name": "helsingborg-stad/force-ssl",
@@ -2691,27 +2693,26 @@
         },
         {
             "name": "helsingborg-stad/like-posts",
-            "version": "3.1.17",
+            "version": "3.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/modularity-like.git",
-                "reference": "479aa46207da7ddb0c589caf4e3506231744f3ba"
+                "reference": "6155d4f9327ef071a1a8a4879bcfae05a4639845"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/modularity-like/zipball/479aa46207da7ddb0c589caf4e3506231744f3ba",
-                "reference": "479aa46207da7ddb0c589caf4e3506231744f3ba",
+                "url": "https://api.github.com/repos/helsingborg-stad/modularity-like/zipball/6155d4f9327ef071a1a8a4879bcfae05a4639845",
+                "reference": "6155d4f9327ef071a1a8a4879bcfae05a4639845",
                 "shasum": ""
             },
             "require": {
                 "helsingborg-stad/acfservice": "^1.3",
-                "helsingborg-stad/wpservice": "^2.0",
+                "helsingborg-stad/wpservice": "^3.0",
                 "helsingborg-stad/wputilservice": "^0.3"
             },
             "require-dev": {
                 "brain/monkey": "^2.6",
                 "carthage-software/mago": "^1.0.0-rc.3",
-                "helsingborg-stad/municipio": "^7.101.0",
                 "phpunit/phpunit": "^11.5"
             },
             "suggest": {
@@ -2750,9 +2751,9 @@
             "description": "Lets the users like a post.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/modularity-like/issues",
-                "source": "https://github.com/helsingborg-stad/modularity-like/tree/3.1.17"
+                "source": "https://github.com/helsingborg-stad/modularity-like/tree/3.2.0"
             },
-            "time": "2026-12-03T12:28:43+00:00"
+            "time": "2026-12-11T08:24:03+00:00"
         },
         {
             "name": "helsingborg-stad/lix-calculator",
@@ -2978,20 +2979,20 @@
         },
         {
             "name": "helsingborg-stad/modularity-contact-banner",
-            "version": "4.1.0",
+            "version": "4.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/modularity-contact-banner.git",
-                "reference": "4c9ae845bfc791fae96c5057a035f3310b73c5a4"
+                "reference": "907a885b4002622bfd49931feed8142c7889203f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/modularity-contact-banner/zipball/4c9ae845bfc791fae96c5057a035f3310b73c5a4",
-                "reference": "4c9ae845bfc791fae96c5057a035f3310b73c5a4",
+                "url": "https://api.github.com/repos/helsingborg-stad/modularity-contact-banner/zipball/907a885b4002622bfd49931feed8142c7889203f",
+                "reference": "907a885b4002622bfd49931feed8142c7889203f",
                 "shasum": ""
             },
             "require": {
-                "helsingborg-stad/wpservice": "^2.0",
+                "helsingborg-stad/wpservice": "^3.0",
                 "helsingborg-stad/wputilservice": "^0.3"
             },
             "require-dev": {
@@ -3030,26 +3031,26 @@
             "description": "Contact Banner",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/modularity-contact-banner/issues",
-                "source": "https://github.com/helsingborg-stad/modularity-contact-banner/tree/4.1.0"
+                "source": "https://github.com/helsingborg-stad/modularity-contact-banner/tree/4.1.2"
             },
-            "time": "2026-11-16T13:59:05+00:00"
+            "time": "2026-12-07T12:43:59+00:00"
         },
         {
             "name": "helsingborg-stad/modularity-entryscape",
-            "version": "5.0.24",
+            "version": "5.0.26",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/modularity-entryscape.git",
-                "reference": "019c7ab563eb34f21b5a1e01f14d2bad61b626d1"
+                "reference": "3a51886bb4871ee04c92e31dee57de9b648b7adf"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/modularity-entryscape/zipball/019c7ab563eb34f21b5a1e01f14d2bad61b626d1",
-                "reference": "019c7ab563eb34f21b5a1e01f14d2bad61b626d1",
+                "url": "https://api.github.com/repos/helsingborg-stad/modularity-entryscape/zipball/3a51886bb4871ee04c92e31dee57de9b648b7adf",
+                "reference": "3a51886bb4871ee04c92e31dee57de9b648b7adf",
                 "shasum": ""
             },
             "require": {
-                "helsingborg-stad/wpservice": "^2.0",
+                "helsingborg-stad/wpservice": "^3.0",
                 "helsingborg-stad/wputilservice": "^0.3"
             },
             "require-dev": {
@@ -3088,27 +3089,27 @@
             "description": "Modularity Entryscape",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/modularity-entryscape/issues",
-                "source": "https://github.com/helsingborg-stad/modularity-entryscape/tree/5.0.24"
+                "source": "https://github.com/helsingborg-stad/modularity-entryscape/tree/5.0.26"
             },
-            "time": "2026-09-28T11:53:29+00:00"
+            "time": "2026-12-07T12:44:34+00:00"
         },
         {
             "name": "helsingborg-stad/modularity-form-builder",
-            "version": "4.0.30",
+            "version": "4.0.32",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/modularity-form-builder.git",
-                "reference": "9310afa9d1ca8947f516ae11525f81bd51b51e8c"
+                "reference": "cba0855c7f8d5764fa763a5a496d07507c668406"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/modularity-form-builder/zipball/9310afa9d1ca8947f516ae11525f81bd51b51e8c",
-                "reference": "9310afa9d1ca8947f516ae11525f81bd51b51e8c",
+                "url": "https://api.github.com/repos/helsingborg-stad/modularity-form-builder/zipball/cba0855c7f8d5764fa763a5a496d07507c668406",
+                "reference": "cba0855c7f8d5764fa763a5a496d07507c668406",
                 "shasum": ""
             },
             "require": {
                 "helsingborg-stad/acf-export-manager": ">=1.0.0",
-                "helsingborg-stad/wpservice": "^2.0",
+                "helsingborg-stad/wpservice": "^3.0",
                 "helsingborg-stad/wputilservice": "^0.3"
             },
             "require-dev": {
@@ -3154,29 +3155,29 @@
             ],
             "support": {
                 "issues": "https://github.com/helsingborg-stad/modularity-form-builder/issues",
-                "source": "https://github.com/helsingborg-stad/modularity-form-builder/tree/4.0.30"
+                "source": "https://github.com/helsingborg-stad/modularity-form-builder/tree/4.0.32"
             },
-            "time": "2026-11-12T14:06:42+00:00"
+            "time": "2026-12-07T12:45:28+00:00"
         },
         {
             "name": "helsingborg-stad/modularity-frontend-form",
-            "version": "0.84.34",
+            "version": "0.84.38",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/modularity-frontend-form.git",
-                "reference": "8c0328dead7d1cfbc555f94eebffd2dab36c46a3"
+                "reference": "971aadb6ba3fd435ed30c3845312186c75c642e4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/modularity-frontend-form/zipball/8c0328dead7d1cfbc555f94eebffd2dab36c46a3",
-                "reference": "8c0328dead7d1cfbc555f94eebffd2dab36c46a3",
+                "url": "https://api.github.com/repos/helsingborg-stad/modularity-frontend-form/zipball/971aadb6ba3fd435ed30c3845312186c75c642e4",
+                "reference": "971aadb6ba3fd435ed30c3845312186c75c642e4",
                 "shasum": ""
             },
             "require": {
                 "adbario/php-dot-notation": "^3.5",
                 "helsingborg-stad/acfservice": "^1.3.0",
                 "helsingborg-stad/psr-logger": "^0.2.2",
-                "helsingborg-stad/wpservice": "^2.0",
+                "helsingborg-stad/wpservice": "^3.0",
                 "psr/log": "^1.0 || ^2.0 || ^3.0"
             },
             "require-dev": {
@@ -3207,29 +3208,29 @@
             "description": "Frontend Form for Modularity.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/modularity-frontend-form/issues",
-                "source": "https://github.com/helsingborg-stad/modularity-frontend-form/tree/0.84.34"
+                "source": "https://github.com/helsingborg-stad/modularity-frontend-form/tree/0.84.38"
             },
-            "time": "2026-11-19T14:42:01+00:00"
+            "time": "2026-12-09T12:00:14+00:00"
         },
         {
             "name": "helsingborg-stad/modularity-guides",
-            "version": "5.2.0",
+            "version": "5.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/modularity-guides.git",
-                "reference": "03e3ae035ccbc7b4d70000e3ecc587aa742495dd"
+                "reference": "e511561e8032466384bac35b5fcc3fd6108c5d1f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/modularity-guides/zipball/03e3ae035ccbc7b4d70000e3ecc587aa742495dd",
-                "reference": "03e3ae035ccbc7b4d70000e3ecc587aa742495dd",
+                "url": "https://api.github.com/repos/helsingborg-stad/modularity-guides/zipball/e511561e8032466384bac35b5fcc3fd6108c5d1f",
+                "reference": "e511561e8032466384bac35b5fcc3fd6108c5d1f",
                 "shasum": ""
             },
             "require": {
                 "helsingborg-stad/acf-export-manager": "^1.0.12",
                 "helsingborg-stad/acfservice": "^1.0",
                 "helsingborg-stad/coordinate-transformation-library": "^1.0.1",
-                "helsingborg-stad/wpservice": "^2.0",
+                "helsingborg-stad/wpservice": "^3.0",
                 "helsingborg-stad/wputilservice": "^0.3",
                 "php": ">=8.2",
                 "phpseclib/phpseclib": "^3.0.0"
@@ -3274,27 +3275,27 @@
             "description": "Addon for Modularity for creating guides",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/modularity-guides/issues",
-                "source": "https://github.com/helsingborg-stad/modularity-guides/tree/5.2.0"
+                "source": "https://github.com/helsingborg-stad/modularity-guides/tree/5.2.2"
             },
-            "time": "2026-11-25T10:05:46+00:00"
+            "time": "2026-12-07T12:45:39+00:00"
         },
         {
             "name": "helsingborg-stad/modularity-json-render",
-            "version": "4.2.4",
+            "version": "4.2.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/modularity-json-render.git",
-                "reference": "fddfa306f8c4e61a88928dfca9576f15b6dc1074"
+                "reference": "dc81352ca2e59efc5baeb21e25716afa583eebc4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/modularity-json-render/zipball/fddfa306f8c4e61a88928dfca9576f15b6dc1074",
-                "reference": "fddfa306f8c4e61a88928dfca9576f15b6dc1074",
+                "url": "https://api.github.com/repos/helsingborg-stad/modularity-json-render/zipball/dc81352ca2e59efc5baeb21e25716afa583eebc4",
+                "reference": "dc81352ca2e59efc5baeb21e25716afa583eebc4",
                 "shasum": ""
             },
             "require": {
                 "helsingborg-stad/acf-export-manager": ">=1.0.0",
-                "helsingborg-stad/wpservice": "^2.0",
+                "helsingborg-stad/wpservice": "^3.0",
                 "helsingborg-stad/wputilservice": "^0.3"
             },
             "require-dev": {
@@ -3333,31 +3334,30 @@
             ],
             "support": {
                 "issues": "https://github.com/helsingborg-stad/modularity-json-render/issues",
-                "source": "https://github.com/helsingborg-stad/modularity-json-render/tree/4.2.4"
+                "source": "https://github.com/helsingborg-stad/modularity-json-render/tree/4.2.6"
             },
-            "time": "2026-11-26T06:51:31+00:00"
+            "time": "2026-12-07T12:45:45+00:00"
         },
         {
             "name": "helsingborg-stad/modularity-open-street-map",
-            "version": "3.1.34",
+            "version": "3.1.36",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/modularity-openstreetmap.git",
-                "reference": "f577f57bdd2e3be9c2456985e6b56d9aac29f9f3"
+                "reference": "3ed53826ef4c94a56414e8b032e6e9938b8aa1a2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/modularity-openstreetmap/zipball/f577f57bdd2e3be9c2456985e6b56d9aac29f9f3",
-                "reference": "f577f57bdd2e3be9c2456985e6b56d9aac29f9f3",
+                "url": "https://api.github.com/repos/helsingborg-stad/modularity-openstreetmap/zipball/3ed53826ef4c94a56414e8b032e6e9938b8aa1a2",
+                "reference": "3ed53826ef4c94a56414e8b032e6e9938b8aa1a2",
                 "shasum": ""
             },
             "require": {
-                "helsingborg-stad/wpservice": "^2.0",
+                "helsingborg-stad/wpservice": "^3.0",
                 "helsingborg-stad/wputilservice": "^0.3"
             },
             "require-dev": {
                 "carthage-software/mago": "^1.0.0-rc.3",
-                "helsingborg-stad/municipio": "^7.101.0",
                 "phpunit/phpunit": "^11.5"
             },
             "suggest": {
@@ -3392,26 +3392,26 @@
             "description": "Open Street Map integration",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/modularity-openstreetmap/issues",
-                "source": "https://github.com/helsingborg-stad/modularity-openstreetmap/tree/3.1.34"
+                "source": "https://github.com/helsingborg-stad/modularity-openstreetmap/tree/3.1.36"
             },
-            "time": "2026-12-03T11:55:31+00:00"
+            "time": "2026-12-07T12:54:15+00:00"
         },
         {
             "name": "helsingborg-stad/modularity-products",
-            "version": "4.0.8",
+            "version": "4.0.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/modularity-products.git",
-                "reference": "aeb1f576c0a12c38bcdb1fa4716a75f59ce52891"
+                "reference": "b2c1596ea72c0bd8b663ed1d66c70e244a9e00b0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/modularity-products/zipball/aeb1f576c0a12c38bcdb1fa4716a75f59ce52891",
-                "reference": "aeb1f576c0a12c38bcdb1fa4716a75f59ce52891",
+                "url": "https://api.github.com/repos/helsingborg-stad/modularity-products/zipball/b2c1596ea72c0bd8b663ed1d66c70e244a9e00b0",
+                "reference": "b2c1596ea72c0bd8b663ed1d66c70e244a9e00b0",
                 "shasum": ""
             },
             "require": {
-                "helsingborg-stad/wpservice": "^2.0",
+                "helsingborg-stad/wpservice": "^3.0",
                 "helsingborg-stad/wputilservice": "^0.3"
             },
             "require-dev": {
@@ -3450,26 +3450,26 @@
             "description": "An addon for displaying products.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/modularity-products/issues",
-                "source": "https://github.com/helsingborg-stad/modularity-products/tree/4.0.8"
+                "source": "https://github.com/helsingborg-stad/modularity-products/tree/4.0.10"
             },
-            "time": "2026-09-28T11:54:17+00:00"
+            "time": "2026-12-07T12:44:19+00:00"
         },
         {
             "name": "helsingborg-stad/modularity-recommend",
-            "version": "4.2.8",
+            "version": "4.2.12",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/modularity-recommend.git",
-                "reference": "4655ea9d390fe16cd0bdc9d4a90370582d885a1f"
+                "reference": "60b99c09433ef466886c1534d6ecd79f0e88f1f2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/modularity-recommend/zipball/4655ea9d390fe16cd0bdc9d4a90370582d885a1f",
-                "reference": "4655ea9d390fe16cd0bdc9d4a90370582d885a1f",
+                "url": "https://api.github.com/repos/helsingborg-stad/modularity-recommend/zipball/60b99c09433ef466886c1534d6ecd79f0e88f1f2",
+                "reference": "60b99c09433ef466886c1534d6ecd79f0e88f1f2",
                 "shasum": ""
             },
             "require": {
-                "helsingborg-stad/wpservice": "^2.0",
+                "helsingborg-stad/wpservice": "^3.0",
                 "helsingborg-stad/wputilservice": "^0.3"
             },
             "require-dev": {
@@ -3508,27 +3508,27 @@
             "description": "Modularity RekAI",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/modularity-recommend/issues",
-                "source": "https://github.com/helsingborg-stad/modularity-recommend/tree/4.2.8"
+                "source": "https://github.com/helsingborg-stad/modularity-recommend/tree/4.2.12"
             },
-            "time": "2026-11-12T14:10:54+00:00"
+            "time": "2026-12-09T11:56:20+00:00"
         },
         {
             "name": "helsingborg-stad/modularity-sections",
-            "version": "4.1.0",
+            "version": "4.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/modularity-sections.git",
-                "reference": "fc71d9d0dda52e02cd9f666bcc55b33a0855d2f5"
+                "reference": "005e699155d566b276ae6218ee2a44a41cbe20b8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/modularity-sections/zipball/fc71d9d0dda52e02cd9f666bcc55b33a0855d2f5",
-                "reference": "fc71d9d0dda52e02cd9f666bcc55b33a0855d2f5",
+                "url": "https://api.github.com/repos/helsingborg-stad/modularity-sections/zipball/005e699155d566b276ae6218ee2a44a41cbe20b8",
+                "reference": "005e699155d566b276ae6218ee2a44a41cbe20b8",
                 "shasum": ""
             },
             "require": {
                 "helsingborg-stad/acf-export-manager": ">=1.0.0",
-                "helsingborg-stad/wpservice": "^2.0",
+                "helsingborg-stad/wpservice": "^3.0",
                 "helsingborg-stad/wputilservice": "^0.3"
             },
             "require-dev": {
@@ -3570,26 +3570,26 @@
             ],
             "support": {
                 "issues": "https://github.com/helsingborg-stad/modularity-sections/issues",
-                "source": "https://github.com/helsingborg-stad/modularity-sections/tree/4.1.0"
+                "source": "https://github.com/helsingborg-stad/modularity-sections/tree/4.1.2"
             },
-            "time": "2026-11-11T15:47:12+00:00"
+            "time": "2026-12-07T12:44:11+00:00"
         },
         {
             "name": "helsingborg-stad/modularity-testimonials",
-            "version": "4.0.6",
+            "version": "4.0.8",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/modularity-testimonials.git",
-                "reference": "1ad7c5f9a5779645e247bad7bf11cbe63a34fe4d"
+                "reference": "4f4df1ecc33d9b8085748c3afd31fed982d30d94"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/modularity-testimonials/zipball/1ad7c5f9a5779645e247bad7bf11cbe63a34fe4d",
-                "reference": "1ad7c5f9a5779645e247bad7bf11cbe63a34fe4d",
+                "url": "https://api.github.com/repos/helsingborg-stad/modularity-testimonials/zipball/4f4df1ecc33d9b8085748c3afd31fed982d30d94",
+                "reference": "4f4df1ecc33d9b8085748c3afd31fed982d30d94",
                 "shasum": ""
             },
             "require": {
-                "helsingborg-stad/wpservice": "^2.0",
+                "helsingborg-stad/wpservice": "^3.0",
                 "helsingborg-stad/wputilservice": "^0.3"
             },
             "require-dev": {
@@ -3627,26 +3627,26 @@
             ],
             "support": {
                 "issues": "https://github.com/helsingborg-stad/modularity-testimonials/issues",
-                "source": "https://github.com/helsingborg-stad/modularity-testimonials/tree/4.0.6"
+                "source": "https://github.com/helsingborg-stad/modularity-testimonials/tree/4.0.8"
             },
-            "time": "2026-09-10T07:07:51+00:00"
+            "time": "2026-12-07T12:44:19+00:00"
         },
         {
             "name": "helsingborg-stad/modularity-timeline",
-            "version": "5.1.0",
+            "version": "5.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/modularity-timeline.git",
-                "reference": "c7f65ceb62ab4e08542cafcf19b000356eaf57f5"
+                "reference": "acda01fe406fa07eb847d2b72306782b74382d75"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/modularity-timeline/zipball/c7f65ceb62ab4e08542cafcf19b000356eaf57f5",
-                "reference": "c7f65ceb62ab4e08542cafcf19b000356eaf57f5",
+                "url": "https://api.github.com/repos/helsingborg-stad/modularity-timeline/zipball/acda01fe406fa07eb847d2b72306782b74382d75",
+                "reference": "acda01fe406fa07eb847d2b72306782b74382d75",
                 "shasum": ""
             },
             "require": {
-                "helsingborg-stad/wpservice": "^2.0",
+                "helsingborg-stad/wpservice": "^3.0",
                 "helsingborg-stad/wputilservice": "^0.3"
             },
             "require-dev": {
@@ -3685,9 +3685,9 @@
             "description": "A module to display a timeline.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/modularity-timeline/issues",
-                "source": "https://github.com/helsingborg-stad/modularity-timeline/tree/5.1.0"
+                "source": "https://github.com/helsingborg-stad/modularity-timeline/tree/5.1.2"
             },
-            "time": "2026-11-27T15:01:06+00:00"
+            "time": "2026-12-07T12:44:33+00:00"
         },
         {
             "name": "helsingborg-stad/multi-network-urls",
@@ -3759,45 +3759,45 @@
         },
         {
             "name": "helsingborg-stad/municipio",
-            "version": "8.1.0",
+            "version": "8.8.27",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/Municipio.git",
-                "reference": "6907d622fc6de18473f4031b37c507feae828ec1"
+                "reference": "96ba85cb75eeaed64e276265a4190289869c77c1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/Municipio/zipball/6907d622fc6de18473f4031b37c507feae828ec1",
-                "reference": "6907d622fc6de18473f4031b37c507feae828ec1",
+                "url": "https://api.github.com/repos/helsingborg-stad/Municipio/zipball/96ba85cb75eeaed64e276265a4190289869c77c1",
+                "reference": "96ba85cb75eeaed64e276265a4190289869c77c1",
                 "shasum": ""
             },
             "require": {
-                "algolia/algoliasearch-client-php": "4.55.1",
+                "algolia/algoliasearch-client-php": "4.56.0",
                 "astrotomic/php-deepface": "0.5.0",
                 "clark-nikdel-powell/post-type-select-for-acf": "dev-master",
                 "composer/installers": "^2.3",
                 "dompdf/dompdf": "v3.1.6",
                 "enshrined/svg-sanitize": "dev-master",
-                "firebase/php-jwt": "v7.2.2",
+                "firebase/php-jwt": "v7.3.0",
                 "freshleafmedia/autofocus": "^1.0",
                 "helsingborg-stad/acf-export-manager": ">=1.0.0",
                 "helsingborg-stad/acf-select-image-field": "1.6.2",
                 "helsingborg-stad/acfservice": "^1.0.0",
                 "helsingborg-stad/psr-logger": "^0.2.9",
                 "helsingborg-stad/schema-library": "1.0.0",
-                "helsingborg-stad/styleguide": "3.56.8",
-                "helsingborg-stad/wpservice": "^2.0.0",
-                "helsingborg-stad/wputilservice": "0.3.5",
+                "helsingborg-stad/styleguide": "4.3.10",
+                "helsingborg-stad/wpservice": "^3.0",
+                "helsingborg-stad/wputilservice": "0.3.6",
                 "jeradin/acf-dynamic-table-field": "dev-master",
                 "jeradin/acf-website-field": "dev-master",
                 "johannheyne/advanced-custom-fields-table-field": "dev-master",
                 "landrok/language-detector": "dev-master",
-                "league/commonmark": "2.10.11",
+                "league/commonmark": "2.10.12",
                 "league/config": "v1.2.0",
                 "ooksanen/acf-focuspoint": "1.2.3",
                 "php": "^8.2",
                 "pragmarx/ia-arr": "^7.3",
-                "symfony/polyfill-mbstring": "v1.43.3",
+                "symfony/polyfill-mbstring": "v1.44.1",
                 "symfony/polyfill-php80": "v1.43.0"
             },
             "require-dev": {
@@ -3861,27 +3861,27 @@
             "description": "A bootstrap theme for creating municipality sites.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/Municipio/issues",
-                "source": "https://github.com/helsingborg-stad/Municipio/tree/8.1.0"
+                "source": "https://github.com/helsingborg-stad/Municipio/tree/8.8.27"
             },
-            "time": "2026-12-04T12:12:15+00:00"
+            "time": "2026-12-11T12:19:50+00:00"
         },
         {
             "name": "helsingborg-stad/municipio-clone",
-            "version": "v1.6.8",
+            "version": "v1.6.9",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/municipio-clone.git",
-                "reference": "6d931d96aa115e45942660aea76550d3125a781d"
+                "reference": "c946c28dc38ee106f69b2da2b93576b6bf7a0181"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/municipio-clone/zipball/6d931d96aa115e45942660aea76550d3125a781d",
-                "reference": "6d931d96aa115e45942660aea76550d3125a781d",
+                "url": "https://api.github.com/repos/helsingborg-stad/municipio-clone/zipball/c946c28dc38ee106f69b2da2b93576b6bf7a0181",
+                "reference": "c946c28dc38ee106f69b2da2b93576b6bf7a0181",
                 "shasum": ""
             },
             "require": {
                 "ext-sodium": "*",
-                "helsingborg-stad/wpservice": "2.0.9",
+                "helsingborg-stad/wpservice": "3.0.0",
                 "php": "^8.3"
             },
             "require-dev": {
@@ -3900,9 +3900,9 @@
             "description": "WordPress plugin that enables WP-CLI command for cloning remote WordPress sites.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/municipio-clone/issues",
-                "source": "https://github.com/helsingborg-stad/municipio-clone/tree/v1.6.8"
+                "source": "https://github.com/helsingborg-stad/municipio-clone/tree/v1.6.9"
             },
-            "time": "2026-11-24T11:12:54+00:00"
+            "time": "2026-12-07T13:51:00+00:00"
         },
         {
             "name": "helsingborg-stad/psr-logger",
@@ -3999,20 +3999,20 @@
         },
         {
             "name": "helsingborg-stad/s3-local-index",
-            "version": "1.2.1",
+            "version": "1.3.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/s3-local-index.git",
-                "reference": "f9a3a5e902cef358904c29638d9fea4763319d68"
+                "reference": "64816a2c00b08fefb77152ac624c35b7521b5dc0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/s3-local-index/zipball/f9a3a5e902cef358904c29638d9fea4763319d68",
-                "reference": "f9a3a5e902cef358904c29638d9fea4763319d68",
+                "url": "https://api.github.com/repos/helsingborg-stad/s3-local-index/zipball/64816a2c00b08fefb77152ac624c35b7521b5dc0",
+                "reference": "64816a2c00b08fefb77152ac624c35b7521b5dc0",
                 "shasum": ""
             },
             "require": {
-                "helsingborg-stad/wpservice": "^2.0"
+                "helsingborg-stad/wpservice": "^3.0"
             },
             "require-dev": {
                 "carthage-software/mago": "^1.0.0-rc.3",
@@ -4036,9 +4036,9 @@
             ],
             "support": {
                 "issues": "https://github.com/helsingborg-stad/s3-local-index/issues",
-                "source": "https://github.com/helsingborg-stad/s3-local-index/tree/1.2.1"
+                "source": "https://github.com/helsingborg-stad/s3-local-index/tree/1.3.3"
             },
-            "time": "2026-09-29T09:06:10+00:00"
+            "time": "2026-12-07T12:45:20+00:00"
         },
         {
             "name": "helsingborg-stad/s3-uploads-custom-endpoint",
@@ -4155,20 +4155,20 @@
         },
         {
             "name": "helsingborg-stad/styleguide",
-            "version": "3.56.8",
+            "version": "4.3.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/styleguide.git",
-                "reference": "d3c68858738de24441808b59349289104ab37d95"
+                "reference": "5e20867f7e11828385602c9883219b568bf895fd"
             },
             "dist": {
                 "type": "zip",
                 "url": "https://github.com/helsingborg-stad/styleguide/releases/download/%prettyVersion%/styleguide-%prettyVersion%.zip",
-                "reference": "d3c68858738de24441808b59349289104ab37d95"
+                "reference": "5e20867f7e11828385602c9883219b568bf895fd"
             },
             "require": {
                 "erusev/parsedown": "^1.7",
-                "helsingborg-stad/component-library": "5.52.0",
+                "helsingborg-stad/component-library": "6.3.1",
                 "php": "^8.2",
                 "ramsey/uuid": "4.10.0"
             },
@@ -4227,33 +4227,34 @@
             ],
             "support": {
                 "issues": "https://github.com/helsingborg-stad/styleguide/issues",
-                "source": "https://github.com/helsingborg-stad/styleguide/tree/3.56.8"
+                "source": "https://github.com/helsingborg-stad/styleguide/tree/4.3.10"
             },
-            "time": "2026-12-04T09:56:28+00:00"
+            "time": "2026-12-11T10:44:39+00:00"
         },
         {
             "name": "helsingborg-stad/visit-custom-posttypes-taxonomies",
-            "version": "2.0.11",
+            "version": "2.0.12",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/visit-custom-posttypes-taxonomies.git",
-                "reference": "510b6d1dacaf2175240548159f8afb1caf6908cd"
+                "reference": "a9feadc277c50661e5f980e6499d677988107390"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/visit-custom-posttypes-taxonomies/zipball/510b6d1dacaf2175240548159f8afb1caf6908cd",
-                "reference": "510b6d1dacaf2175240548159f8afb1caf6908cd",
+                "url": "https://api.github.com/repos/helsingborg-stad/visit-custom-posttypes-taxonomies/zipball/a9feadc277c50661e5f980e6499d677988107390",
+                "reference": "a9feadc277c50661e5f980e6499d677988107390",
                 "shasum": ""
             },
             "require": {
                 "composer/installers": "^2.3",
                 "helsingborg-stad/acf-export-manager": ">=1.0.0",
                 "helsingborg-stad/acfservice": "^1.0",
-                "helsingborg-stad/wpservice": "^2.0"
+                "helsingborg-stad/wpservice": "^3.0",
+                "php": "^8.2"
             },
             "require-dev": {
                 "carthage-software/mago": "^1.0.0-rc.3",
-                "helsingborg-stad/municipio": "^7.101.0",
+                "helsingborg-stad/municipio": "^8.4.8",
                 "php-stubs/wordpress-stubs": "^6.7",
                 "phpunit/phpunit": "^11.5"
             },
@@ -4286,27 +4287,27 @@
             "description": "Custom post types, taxonomies and ACF field groups",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/visit-custom-posttypes-taxonomies/issues",
-                "source": "https://github.com/helsingborg-stad/visit-custom-posttypes-taxonomies/tree/2.0.11"
+                "source": "https://github.com/helsingborg-stad/visit-custom-posttypes-taxonomies/tree/2.0.12"
             },
-            "time": "2026-12-03T12:08:19+00:00"
+            "time": "2026-12-07T13:57:31+00:00"
         },
         {
             "name": "helsingborg-stad/webhooks-manager",
-            "version": "1.3.3",
+            "version": "1.3.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/webhooks-manager.git",
-                "reference": "a41b30938d0550a5977d0a082779d148710c8e44"
+                "reference": "71282ae448b5f4e177d2d03ecba71f2c6390e39c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/webhooks-manager/zipball/a41b30938d0550a5977d0a082779d148710c8e44",
-                "reference": "a41b30938d0550a5977d0a082779d148710c8e44",
+                "url": "https://api.github.com/repos/helsingborg-stad/webhooks-manager/zipball/71282ae448b5f4e177d2d03ecba71f2c6390e39c",
+                "reference": "71282ae448b5f4e177d2d03ecba71f2c6390e39c",
                 "shasum": ""
             },
             "require": {
                 "helsingborg-stad/acf-export-manager": ">=1.0.0",
-                "helsingborg-stad/wpservice": "^2.0",
+                "helsingborg-stad/wpservice": "^3.0",
                 "helsingborg-stad/wputilservice": "^0.3",
                 "php": ">=8.2"
             },
@@ -4359,26 +4360,26 @@
             "description": "Create and manage webhooks from WordPress action hooks",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/webhooks-manager/issues",
-                "source": "https://github.com/helsingborg-stad/webhooks-manager/tree/1.3.3"
+                "source": "https://github.com/helsingborg-stad/webhooks-manager/tree/1.3.4"
             },
-            "time": "2026-09-24T11:05:21+00:00"
+            "time": "2026-12-07T12:49:32+00:00"
         },
         {
             "name": "helsingborg-stad/wp-page-for-post-type",
-            "version": "2.0.16",
+            "version": "2.0.18",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/wp-page-for-posttype.git",
-                "reference": "573bcb96ceef926c82b29629e042879b2b194b5a"
+                "reference": "e8a48adc1c599be801d275f5a1814076fdec2c8d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/wp-page-for-posttype/zipball/573bcb96ceef926c82b29629e042879b2b194b5a",
-                "reference": "573bcb96ceef926c82b29629e042879b2b194b5a",
+                "url": "https://api.github.com/repos/helsingborg-stad/wp-page-for-posttype/zipball/e8a48adc1c599be801d275f5a1814076fdec2c8d",
+                "reference": "e8a48adc1c599be801d275f5a1814076fdec2c8d",
                 "shasum": ""
             },
             "require": {
-                "helsingborg-stad/wpservice": "^2.0",
+                "helsingborg-stad/wpservice": "^3.0",
                 "helsingborg-stad/wputilservice": "^0.3",
                 "php": ">=8.2"
             },
@@ -4411,26 +4412,26 @@
             ],
             "support": {
                 "issues": "https://github.com/helsingborg-stad/wp-page-for-posttype/issues",
-                "source": "https://github.com/helsingborg-stad/wp-page-for-posttype/tree/2.0.16"
+                "source": "https://github.com/helsingborg-stad/wp-page-for-posttype/tree/2.0.18"
             },
-            "time": "2026-09-10T07:08:11+00:00"
+            "time": "2026-12-07T12:43:59+00:00"
         },
         {
             "name": "helsingborg-stad/wp-search-statistics",
-            "version": "1.0.8",
+            "version": "1.0.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/search-statistics.git",
-                "reference": "5f4e4e5647d1a53004991ff468981d30ffe8968c"
+                "reference": "cbb3d7a522427ab4f624e7cfa0eea477f51ecd3d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/search-statistics/zipball/5f4e4e5647d1a53004991ff468981d30ffe8968c",
-                "reference": "5f4e4e5647d1a53004991ff468981d30ffe8968c",
+                "url": "https://api.github.com/repos/helsingborg-stad/search-statistics/zipball/cbb3d7a522427ab4f624e7cfa0eea477f51ecd3d",
+                "reference": "cbb3d7a522427ab4f624e7cfa0eea477f51ecd3d",
                 "shasum": ""
             },
             "require": {
-                "helsingborg-stad/wpservice": "^2.0",
+                "helsingborg-stad/wpservice": "^3.0",
                 "helsingborg-stad/wputilservice": "^0.3",
                 "php": ">=8.2"
             },
@@ -4460,9 +4461,9 @@
             "description": "Adds search statistics for WordPress",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/search-statistics/issues",
-                "source": "https://github.com/helsingborg-stad/search-statistics/tree/1.0.8"
+                "source": "https://github.com/helsingborg-stad/search-statistics/tree/1.0.10"
             },
-            "time": "2026-09-10T06:39:28+00:00"
+            "time": "2026-12-07T12:44:21+00:00"
         },
         {
             "name": "helsingborg-stad/wpmu-acf-fatal-error-when-used-too-early",
@@ -4577,20 +4578,21 @@
         },
         {
             "name": "helsingborg-stad/wpmu-disable-media-delete",
-            "version": "0.2.4",
+            "version": "1.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/wpmu-disable-media-delete.git",
-                "reference": "5aa19d057359d4ccfc6112d161e158b365a83f91"
+                "reference": "67805b3df7c9b66bd08b90d8a882b6249203a519"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/wpmu-disable-media-delete/zipball/5aa19d057359d4ccfc6112d161e158b365a83f91",
-                "reference": "5aa19d057359d4ccfc6112d161e158b365a83f91",
+                "url": "https://api.github.com/repos/helsingborg-stad/wpmu-disable-media-delete/zipball/67805b3df7c9b66bd08b90d8a882b6249203a519",
+                "reference": "67805b3df7c9b66bd08b90d8a882b6249203a519",
                 "shasum": ""
             },
             "require": {
-                "helsingborg-stad/wpservice": "^2.0"
+                "helsingborg-stad/wpservice": "^3.0",
+                "php": "^8.2"
             },
             "require-dev": {
                 "carthage-software/mago": "^1.6",
@@ -4615,9 +4617,9 @@
             "description": "Disable media delete by config. Typically useful in staging environments using same media files as production.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/wpmu-disable-media-delete/issues",
-                "source": "https://github.com/helsingborg-stad/wpmu-disable-media-delete/tree/0.2.4"
+                "source": "https://github.com/helsingborg-stad/wpmu-disable-media-delete/tree/1.0.0"
             },
-            "time": "2026-12-01T12:13:24+00:00"
+            "time": "2026-12-07T14:06:43+00:00"
         },
         {
             "name": "helsingborg-stad/wpmu-focus-point",
@@ -4899,22 +4901,22 @@
         },
         {
             "name": "helsingborg-stad/wpmu-security",
-            "version": "1.12.13",
+            "version": "1.12.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/wpmu-security.git",
-                "reference": "2fb2509c7567f5d9ec561365dfae62443f4b3981"
+                "reference": "cae7d631e58ffdbd3f2dc75dc95c6dab433673b3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/wpmu-security/zipball/2fb2509c7567f5d9ec561365dfae62443f4b3981",
-                "reference": "2fb2509c7567f5d9ec561365dfae62443f4b3981",
+                "url": "https://api.github.com/repos/helsingborg-stad/wpmu-security/zipball/cae7d631e58ffdbd3f2dc75dc95c6dab433673b3",
+                "reference": "cae7d631e58ffdbd3f2dc75dc95c6dab433673b3",
                 "shasum": ""
             },
             "require": {
                 "helsingborg-stad/acf-export-manager": "^1.0",
                 "helsingborg-stad/acfservice": "^1.3",
-                "helsingborg-stad/wpservice": "^2.0"
+                "helsingborg-stad/wpservice": "^3.0"
             },
             "require-dev": {
                 "brain/monkey": "^2.6",
@@ -4945,26 +4947,26 @@
             "description": "A WordPress MU Plugin for security enhancements",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/wpmu-security/issues",
-                "source": "https://github.com/helsingborg-stad/wpmu-security/tree/1.12.13"
+                "source": "https://github.com/helsingborg-stad/wpmu-security/tree/1.12.14"
             },
-            "time": "2026-12-01T14:23:34+00:00"
+            "time": "2026-12-07T12:44:24+00:00"
         },
         {
             "name": "helsingborg-stad/wpservice",
-            "version": "2.0.9",
+            "version": "3.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/wpservice.git",
-                "reference": "3ed37137b25defbc98e24904f8523ea2f86e3c24"
+                "reference": "a060553f063107137a93fbe6d274d9e3238a96c9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/wpservice/zipball/3ed37137b25defbc98e24904f8523ea2f86e3c24",
-                "reference": "3ed37137b25defbc98e24904f8523ea2f86e3c24",
+                "url": "https://api.github.com/repos/helsingborg-stad/wpservice/zipball/a060553f063107137a93fbe6d274d9e3238a96c9",
+                "reference": "a060553f063107137a93fbe6d274d9e3238a96c9",
                 "shasum": ""
             },
             "require": {
-                "php": "^8.2"
+                "php": "8.2 - 8.5"
             },
             "require-dev": {
                 "helsingborg-stad/phpcs": "^0.3.5",
@@ -4994,22 +4996,22 @@
             "description": "Simplifies WordPress integration by providing a centralized WpService that exposes global WordPress functions in a streamlined manner. Simplify your development workflow and enhance WordPress integration with ease.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/wpservice/issues",
-                "source": "https://github.com/helsingborg-stad/wpservice/tree/2.0.9"
+                "source": "https://github.com/helsingborg-stad/wpservice/tree/3.0.0"
             },
-            "time": "2025-10-07T11:25:27+00:00"
+            "time": "2026-11-11T14:28:13+00:00"
         },
         {
             "name": "helsingborg-stad/wputilservice",
-            "version": "0.3.5",
+            "version": "0.3.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/wputilservice.git",
-                "reference": "fe0bc8af42cad889793d0b7d3435c578a32224f2"
+                "reference": "a28a8517cc1c03a8d40f369543944400e0b15996"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/wputilservice/zipball/fe0bc8af42cad889793d0b7d3435c578a32224f2",
-                "reference": "fe0bc8af42cad889793d0b7d3435c578a32224f2",
+                "url": "https://api.github.com/repos/helsingborg-stad/wputilservice/zipball/a28a8517cc1c03a8d40f369543944400e0b15996",
+                "reference": "a28a8517cc1c03a8d40f369543944400e0b15996",
                 "shasum": ""
             },
             "require": {
@@ -5017,7 +5019,7 @@
             },
             "require-dev": {
                 "carthage-software/mago": "^1.0.0-rc.1",
-                "helsingborg-stad/wpservice": "^2",
+                "helsingborg-stad/wpservice": "^3",
                 "johnpbloch/wordpress": "^6.6",
                 "php-stubs/wordpress-stubs": "^6.6",
                 "phpstan/phpstan": "^2.1",
@@ -5042,26 +5044,26 @@
             "description": "Simplifies WordPress development by providing a centralized WpUtilService that exposes a WordPress api wrapped in a streamlined manner. Simplify your development workflow and enhance WordPress integration with ease.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/wputilservice/issues",
-                "source": "https://github.com/helsingborg-stad/wputilservice/tree/0.3.5"
+                "source": "https://github.com/helsingborg-stad/wputilservice/tree/0.3.6"
             },
-            "time": "2026-09-16T09:37:15+00:00"
+            "time": "2026-12-07T12:50:25+00:00"
         },
         {
             "name": "helsingborg/modularity-dynamic-guides",
-            "version": "2.2.0",
+            "version": "2.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/modularity-dynamic-guides.git",
-                "reference": "afc1cadb9f1a3470c037132fddc43faad71b42c1"
+                "reference": "168309e462503b7646ce6ef64d82e3c71b3abdd6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/modularity-dynamic-guides/zipball/afc1cadb9f1a3470c037132fddc43faad71b42c1",
-                "reference": "afc1cadb9f1a3470c037132fddc43faad71b42c1",
+                "url": "https://api.github.com/repos/helsingborg-stad/modularity-dynamic-guides/zipball/168309e462503b7646ce6ef64d82e3c71b3abdd6",
+                "reference": "168309e462503b7646ce6ef64d82e3c71b3abdd6",
                 "shasum": ""
             },
             "require": {
-                "helsingborg-stad/wpservice": "^2.0",
+                "helsingborg-stad/wpservice": "^3.0",
                 "helsingborg-stad/wputilservice": "^0.3"
             },
             "require-dev": {
@@ -5100,9 +5102,9 @@
             "description": "A plugin to create dynamic guides",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/modularity-dynamic-guides/issues",
-                "source": "https://github.com/helsingborg-stad/modularity-dynamic-guides/tree/2.2.0"
+                "source": "https://github.com/helsingborg-stad/modularity-dynamic-guides/tree/2.2.2"
             },
-            "time": "2026-09-14T13:34:06+00:00"
+            "time": "2026-12-07T12:44:03+00:00"
         },
         {
             "name": "humanmade/s3-uploads",
@@ -5159,32 +5161,33 @@
         },
         {
             "name": "illuminate/bus",
-            "version": "v8.83.27",
+            "version": "v13.46.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/bus.git",
-                "reference": "d2a8ae4bfd881086e55455e470776358eab27eae"
+                "reference": "be2c41cc53bf3a3231c566be84bf323136d77df2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/bus/zipball/d2a8ae4bfd881086e55455e470776358eab27eae",
-                "reference": "d2a8ae4bfd881086e55455e470776358eab27eae",
+                "url": "https://api.github.com/repos/illuminate/bus/zipball/be2c41cc53bf3a3231c566be84bf323136d77df2",
+                "reference": "be2c41cc53bf3a3231c566be84bf323136d77df2",
                 "shasum": ""
             },
             "require": {
-                "illuminate/collections": "^8.0",
-                "illuminate/contracts": "^8.0",
-                "illuminate/pipeline": "^8.0",
-                "illuminate/support": "^8.0",
-                "php": "^7.3|^8.0"
+                "illuminate/collections": "^13.0",
+                "illuminate/conditionable": "^13.0",
+                "illuminate/contracts": "^13.0",
+                "illuminate/pipeline": "^13.0",
+                "illuminate/support": "^13.0",
+                "php": "^8.3"
             },
             "suggest": {
-                "illuminate/queue": "Required to use closures when chaining jobs (^7.0)."
+                "illuminate/queue": "Required to use closures when chaining jobs (^13.0)."
             },
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "8.x-dev"
+                    "dev-master": "13.0.x-dev"
                 }
             },
             "autoload": {
@@ -5208,38 +5211,44 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2022-03-07T15:02:42+00:00"
+            "time": "2026-12-08T15:05:54+00:00"
         },
         {
             "name": "illuminate/collections",
-            "version": "v8.83.27",
+            "version": "v13.46.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/collections.git",
-                "reference": "705a4e1ef93cd492c45b9b3e7911cccc990a07f4"
+                "reference": "b40d374413ba57a758eca63235f46b97d50f994f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/collections/zipball/705a4e1ef93cd492c45b9b3e7911cccc990a07f4",
-                "reference": "705a4e1ef93cd492c45b9b3e7911cccc990a07f4",
+                "url": "https://api.github.com/repos/illuminate/collections/zipball/b40d374413ba57a758eca63235f46b97d50f994f",
+                "reference": "b40d374413ba57a758eca63235f46b97d50f994f",
                 "shasum": ""
             },
             "require": {
-                "illuminate/contracts": "^8.0",
-                "illuminate/macroable": "^8.0",
-                "php": "^7.3|^8.0"
+                "illuminate/conditionable": "^13.0",
+                "illuminate/contracts": "^13.0",
+                "illuminate/macroable": "^13.0",
+                "php": "^8.3",
+                "symfony/polyfill-php84": "^1.36",
+                "symfony/polyfill-php85": "^1.36",
+                "symfony/polyfill-php86": "^1.36"
             },
             "suggest": {
-                "symfony/var-dumper": "Required to use the dump method (^5.4)."
+                "illuminate/http": "Required to convert collections to API resources (^13.0).",
+                "symfony/var-dumper": "Required to use the dump method (^7.4 || ^8.0)."
             },
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "8.x-dev"
+                    "dev-master": "13.0.x-dev"
                 }
             },
             "autoload": {
                 "files": [
+                    "functions.php",
                     "helpers.php"
                 ],
                 "psr-4": {
@@ -5262,34 +5271,139 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2022-06-23T15:29:49+00:00"
+            "time": "2026-12-08T15:20:12+00:00"
         },
         {
-            "name": "illuminate/container",
-            "version": "v8.83.27",
+            "name": "illuminate/conditionable",
+            "version": "v13.46.0",
             "source": {
                 "type": "git",
-                "url": "https://github.com/illuminate/container.git",
-                "reference": "14062628d05f75047c5a1360b9350028427d568e"
+                "url": "https://github.com/illuminate/conditionable.git",
+                "reference": "efa1f96839211201d1bbfa3a5c88ccc832e18966"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/container/zipball/14062628d05f75047c5a1360b9350028427d568e",
-                "reference": "14062628d05f75047c5a1360b9350028427d568e",
+                "url": "https://api.github.com/repos/illuminate/conditionable/zipball/efa1f96839211201d1bbfa3a5c88ccc832e18966",
+                "reference": "efa1f96839211201d1bbfa3a5c88ccc832e18966",
                 "shasum": ""
             },
             "require": {
-                "illuminate/contracts": "^8.0",
-                "php": "^7.3|^8.0",
-                "psr/container": "^1.0"
-            },
-            "provide": {
-                "psr/container-implementation": "1.0"
+                "php": "^8.3"
             },
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "8.x-dev"
+                    "dev-master": "13.0.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Illuminate\\Support\\": ""
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Taylor Otwell",
+                    "email": "taylor@laravel.com"
+                }
+            ],
+            "description": "The Illuminate Conditionable package.",
+            "homepage": "https://laravel.com",
+            "support": {
+                "issues": "https://github.com/laravel/framework/issues",
+                "source": "https://github.com/laravel/framework"
+            },
+            "time": "2026-12-08T15:22:30+00:00"
+        },
+        {
+            "name": "illuminate/config",
+            "version": "v13.46.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/illuminate/config.git",
+                "reference": "eef03154039b20344eb24c72922bf388d727782e"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/illuminate/config/zipball/eef03154039b20344eb24c72922bf388d727782e",
+                "reference": "eef03154039b20344eb24c72922bf388d727782e",
+                "shasum": ""
+            },
+            "require": {
+                "illuminate/collections": "^13.0",
+                "illuminate/contracts": "^13.0",
+                "php": "^8.3"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "13.0.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Illuminate\\Config\\": ""
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Taylor Otwell",
+                    "email": "taylor@laravel.com"
+                }
+            ],
+            "description": "The Illuminate Config package.",
+            "homepage": "https://laravel.com",
+            "support": {
+                "issues": "https://github.com/laravel/framework/issues",
+                "source": "https://github.com/laravel/framework"
+            },
+            "time": "2026-12-07T15:52:55+00:00"
+        },
+        {
+            "name": "illuminate/container",
+            "version": "v13.46.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/illuminate/container.git",
+                "reference": "f4c0e9d8df9d87a6eb6205e1102e919ffa7d30ae"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/illuminate/container/zipball/f4c0e9d8df9d87a6eb6205e1102e919ffa7d30ae",
+                "reference": "f4c0e9d8df9d87a6eb6205e1102e919ffa7d30ae",
+                "shasum": ""
+            },
+            "require": {
+                "illuminate/contracts": "^13.0",
+                "illuminate/reflection": "^13.0",
+                "php": "^8.3",
+                "psr/container": "^1.1.1 || ^2.0.1",
+                "symfony/polyfill-php84": "^1.36",
+                "symfony/polyfill-php85": "^1.36"
+            },
+            "provide": {
+                "psr/container-implementation": "1.1 || 2.0"
+            },
+            "suggest": {
+                "illuminate/auth": "Required to use the Auth attribute",
+                "illuminate/cache": "Required to use the Cache attribute",
+                "illuminate/config": "Required to use the Config attribute",
+                "illuminate/database": "Required to use the DB attribute",
+                "illuminate/filesystem": "Required to use the Storage attribute",
+                "illuminate/log": "Required to use the Log or Context attributes"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "13.0.x-dev"
                 }
             },
             "autoload": {
@@ -5313,31 +5427,31 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2022-02-02T21:03:35+00:00"
+            "time": "2026-12-08T15:22:30+00:00"
         },
         {
             "name": "illuminate/contracts",
-            "version": "v8.83.27",
+            "version": "v13.46.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/contracts.git",
-                "reference": "5e0fd287a1b22a6b346a9f7cd484d8cf0234585d"
+                "reference": "436b94a25e7aa34982f5656ef185e4a8d0a6ac10"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/contracts/zipball/5e0fd287a1b22a6b346a9f7cd484d8cf0234585d",
-                "reference": "5e0fd287a1b22a6b346a9f7cd484d8cf0234585d",
+                "url": "https://api.github.com/repos/illuminate/contracts/zipball/436b94a25e7aa34982f5656ef185e4a8d0a6ac10",
+                "reference": "436b94a25e7aa34982f5656ef185e4a8d0a6ac10",
                 "shasum": ""
             },
             "require": {
-                "php": "^7.3|^8.0",
-                "psr/container": "^1.0",
-                "psr/simple-cache": "^1.0"
+                "php": "^8.3",
+                "psr/container": "^1.1.1 || ^2.0.1",
+                "psr/simple-cache": "^1.0 || ^2.0 || ^3.0"
             },
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "8.x-dev"
+                    "dev-master": "13.0.x-dev"
                 }
             },
             "autoload": {
@@ -5361,35 +5475,36 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2022-01-13T14:47:47+00:00"
+            "time": "2026-12-08T15:05:54+00:00"
         },
         {
             "name": "illuminate/events",
-            "version": "v8.83.27",
+            "version": "v13.46.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/events.git",
-                "reference": "b7f06cafb6c09581617f2ca05d69e9b159e5a35d"
+                "reference": "5a6580ba4ad54163b02c2adb32d7ba95b2571474"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/events/zipball/b7f06cafb6c09581617f2ca05d69e9b159e5a35d",
-                "reference": "b7f06cafb6c09581617f2ca05d69e9b159e5a35d",
+                "url": "https://api.github.com/repos/illuminate/events/zipball/5a6580ba4ad54163b02c2adb32d7ba95b2571474",
+                "reference": "5a6580ba4ad54163b02c2adb32d7ba95b2571474",
                 "shasum": ""
             },
             "require": {
-                "illuminate/bus": "^8.0",
-                "illuminate/collections": "^8.0",
-                "illuminate/container": "^8.0",
-                "illuminate/contracts": "^8.0",
-                "illuminate/macroable": "^8.0",
-                "illuminate/support": "^8.0",
-                "php": "^7.3|^8.0"
+                "illuminate/bus": "^13.0",
+                "illuminate/collections": "^13.0",
+                "illuminate/container": "^13.0",
+                "illuminate/contracts": "^13.0",
+                "illuminate/macroable": "^13.0",
+                "illuminate/reflection": "^13.0",
+                "illuminate/support": "^13.0",
+                "php": "^8.3"
             },
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "8.x-dev"
+                    "dev-master": "13.0.x-dev"
                 }
             },
             "autoload": {
@@ -5416,48 +5531,55 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2021-09-15T14:32:50+00:00"
+            "time": "2026-12-08T15:22:30+00:00"
         },
         {
             "name": "illuminate/filesystem",
-            "version": "v8.83.27",
+            "version": "v13.46.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/filesystem.git",
-                "reference": "73db3e9a233ed587ba54f52ab8580f3c7bc872b2"
+                "reference": "b977e0233086931492f6783bed069a9e10dbc457"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/filesystem/zipball/73db3e9a233ed587ba54f52ab8580f3c7bc872b2",
-                "reference": "73db3e9a233ed587ba54f52ab8580f3c7bc872b2",
+                "url": "https://api.github.com/repos/illuminate/filesystem/zipball/b977e0233086931492f6783bed069a9e10dbc457",
+                "reference": "b977e0233086931492f6783bed069a9e10dbc457",
                 "shasum": ""
             },
             "require": {
-                "illuminate/collections": "^8.0",
-                "illuminate/contracts": "^8.0",
-                "illuminate/macroable": "^8.0",
-                "illuminate/support": "^8.0",
-                "php": "^7.3|^8.0",
-                "symfony/finder": "^5.4"
+                "illuminate/collections": "^13.0",
+                "illuminate/conditionable": "^13.0",
+                "illuminate/contracts": "^13.0",
+                "illuminate/macroable": "^13.0",
+                "illuminate/support": "^13.0",
+                "php": "^8.3",
+                "symfony/finder": "^7.4.0 || ^8.0.0"
             },
             "suggest": {
+                "ext-fileinfo": "Required to use the Filesystem class.",
                 "ext-ftp": "Required to use the Flysystem FTP driver.",
-                "illuminate/http": "Required for handling uploaded files (^7.0).",
-                "league/flysystem": "Required to use the Flysystem local and FTP drivers (^1.1).",
-                "league/flysystem-aws-s3-v3": "Required to use the Flysystem S3 driver (^1.0).",
-                "league/flysystem-cached-adapter": "Required to use the Flysystem cache (^1.0).",
-                "league/flysystem-sftp": "Required to use the Flysystem SFTP driver (^1.0).",
-                "psr/http-message": "Required to allow Storage::put to accept a StreamInterface (^1.0).",
-                "symfony/filesystem": "Required to enable support for relative symbolic links (^5.4).",
-                "symfony/mime": "Required to enable support for guessing extensions (^5.4)."
+                "ext-hash": "Required to use the Filesystem class.",
+                "illuminate/http": "Required for handling uploaded files (^13.0).",
+                "illuminate/image": "Required to create images from stored files (^13.0).",
+                "league/flysystem": "Required to use the Flysystem local driver (^3.25.1).",
+                "league/flysystem-aws-s3-v3": "Required to use the Flysystem S3 driver (^3.25.1).",
+                "league/flysystem-ftp": "Required to use the Flysystem FTP driver (^3.25.1).",
+                "league/flysystem-sftp-v3": "Required to use the Flysystem SFTP driver (^3.25.1).",
+                "psr/http-message": "Required to allow Storage::put to accept a StreamInterface (^1.0 || ^2.0).",
+                "symfony/filesystem": "Required to enable support for relative symbolic links (^7.4 || ^8.0).",
+                "symfony/mime": "Required to enable support for guessing extensions (^7.4 || ^8.0)."
             },
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "8.x-dev"
+                    "dev-master": "13.0.x-dev"
                 }
             },
             "autoload": {
+                "files": [
+                    "functions.php"
+                ],
                 "psr-4": {
                     "Illuminate\\Filesystem\\": ""
                 }
@@ -5478,29 +5600,29 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2022-01-15T15:00:40+00:00"
+            "time": "2026-12-08T15:22:30+00:00"
         },
         {
             "name": "illuminate/macroable",
-            "version": "v8.83.27",
+            "version": "v13.46.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/macroable.git",
-                "reference": "aed81891a6e046fdee72edd497f822190f61c162"
+                "reference": "819da7c238593c2a6f64f8cc09fb9526928736d2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/macroable/zipball/aed81891a6e046fdee72edd497f822190f61c162",
-                "reference": "aed81891a6e046fdee72edd497f822190f61c162",
+                "url": "https://api.github.com/repos/illuminate/macroable/zipball/819da7c238593c2a6f64f8cc09fb9526928736d2",
+                "reference": "819da7c238593c2a6f64f8cc09fb9526928736d2",
                 "shasum": ""
             },
             "require": {
-                "php": "^7.3|^8.0"
+                "php": "^8.2"
             },
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "8.x-dev"
+                    "dev-master": "13.0.x-dev"
                 }
             },
             "autoload": {
@@ -5524,31 +5646,36 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2021-11-16T13:57:03+00:00"
+            "time": "2026-10-06T02:42:44+00:00"
         },
         {
             "name": "illuminate/pipeline",
-            "version": "v8.83.27",
+            "version": "v13.46.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/pipeline.git",
-                "reference": "23aeff5b26ae4aee3f370835c76bd0f4e93f71d2"
+                "reference": "d48ef9aa16d5272fb8f9f57298ce889d59add987"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/pipeline/zipball/23aeff5b26ae4aee3f370835c76bd0f4e93f71d2",
-                "reference": "23aeff5b26ae4aee3f370835c76bd0f4e93f71d2",
+                "url": "https://api.github.com/repos/illuminate/pipeline/zipball/d48ef9aa16d5272fb8f9f57298ce889d59add987",
+                "reference": "d48ef9aa16d5272fb8f9f57298ce889d59add987",
                 "shasum": ""
             },
             "require": {
-                "illuminate/contracts": "^8.0",
-                "illuminate/support": "^8.0",
-                "php": "^7.3|^8.0"
+                "illuminate/conditionable": "^13.0",
+                "illuminate/contracts": "^13.0",
+                "illuminate/macroable": "^13.0",
+                "illuminate/support": "^13.0",
+                "php": "^8.3"
+            },
+            "suggest": {
+                "illuminate/database": "Required to use database transactions (^13.0)."
             },
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "8.x-dev"
+                    "dev-master": "13.0.x-dev"
                 }
             },
             "autoload": {
@@ -5572,52 +5699,114 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2021-03-26T18:39:16+00:00"
+            "time": "2026-12-07T15:52:55+00:00"
         },
         {
-            "name": "illuminate/support",
-            "version": "v8.83.27",
+            "name": "illuminate/reflection",
+            "version": "v13.46.0",
             "source": {
                 "type": "git",
-                "url": "https://github.com/illuminate/support.git",
-                "reference": "1c79242468d3bbd9a0f7477df34f9647dde2a09b"
+                "url": "https://github.com/illuminate/reflection.git",
+                "reference": "6f8073c611e5dcaf5496e5b2b384ff3ad7430814"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/support/zipball/1c79242468d3bbd9a0f7477df34f9647dde2a09b",
-                "reference": "1c79242468d3bbd9a0f7477df34f9647dde2a09b",
+                "url": "https://api.github.com/repos/illuminate/reflection/zipball/6f8073c611e5dcaf5496e5b2b384ff3ad7430814",
+                "reference": "6f8073c611e5dcaf5496e5b2b384ff3ad7430814",
                 "shasum": ""
             },
             "require": {
-                "doctrine/inflector": "^1.4|^2.0",
-                "ext-json": "*",
-                "ext-mbstring": "*",
-                "illuminate/collections": "^8.0",
-                "illuminate/contracts": "^8.0",
-                "illuminate/macroable": "^8.0",
-                "nesbot/carbon": "^2.53.1",
-                "php": "^7.3|^8.0",
-                "voku/portable-ascii": "^1.6.1"
-            },
-            "conflict": {
-                "tightenco/collect": "<5.5.33"
-            },
-            "suggest": {
-                "illuminate/filesystem": "Required to use the composer class (^8.0).",
-                "league/commonmark": "Required to use Str::markdown() and Stringable::markdown() (^1.3|^2.0.2).",
-                "ramsey/uuid": "Required to use Str::uuid() (^4.2.2).",
-                "symfony/process": "Required to use the composer class (^5.4).",
-                "symfony/var-dumper": "Required to use the dd function (^5.4).",
-                "vlucas/phpdotenv": "Required to use the Env class and env helper (^5.4.1)."
+                "illuminate/collections": "^13.0",
+                "illuminate/contracts": "^13.0",
+                "php": "^8.3"
             },
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "8.x-dev"
+                    "dev-master": "13.0.x-dev"
                 }
             },
             "autoload": {
                 "files": [
+                    "helpers.php"
+                ],
+                "psr-4": {
+                    "Illuminate\\Support\\": ""
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Taylor Otwell",
+                    "email": "taylor@laravel.com"
+                }
+            ],
+            "description": "The Illuminate Reflection package.",
+            "homepage": "https://laravel.com",
+            "support": {
+                "issues": "https://github.com/laravel/framework/issues",
+                "source": "https://github.com/laravel/framework"
+            },
+            "time": "2026-12-08T14:55:02+00:00"
+        },
+        {
+            "name": "illuminate/support",
+            "version": "v13.46.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/illuminate/support.git",
+                "reference": "ac0a76bdaced5a40fec1a4e63bcbf0d59171254a"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/illuminate/support/zipball/ac0a76bdaced5a40fec1a4e63bcbf0d59171254a",
+                "reference": "ac0a76bdaced5a40fec1a4e63bcbf0d59171254a",
+                "shasum": ""
+            },
+            "require": {
+                "doctrine/inflector": "^2.0",
+                "ext-ctype": "*",
+                "ext-filter": "*",
+                "ext-mbstring": "*",
+                "illuminate/collections": "^13.0",
+                "illuminate/conditionable": "^13.0",
+                "illuminate/contracts": "^13.0",
+                "illuminate/macroable": "^13.0",
+                "illuminate/reflection": "^13.0",
+                "nesbot/carbon": "^3.8.4",
+                "php": "^8.3",
+                "symfony/polyfill-php85": "^1.36",
+                "voku/portable-ascii": "^2.0.2"
+            },
+            "conflict": {
+                "tightenco/collect": "<5.5.33"
+            },
+            "replace": {
+                "spatie/once": "*"
+            },
+            "suggest": {
+                "illuminate/filesystem": "Required to use the Composer class (^13.0).",
+                "laravel/serializable-closure": "Required to use the once function (^2.0.10).",
+                "league/commonmark": "Required to use Str::markdown() and Stringable::markdown() (^2.7).",
+                "league/uri": "Required to use the Uri class (^7.6).",
+                "ramsey/uuid": "Required to use Str::uuid() (^4.7).",
+                "symfony/process": "Required to use the Composer class (^7.4 || ^8.0).",
+                "symfony/uid": "Required to use Str::ulid() (^7.4 || ^8.0).",
+                "symfony/var-dumper": "Required to use the dd function (^7.4 || ^8.0).",
+                "vlucas/phpdotenv": "Required to use the Env class and env helper (^5.6.1)."
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "13.0.x-dev"
+                }
+            },
+            "autoload": {
+                "files": [
+                    "functions.php",
                     "helpers.php"
                 ],
                 "psr-4": {
@@ -5640,37 +5829,39 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2022-09-21T21:30:03+00:00"
+            "time": "2026-12-08T15:22:30+00:00"
         },
         {
             "name": "illuminate/view",
-            "version": "v8.83.27",
+            "version": "v13.46.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/view.git",
-                "reference": "5e73eef48d9242532f81fadc14c816a01bfb1388"
+                "reference": "373a4caef83ee15bcaedf03df688ae3cd982e1bf"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/view/zipball/5e73eef48d9242532f81fadc14c816a01bfb1388",
-                "reference": "5e73eef48d9242532f81fadc14c816a01bfb1388",
+                "url": "https://api.github.com/repos/illuminate/view/zipball/373a4caef83ee15bcaedf03df688ae3cd982e1bf",
+                "reference": "373a4caef83ee15bcaedf03df688ae3cd982e1bf",
                 "shasum": ""
             },
             "require": {
-                "ext-json": "*",
-                "illuminate/collections": "^8.0",
-                "illuminate/container": "^8.0",
-                "illuminate/contracts": "^8.0",
-                "illuminate/events": "^8.0",
-                "illuminate/filesystem": "^8.0",
-                "illuminate/macroable": "^8.0",
-                "illuminate/support": "^8.0",
-                "php": "^7.3|^8.0"
+                "ext-tokenizer": "*",
+                "illuminate/collections": "^13.0",
+                "illuminate/conditionable": "^13.0",
+                "illuminate/container": "^13.0",
+                "illuminate/contracts": "^13.0",
+                "illuminate/events": "^13.0",
+                "illuminate/filesystem": "^13.0",
+                "illuminate/macroable": "^13.0",
+                "illuminate/reflection": "^13.0",
+                "illuminate/support": "^13.0",
+                "php": "^8.3"
             },
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "8.x-dev"
+                    "dev-master": "13.0.x-dev"
                 }
             },
             "autoload": {
@@ -5694,7 +5885,7 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2022-04-14T13:47:10+00:00"
+            "time": "2026-12-08T15:22:30+00:00"
         },
         {
             "name": "jeradin/acf-dynamic-table-field",
@@ -5915,16 +6106,16 @@
         },
         {
             "name": "league/commonmark",
-            "version": "2.10.11",
+            "version": "2.10.12",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thephpleague/commonmark.git",
-                "reference": "6b3e51fc89ef73ae5f0178ebe4e426492c230c07"
+                "reference": "a5f8f142e6c17e01da2a1df5b4da00488cc77f47"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/6b3e51fc89ef73ae5f0178ebe4e426492c230c07",
-                "reference": "6b3e51fc89ef73ae5f0178ebe4e426492c230c07",
+                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/a5f8f142e6c17e01da2a1df5b4da00488cc77f47",
+                "reference": "a5f8f142e6c17e01da2a1df5b4da00488cc77f47",
                 "shasum": ""
             },
             "require": {
@@ -6018,7 +6209,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-01T12:13:14+00:00"
+            "time": "2026-12-10T23:24:15+00:00"
         },
         {
             "name": "league/config",
@@ -6104,16 +6295,16 @@
         },
         {
             "name": "masterminds/html5",
-            "version": "2.12.0",
+            "version": "2.13.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Masterminds/html5-php.git",
-                "reference": "15e16663bd6f512352209d0e3a789c0a691c0d9b"
+                "reference": "a0d4fa584963d60c6abef6606e1f11ad91df07fd"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Masterminds/html5-php/zipball/15e16663bd6f512352209d0e3a789c0a691c0d9b",
-                "reference": "15e16663bd6f512352209d0e3a789c0a691c0d9b",
+                "url": "https://api.github.com/repos/Masterminds/html5-php/zipball/a0d4fa584963d60c6abef6606e1f11ad91df07fd",
+                "reference": "a0d4fa584963d60c6abef6606e1f11ad91df07fd",
                 "shasum": ""
             },
             "require": {
@@ -6166,9 +6357,9 @@
             ],
             "support": {
                 "issues": "https://github.com/Masterminds/html5-php/issues",
-                "source": "https://github.com/Masterminds/html5-php/tree/2.12.0"
+                "source": "https://github.com/Masterminds/html5-php/tree/2.13.0"
             },
-            "time": "2026-10-25T08:57:58+00:00"
+            "time": "2026-12-08T21:56:46+00:00"
         },
         {
             "name": "mtdowling/jmespath.php",
@@ -6264,42 +6455,41 @@
         },
         {
             "name": "nesbot/carbon",
-            "version": "2.73.0",
+            "version": "3.15.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/CarbonPHP/carbon.git",
-                "reference": "9228ce90e1035ff2f0db84b40ec2e023ed802075"
+                "reference": "43b160763c066ffa86450b215fde6253e5c866b1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/9228ce90e1035ff2f0db84b40ec2e023ed802075",
-                "reference": "9228ce90e1035ff2f0db84b40ec2e023ed802075",
+                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/43b160763c066ffa86450b215fde6253e5c866b1",
+                "reference": "43b160763c066ffa86450b215fde6253e5c866b1",
                 "shasum": ""
             },
             "require": {
-                "carbonphp/carbon-doctrine-types": "*",
+                "carbonphp/carbon-doctrine-types": "<100.0",
                 "ext-json": "*",
-                "php": "^7.1.8 || ^8.0",
+                "php": "^8.1",
                 "psr/clock": "^1.0",
+                "symfony/clock": "^6.3.12 || ^7.0 || ^8.0",
                 "symfony/polyfill-mbstring": "^1.0",
-                "symfony/polyfill-php80": "^1.16",
-                "symfony/translation": "^3.4 || ^4.0 || ^5.0 || ^6.0"
+                "symfony/polyfill-time": "^1.0",
+                "symfony/translation": "^4.4.18 || ^5.2.1 || ^6.0 || ^7.0 || ^8.0"
             },
             "provide": {
                 "psr/clock-implementation": "1.0"
             },
             "require-dev": {
-                "doctrine/dbal": "^2.0 || ^3.1.4 || ^4.0",
-                "doctrine/orm": "^2.7 || ^3.0",
-                "friendsofphp/php-cs-fixer": "^3.0",
-                "kylekatarnls/multi-tester": "^2.0",
-                "ondrejmirtes/better-reflection": "<6",
-                "phpmd/phpmd": "^2.9",
-                "phpstan/extension-installer": "^1.0",
-                "phpstan/phpstan": "^0.12.99 || ^1.7.14",
-                "phpunit/php-file-iterator": "^2.0.5 || ^3.0.6",
-                "phpunit/phpunit": "^7.5.20 || ^8.5.26 || ^9.5.20",
-                "squizlabs/php_codesniffer": "^3.4"
+                "doctrine/dbal": "^3.6.3 || ^4.0",
+                "doctrine/orm": "^2.15.2 || ^3.0",
+                "friendsofphp/php-cs-fixer": "^3.95.32",
+                "kylekatarnls/multi-tester": "^2.6.1",
+                "phpmd/phpmd": "^3.0.0",
+                "phpstan/extension-installer": "^1.4.3",
+                "phpstan/phpstan": "^2.3.7",
+                "phpunit/phpunit": "^10.5.67",
+                "squizlabs/php_codesniffer": "^4.0.4"
             },
             "bin": [
                 "bin/carbon"
@@ -6342,16 +6532,16 @@
                 }
             ],
             "description": "An API extension for DateTime that supports 281 different languages.",
-            "homepage": "https://carbon.nesbot.com",
+            "homepage": "https://carbonphp.github.io/carbon/",
             "keywords": [
                 "date",
                 "datetime",
                 "time"
             ],
             "support": {
-                "docs": "https://carbon.nesbot.com/docs",
-                "issues": "https://github.com/briannesbitt/Carbon/issues",
-                "source": "https://github.com/briannesbitt/Carbon"
+                "docs": "https://carbonphp.github.io/carbon/guide/getting-started/introduction.html",
+                "issues": "https://github.com/CarbonPHP/carbon/issues",
+                "source": "https://github.com/CarbonPHP/carbon"
             },
             "funding": [
                 {
@@ -6367,7 +6557,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2025-01-08T20:10:23+00:00"
+            "time": "2026-12-02T10:25:43+00:00"
         },
         {
             "name": "nette/schema",
@@ -7313,22 +7503,27 @@
         },
         {
             "name": "psr/container",
-            "version": "1.1.2",
+            "version": "2.0.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-fig/container.git",
-                "reference": "513e0666f7216c7459170d56df27dfcefe1689ea"
+                "reference": "c71ecc56dfe541dbd90c5360474fbc405f8d5963"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-fig/container/zipball/513e0666f7216c7459170d56df27dfcefe1689ea",
-                "reference": "513e0666f7216c7459170d56df27dfcefe1689ea",
+                "url": "https://api.github.com/repos/php-fig/container/zipball/c71ecc56dfe541dbd90c5360474fbc405f8d5963",
+                "reference": "c71ecc56dfe541dbd90c5360474fbc405f8d5963",
                 "shasum": ""
             },
             "require": {
                 "php": ">=7.4.0"
             },
             "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "2.0.x-dev"
+                }
+            },
             "autoload": {
                 "psr-4": {
                     "Psr\\Container\\": "src/"
@@ -7355,9 +7550,9 @@
             ],
             "support": {
                 "issues": "https://github.com/php-fig/container/issues",
-                "source": "https://github.com/php-fig/container/tree/1.1.2"
+                "source": "https://github.com/php-fig/container/tree/2.0.2"
             },
-            "time": "2021-11-05T16:50:12+00:00"
+            "time": "2021-11-05T16:47:00+00:00"
         },
         {
             "name": "psr/event-dispatcher",
@@ -7621,25 +7816,25 @@
         },
         {
             "name": "psr/simple-cache",
-            "version": "1.0.1",
+            "version": "3.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-fig/simple-cache.git",
-                "reference": "408d5eafb83c57f6365a3ca330ff23aa4a5fa39b"
+                "reference": "764e0b3939f5ca87cb904f570ef9be2d78a07865"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-fig/simple-cache/zipball/408d5eafb83c57f6365a3ca330ff23aa4a5fa39b",
-                "reference": "408d5eafb83c57f6365a3ca330ff23aa4a5fa39b",
+                "url": "https://api.github.com/repos/php-fig/simple-cache/zipball/764e0b3939f5ca87cb904f570ef9be2d78a07865",
+                "reference": "764e0b3939f5ca87cb904f570ef9be2d78a07865",
                 "shasum": ""
             },
             "require": {
-                "php": ">=5.3.0"
+                "php": ">=8.0.0"
             },
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "1.0.x-dev"
+                    "dev-master": "3.0.x-dev"
                 }
             },
             "autoload": {
@@ -7654,7 +7849,7 @@
             "authors": [
                 {
                     "name": "PHP-FIG",
-                    "homepage": "http://www.php-fig.org/"
+                    "homepage": "https://www.php-fig.org/"
                 }
             ],
             "description": "Common interfaces for simple caching",
@@ -7666,9 +7861,9 @@
                 "simple-cache"
             ],
             "support": {
-                "source": "https://github.com/php-fig/simple-cache/tree/master"
+                "source": "https://github.com/php-fig/simple-cache/tree/3.0.0"
             },
-            "time": "2017-10-23T01:57:42+00:00"
+            "time": "2021-10-29T13:26:27+00:00"
         },
         {
             "name": "ramsey/collection",
@@ -7892,23 +8087,23 @@
         },
         {
             "name": "roots/wordpress-no-content",
-            "version": "7.1.5",
+            "version": "7.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/WordPress/WordPress.git",
-                "reference": "7.1.5"
+                "reference": "7.2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.w.org/release/wordpress-7.1.5-no-content.zip",
-                "reference": "7.1.5",
-                "shasum": "360c3644ce4e382e254aa4f0c1e56d5082efe2ff"
+                "url": "https://downloads.wordpress.org/release/wordpress-7.2-no-content.zip",
+                "reference": "7.2",
+                "shasum": "8713a7e2dba2fc7fed66c9085ced2f38cc33bd44"
             },
             "require": {
                 "php": ">= 7.4"
             },
             "provide": {
-                "wordpress/core-implementation": "7.1.5"
+                "wordpress/core-implementation": "7.2"
             },
             "suggest": {
                 "ext-curl": "Performs remote request operations.",
@@ -7946,12 +8141,12 @@
             ],
             "support": {
                 "docs": "https://developer.wordpress.org/",
-                "forum": "https://wordpress.org/support/",
-                "irc": "irc://irc.freenode.net/wordpress",
-                "issues": "https://core.trac.wordpress.org/",
+                "forum": "https://wordpress.org/support/forums/",
+                "irc": "irc://irc.libera.chat/wordpress",
+                "issues": "https://core.trac.wordpress.org/tickets/latest",
                 "rss": "https://wordpress.org/news/feed/",
-                "source": "https://core.trac.wordpress.org/browser",
-                "wiki": "https://codex.wordpress.org/"
+                "security": "https://hackerone.com/wordpress",
+                "source": "https://core.trac.wordpress.org/browser"
             },
             "funding": [
                 {
@@ -7959,7 +8154,7 @@
                     "type": "other"
                 }
             ],
-            "time": "2026-11-18T17:13:39+00:00"
+            "time": "2026-12-08T15:32:29+00:00"
         },
         {
             "name": "sabberworm/php-css-parser",
@@ -8040,6 +8235,84 @@
             "time": "2026-09-20T15:02:00+00:00"
         },
         {
+            "name": "symfony/clock",
+            "version": "v7.4.21",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/symfony/clock.git",
+                "reference": "07437f612dca89c1894c1db04491002b1e798f03"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/symfony/clock/zipball/07437f612dca89c1894c1db04491002b1e798f03",
+                "reference": "07437f612dca89c1894c1db04491002b1e798f03",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=8.2",
+                "psr/clock": "^1.0",
+                "symfony/polyfill-php83": "^1.28"
+            },
+            "provide": {
+                "psr/clock-implementation": "1.0"
+            },
+            "type": "library",
+            "autoload": {
+                "files": [
+                    "Resources/now.php"
+                ],
+                "psr-4": {
+                    "Symfony\\Component\\Clock\\": ""
+                },
+                "exclude-from-classmap": [
+                    "/Tests/"
+                ]
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Nicolas Grekas",
+                    "email": "p@tchwork.com"
+                },
+                {
+                    "name": "Symfony Community",
+                    "homepage": "https://symfony.com/contributors"
+                }
+            ],
+            "description": "Decouples applications from the system clock",
+            "homepage": "https://symfony.com",
+            "keywords": [
+                "clock",
+                "psr20",
+                "time"
+            ],
+            "support": {
+                "source": "https://github.com/symfony/clock/tree/v7.4.21"
+            },
+            "funding": [
+                {
+                    "url": "https://symfony.com/sponsor",
+                    "type": "custom"
+                },
+                {
+                    "url": "https://github.com/fabpot",
+                    "type": "github"
+                },
+                {
+                    "url": "https://github.com/nicolas-grekas",
+                    "type": "github"
+                },
+                {
+                    "url": "https://tidelift.com/funding/github/packagist/symfony/symfony",
+                    "type": "tidelift"
+                }
+            ],
+            "time": "2026-10-12T14:31:36+00:00"
+        },
+        {
             "name": "symfony/deprecation-contracts",
             "version": "v3.8.1",
             "source": {
@@ -8112,16 +8385,16 @@
         },
         {
             "name": "symfony/filesystem",
-            "version": "v7.4.25",
+            "version": "v7.4.26",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/filesystem.git",
-                "reference": "c6adf2262feb9e08ba64632d2703987c24555e0d"
+                "reference": "5c100e7e176fe077a8fe614751d86104a3c64da8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/filesystem/zipball/c6adf2262feb9e08ba64632d2703987c24555e0d",
-                "reference": "c6adf2262feb9e08ba64632d2703987c24555e0d",
+                "url": "https://api.github.com/repos/symfony/filesystem/zipball/5c100e7e176fe077a8fe614751d86104a3c64da8",
+                "reference": "5c100e7e176fe077a8fe614751d86104a3c64da8",
                 "shasum": ""
             },
             "require": {
@@ -8158,7 +8431,7 @@
             "description": "Provides basic utilities for the filesystem",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/filesystem/tree/v7.4.25"
+                "source": "https://github.com/symfony/filesystem/tree/v7.4.26"
             },
             "funding": [
                 {
@@ -8178,26 +8451,27 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-27T10:49:08+00:00"
+            "time": "2026-11-29T13:37:48+00:00"
         },
         {
             "name": "symfony/finder",
-            "version": "v5.4.45",
+            "version": "v7.4.26",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/finder.git",
-                "reference": "63741784cd7b9967975eec610b256eed3ede022b"
+                "reference": "5aa544ee6c13535dd24a681dcf2b6f2da67195a7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/finder/zipball/63741784cd7b9967975eec610b256eed3ede022b",
-                "reference": "63741784cd7b9967975eec610b256eed3ede022b",
+                "url": "https://api.github.com/repos/symfony/finder/zipball/5aa544ee6c13535dd24a681dcf2b6f2da67195a7",
+                "reference": "5aa544ee6c13535dd24a681dcf2b6f2da67195a7",
                 "shasum": ""
             },
             "require": {
-                "php": ">=7.2.5",
-                "symfony/deprecation-contracts": "^2.1|^3",
-                "symfony/polyfill-php80": "^1.16"
+                "php": ">=8.2"
+            },
+            "require-dev": {
+                "symfony/filesystem": "^6.4|^7.0|^8.0"
             },
             "type": "library",
             "autoload": {
@@ -8225,7 +8499,7 @@
             "description": "Finds files and directories via an intuitive fluent interface",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/finder/tree/v5.4.45"
+                "source": "https://github.com/symfony/finder/tree/v7.4.26"
             },
             "funding": [
                 {
@@ -8237,11 +8511,15 @@
                     "type": "github"
                 },
                 {
+                    "url": "https://github.com/nicolas-grekas",
+                    "type": "github"
+                },
+                {
                     "url": "https://tidelift.com/funding/github/packagist/symfony/symfony",
                     "type": "tidelift"
                 }
             ],
-            "time": "2024-09-28T13:32:08+00:00"
+            "time": "2026-12-09T21:54:51+00:00"
         },
         {
             "name": "symfony/options-resolver",
@@ -8571,16 +8849,16 @@
         },
         {
             "name": "symfony/polyfill-mbstring",
-            "version": "v1.43.3",
+            "version": "v1.44.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/polyfill-mbstring.git",
-                "reference": "122889ed24dc000165bcbfd77ec412f15cbdfc6a"
+                "reference": "405fab322b57b5de45db8af1b1ef00d2190c8637"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/polyfill-mbstring/zipball/122889ed24dc000165bcbfd77ec412f15cbdfc6a",
-                "reference": "122889ed24dc000165bcbfd77ec412f15cbdfc6a",
+                "url": "https://api.github.com/repos/symfony/polyfill-mbstring/zipball/405fab322b57b5de45db8af1b1ef00d2190c8637",
+                "reference": "405fab322b57b5de45db8af1b1ef00d2190c8637",
                 "shasum": ""
             },
             "require": {
@@ -8632,7 +8910,7 @@
                 "shim"
             ],
             "support": {
-                "source": "https://github.com/symfony/polyfill-mbstring/tree/v1.43.3"
+                "source": "https://github.com/symfony/polyfill-mbstring/tree/v1.44.1"
             },
             "funding": [
                 {
@@ -8652,7 +8930,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-28T09:35:49+00:00"
+            "time": "2026-12-05T12:29:41+00:00"
         },
         {
             "name": "symfony/polyfill-php80",
@@ -8819,17 +9097,420 @@
             "time": "2026-09-25T15:50:05+00:00"
         },
         {
-            "name": "symfony/process",
-            "version": "v7.4.24",
+            "name": "symfony/polyfill-php83",
+            "version": "v1.44.1",
             "source": {
                 "type": "git",
-                "url": "https://github.com/symfony/process.git",
-                "reference": "e88ac51768062ad548bf2f900c52231e7e83e475"
+                "url": "https://github.com/symfony/polyfill-php83.git",
+                "reference": "8d93f651f4021e21a5f4bf8d993062bd7665d1b0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/process/zipball/e88ac51768062ad548bf2f900c52231e7e83e475",
-                "reference": "e88ac51768062ad548bf2f900c52231e7e83e475",
+                "url": "https://api.github.com/repos/symfony/polyfill-php83/zipball/8d93f651f4021e21a5f4bf8d993062bd7665d1b0",
+                "reference": "8d93f651f4021e21a5f4bf8d993062bd7665d1b0",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=7.2"
+            },
+            "type": "library",
+            "extra": {
+                "thanks": {
+                    "url": "https://github.com/symfony/polyfill",
+                    "name": "symfony/polyfill"
+                }
+            },
+            "autoload": {
+                "files": [
+                    "bootstrap.php"
+                ],
+                "psr-4": {
+                    "Symfony\\Polyfill\\Php83\\": ""
+                },
+                "classmap": [
+                    "Resources/stubs"
+                ]
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Nicolas Grekas",
+                    "email": "p@tchwork.com"
+                },
+                {
+                    "name": "Symfony Community",
+                    "homepage": "https://symfony.com/contributors"
+                }
+            ],
+            "description": "Symfony polyfill backporting some PHP 8.3+ features to lower PHP versions",
+            "homepage": "https://symfony.com",
+            "keywords": [
+                "compatibility",
+                "polyfill",
+                "portable",
+                "shim"
+            ],
+            "support": {
+                "source": "https://github.com/symfony/polyfill-php83/tree/v1.44.1"
+            },
+            "funding": [
+                {
+                    "url": "https://symfony.com/sponsor",
+                    "type": "custom"
+                },
+                {
+                    "url": "https://github.com/fabpot",
+                    "type": "github"
+                },
+                {
+                    "url": "https://github.com/nicolas-grekas",
+                    "type": "github"
+                },
+                {
+                    "url": "https://tidelift.com/funding/github/packagist/symfony/symfony",
+                    "type": "tidelift"
+                }
+            ],
+            "time": "2026-12-05T12:29:41+00:00"
+        },
+        {
+            "name": "symfony/polyfill-php84",
+            "version": "v1.43.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/symfony/polyfill-php84.git",
+                "reference": "22c6548499cbe5c5bb072fc0c42312dff062a015"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/symfony/polyfill-php84/zipball/22c6548499cbe5c5bb072fc0c42312dff062a015",
+                "reference": "22c6548499cbe5c5bb072fc0c42312dff062a015",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=7.2"
+            },
+            "type": "library",
+            "extra": {
+                "thanks": {
+                    "url": "https://github.com/symfony/polyfill",
+                    "name": "symfony/polyfill"
+                }
+            },
+            "autoload": {
+                "files": [
+                    "bootstrap.php"
+                ],
+                "psr-4": {
+                    "Symfony\\Polyfill\\Php84\\": ""
+                },
+                "classmap": [
+                    "Resources/stubs"
+                ]
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Nicolas Grekas",
+                    "email": "p@tchwork.com"
+                },
+                {
+                    "name": "Symfony Community",
+                    "homepage": "https://symfony.com/contributors"
+                }
+            ],
+            "description": "Symfony polyfill backporting some PHP 8.4+ features to lower PHP versions",
+            "homepage": "https://symfony.com",
+            "keywords": [
+                "compatibility",
+                "polyfill",
+                "portable",
+                "shim"
+            ],
+            "support": {
+                "source": "https://github.com/symfony/polyfill-php84/tree/v1.43.0"
+            },
+            "funding": [
+                {
+                    "url": "https://symfony.com/sponsor",
+                    "type": "custom"
+                },
+                {
+                    "url": "https://github.com/fabpot",
+                    "type": "github"
+                },
+                {
+                    "url": "https://github.com/nicolas-grekas",
+                    "type": "github"
+                },
+                {
+                    "url": "https://tidelift.com/funding/github/packagist/symfony/symfony",
+                    "type": "tidelift"
+                }
+            ],
+            "time": "2026-09-23T22:01:09+00:00"
+        },
+        {
+            "name": "symfony/polyfill-php85",
+            "version": "v1.44.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/symfony/polyfill-php85.git",
+                "reference": "94c794cb5ba51784bc259f11e9f128593297d8dc"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/symfony/polyfill-php85/zipball/94c794cb5ba51784bc259f11e9f128593297d8dc",
+                "reference": "94c794cb5ba51784bc259f11e9f128593297d8dc",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=7.2"
+            },
+            "type": "library",
+            "extra": {
+                "thanks": {
+                    "url": "https://github.com/symfony/polyfill",
+                    "name": "symfony/polyfill"
+                }
+            },
+            "autoload": {
+                "files": [
+                    "bootstrap.php"
+                ],
+                "psr-4": {
+                    "Symfony\\Polyfill\\Php85\\": ""
+                },
+                "classmap": [
+                    "Resources/stubs"
+                ]
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Nicolas Grekas",
+                    "email": "p@tchwork.com"
+                },
+                {
+                    "name": "Symfony Community",
+                    "homepage": "https://symfony.com/contributors"
+                }
+            ],
+            "description": "Symfony polyfill backporting some PHP 8.5+ features to lower PHP versions",
+            "homepage": "https://symfony.com",
+            "keywords": [
+                "compatibility",
+                "polyfill",
+                "portable",
+                "shim"
+            ],
+            "support": {
+                "source": "https://github.com/symfony/polyfill-php85/tree/v1.44.0"
+            },
+            "funding": [
+                {
+                    "url": "https://symfony.com/sponsor",
+                    "type": "custom"
+                },
+                {
+                    "url": "https://github.com/fabpot",
+                    "type": "github"
+                },
+                {
+                    "url": "https://github.com/nicolas-grekas",
+                    "type": "github"
+                },
+                {
+                    "url": "https://tidelift.com/funding/github/packagist/symfony/symfony",
+                    "type": "tidelift"
+                }
+            ],
+            "time": "2026-10-30T15:20:09+00:00"
+        },
+        {
+            "name": "symfony/polyfill-php86",
+            "version": "v1.44.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/symfony/polyfill-php86.git",
+                "reference": "f21550b79a9ab7aafc90c05837329890eed078af"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/symfony/polyfill-php86/zipball/f21550b79a9ab7aafc90c05837329890eed078af",
+                "reference": "f21550b79a9ab7aafc90c05837329890eed078af",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=7.2"
+            },
+            "type": "library",
+            "extra": {
+                "thanks": {
+                    "url": "https://github.com/symfony/polyfill",
+                    "name": "symfony/polyfill"
+                }
+            },
+            "autoload": {
+                "files": [
+                    "bootstrap.php"
+                ],
+                "psr-4": {
+                    "Symfony\\Polyfill\\Php86\\": ""
+                },
+                "classmap": [
+                    "Resources/stubs"
+                ]
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Nicolas Grekas",
+                    "email": "p@tchwork.com"
+                },
+                {
+                    "name": "Symfony Community",
+                    "homepage": "https://symfony.com/contributors"
+                }
+            ],
+            "description": "Symfony polyfill backporting some PHP 8.6+ features to lower PHP versions",
+            "homepage": "https://symfony.com",
+            "keywords": [
+                "compatibility",
+                "polyfill",
+                "portable",
+                "shim"
+            ],
+            "support": {
+                "source": "https://github.com/symfony/polyfill-php86/tree/v1.44.1"
+            },
+            "funding": [
+                {
+                    "url": "https://symfony.com/sponsor",
+                    "type": "custom"
+                },
+                {
+                    "url": "https://github.com/fabpot",
+                    "type": "github"
+                },
+                {
+                    "url": "https://github.com/nicolas-grekas",
+                    "type": "github"
+                },
+                {
+                    "url": "https://tidelift.com/funding/github/packagist/symfony/symfony",
+                    "type": "tidelift"
+                }
+            ],
+            "time": "2026-12-05T12:28:43+00:00"
+        },
+        {
+            "name": "symfony/polyfill-time",
+            "version": "v1.42.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/symfony/polyfill-time.git",
+                "reference": "ac9f1ed802dd58f37e720388130c088434aa09fc"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/symfony/polyfill-time/zipball/ac9f1ed802dd58f37e720388130c088434aa09fc",
+                "reference": "ac9f1ed802dd58f37e720388130c088434aa09fc",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=8.1"
+            },
+            "type": "library",
+            "extra": {
+                "thanks": {
+                    "url": "https://github.com/symfony/polyfill",
+                    "name": "symfony/polyfill"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Polyfill\\Time\\": ""
+                },
+                "classmap": [
+                    "Resources/stubs"
+                ]
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Ignace Philippe Nyamagana Butera",
+                    "email": "nyamsprod@gmail.com"
+                },
+                {
+                    "name": "Tim Düsterhus",
+                    "email": "tim@tideways-gmbh.com"
+                },
+                {
+                    "name": "Symfony Community",
+                    "homepage": "https://symfony.com/contributors"
+                }
+            ],
+            "description": "Symfony polyfill for the Time API added to PHP 8.6",
+            "homepage": "https://symfony.com",
+            "keywords": [
+                "compatibility",
+                "duration",
+                "polyfill",
+                "portable",
+                "shim",
+                "time"
+            ],
+            "support": {
+                "source": "https://github.com/symfony/polyfill-time/tree/v1.42.0"
+            },
+            "funding": [
+                {
+                    "url": "https://symfony.com/sponsor",
+                    "type": "custom"
+                },
+                {
+                    "url": "https://github.com/fabpot",
+                    "type": "github"
+                },
+                {
+                    "url": "https://github.com/nicolas-grekas",
+                    "type": "github"
+                },
+                {
+                    "url": "https://tidelift.com/funding/github/packagist/symfony/symfony",
+                    "type": "tidelift"
+                }
+            ],
+            "time": "2026-08-07T13:08:13+00:00"
+        },
+        {
+            "name": "symfony/process",
+            "version": "v7.4.26",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/symfony/process.git",
+                "reference": "1896d3ad5212d058d68fde0b9b135ada6d327d33"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/symfony/process/zipball/1896d3ad5212d058d68fde0b9b135ada6d327d33",
+                "reference": "1896d3ad5212d058d68fde0b9b135ada6d327d33",
                 "shasum": ""
             },
             "require": {
@@ -8861,7 +9542,7 @@
             "description": "Executes commands in sub-processes",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/process/tree/v7.4.24"
+                "source": "https://github.com/symfony/process/tree/v7.4.26"
             },
             "funding": [
                 {
@@ -8881,55 +9562,56 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-23T08:23:51+00:00"
+            "time": "2026-12-08T08:52:26+00:00"
         },
         {
             "name": "symfony/translation",
-            "version": "v6.4.51",
+            "version": "v7.4.26",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/translation.git",
-                "reference": "34f8f958f2935bae97477bdbeb819777d0f6cc8a"
+                "reference": "7821033efdd891d3ce73be37185daf3207644ece"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/translation/zipball/34f8f958f2935bae97477bdbeb819777d0f6cc8a",
-                "reference": "34f8f958f2935bae97477bdbeb819777d0f6cc8a",
+                "url": "https://api.github.com/repos/symfony/translation/zipball/7821033efdd891d3ce73be37185daf3207644ece",
+                "reference": "7821033efdd891d3ce73be37185daf3207644ece",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.1",
+                "php": ">=8.2",
                 "symfony/deprecation-contracts": "^2.5|^3",
                 "symfony/polyfill-mbstring": "~1.0",
-                "symfony/translation-contracts": "^2.5|^3.0"
+                "symfony/translation-contracts": "^2.5.3|^3.3"
             },
             "conflict": {
-                "symfony/config": "<5.4",
-                "symfony/console": "<5.4",
-                "symfony/dependency-injection": "<5.4",
+                "nikic/php-parser": "<5.0",
+                "symfony/config": "<6.4",
+                "symfony/console": "<6.4",
+                "symfony/dependency-injection": "<6.4",
                 "symfony/http-client-contracts": "<2.5",
-                "symfony/http-kernel": "<5.4",
+                "symfony/http-kernel": "<6.4",
                 "symfony/service-contracts": "<2.5",
-                "symfony/twig-bundle": "<5.4",
-                "symfony/yaml": "<5.4"
+                "symfony/twig-bundle": "<6.4",
+                "symfony/yaml": "<6.4"
             },
             "provide": {
                 "symfony/translation-implementation": "2.3|3.0"
             },
             "require-dev": {
-                "nikic/php-parser": "^4.18|^5.0",
+                "nikic/php-parser": "^5.0",
                 "psr/log": "^1|^2|^3",
-                "symfony/config": "^5.4|^6.0|^7.0",
-                "symfony/console": "^5.4|^6.0|^7.0",
-                "symfony/dependency-injection": "^5.4|^6.0|^7.0",
-                "symfony/finder": "^5.4|^6.0|^7.0",
+                "symfony/config": "^6.4|^7.0|^8.0",
+                "symfony/console": "^6.4|^7.0|^8.0",
+                "symfony/dependency-injection": "^6.4|^7.0|^8.0",
+                "symfony/finder": "^6.4|^7.0|^8.0",
                 "symfony/http-client-contracts": "^2.5|^3.0",
-                "symfony/http-kernel": "^5.4|^6.0|^7.0",
-                "symfony/intl": "^5.4|^6.0|^7.0",
+                "symfony/http-kernel": "^6.4|^7.0|^8.0",
+                "symfony/intl": "^6.4|^7.0|^8.0",
                 "symfony/polyfill-intl-icu": "^1.21",
-                "symfony/routing": "^5.4|^6.0|^7.0",
+                "symfony/routing": "^6.4|^7.0|^8.0",
                 "symfony/service-contracts": "^2.5|^3",
-                "symfony/yaml": "^5.4|^6.0|^7.0"
+                "symfony/yaml": "^6.4|^7.0|^8.0"
             },
             "type": "library",
             "autoload": {
@@ -8960,7 +9642,7 @@
             "description": "Provides tools to internationalize your application",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/translation/tree/v6.4.51"
+                "source": "https://github.com/symfony/translation/tree/v7.4.26"
             },
             "funding": [
                 {
@@ -8980,7 +9662,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-23T09:10:55+00:00"
+            "time": "2026-12-10T10:53:50+00:00"
         },
         {
             "name": "symfony/translation-contracts",
@@ -9066,16 +9748,16 @@
         },
         {
             "name": "symfony/var-dumper",
-            "version": "v7.4.24",
+            "version": "v7.4.26",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/var-dumper.git",
-                "reference": "04112d9b77043f1ffb2d70d78aaf09c067c80079"
+                "reference": "00202824a5ab9d2db841a6ead8b869f7692180b5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/var-dumper/zipball/04112d9b77043f1ffb2d70d78aaf09c067c80079",
-                "reference": "04112d9b77043f1ffb2d70d78aaf09c067c80079",
+                "url": "https://api.github.com/repos/symfony/var-dumper/zipball/00202824a5ab9d2db841a6ead8b869f7692180b5",
+                "reference": "00202824a5ab9d2db841a6ead8b869f7692180b5",
                 "shasum": ""
             },
             "require": {
@@ -9129,7 +9811,7 @@
                 "dump"
             ],
             "support": {
-                "source": "https://github.com/symfony/var-dumper/tree/v7.4.24"
+                "source": "https://github.com/symfony/var-dumper/tree/v7.4.26"
             },
             "funding": [
                 {
@@ -9149,27 +9831,27 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-12T10:19:45+00:00"
+            "time": "2026-11-28T15:55:11+00:00"
         },
         {
             "name": "voku/portable-ascii",
-            "version": "1.6.1",
+            "version": "2.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/voku/portable-ascii.git",
-                "reference": "87337c91b9dfacee02452244ee14ab3c43bc485a"
+                "reference": "8e1051fe39379367aecf014f41744ce7539a856f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/voku/portable-ascii/zipball/87337c91b9dfacee02452244ee14ab3c43bc485a",
-                "reference": "87337c91b9dfacee02452244ee14ab3c43bc485a",
+                "url": "https://api.github.com/repos/voku/portable-ascii/zipball/8e1051fe39379367aecf014f41744ce7539a856f",
+                "reference": "8e1051fe39379367aecf014f41744ce7539a856f",
                 "shasum": ""
             },
             "require": {
-                "php": ">=7.0.0"
+                "php": ">=7.1.0"
             },
             "require-dev": {
-                "phpunit/phpunit": "~6.0 || ~7.0 || ~9.0"
+                "phpunit/phpunit": "~8.5 || ~9.6 || ~10.5 || ~11.5"
             },
             "suggest": {
                 "ext-intl": "Use Intl for transliterator_transliterate() support"
@@ -9187,7 +9869,7 @@
             "authors": [
                 {
                     "name": "Lars Moelleken",
-                    "homepage": "http://www.moelleken.org/"
+                    "homepage": "https://www.moelleken.org/"
                 }
             ],
             "description": "Portable ASCII library - performance optimized (ascii) string functions for php.",
@@ -9199,7 +9881,7 @@
             ],
             "support": {
                 "issues": "https://github.com/voku/portable-ascii/issues",
-                "source": "https://github.com/voku/portable-ascii/tree/1.6.1"
+                "source": "https://github.com/voku/portable-ascii/tree/2.1.1"
             },
             "funding": [
                 {
@@ -9223,7 +9905,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2022-01-24T18:55:24+00:00"
+            "time": "2026-04-26T05:33:54+00:00"
         },
         {
             "name": "webmozart/assert",
@@ -9347,15 +10029,15 @@
         },
         {
             "name": "wp-plugin/fakerpress",
-            "version": "0.10.3",
+            "version": "0.12.0",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/fakerpress/",
-                "reference": "tags/0.10.3"
+                "reference": "tags/0.12.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/fakerpress.0.10.3.zip"
+                "url": "https://downloads.wordpress.org/plugin/fakerpress.0.12.0.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -9374,19 +10056,19 @@
                 "issues": "https://wordpress.org/support/plugin/fakerpress",
                 "source": "https://plugins.svn.wordpress.org/fakerpress"
             },
-            "time": "2026-11-30T02:01:44+00:00"
+            "time": "2026-12-09T07:25:35+00:00"
         },
         {
             "name": "wp-plugin/litespeed-cache",
-            "version": "7.9.4",
+            "version": "7.9.5",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/litespeed-cache/",
-                "reference": "tags/7.9.4"
+                "reference": "tags/7.9.5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/litespeed-cache.7.9.4.zip"
+                "url": "https://downloads.wordpress.org/plugin/litespeed-cache.7.9.5.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -9405,7 +10087,7 @@
                 "issues": "https://wordpress.org/support/plugin/litespeed-cache",
                 "source": "https://plugins.svn.wordpress.org/litespeed-cache"
             },
-            "time": "2026-11-24T17:21:17+00:00"
+            "time": "2026-12-10T21:05:45+00:00"
         },
         {
             "name": "wp-plugin/network-plugin-auditor",
@@ -9471,15 +10153,15 @@
         },
         {
             "name": "wp-plugin/post-expirator",
-            "version": "4.12.0",
+            "version": "4.13.0",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/post-expirator/",
-                "reference": "tags/4.12.0"
+                "reference": "tags/4.13.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/post-expirator.4.12.0.zip"
+                "url": "https://downloads.wordpress.org/plugin/post-expirator.4.13.0.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -9498,7 +10180,7 @@
                 "issues": "https://wordpress.org/support/plugin/post-expirator",
                 "source": "https://plugins.svn.wordpress.org/post-expirator"
             },
-            "time": "2026-11-24T16:06:42+00:00"
+            "time": "2026-12-10T22:50:26+00:00"
         },
         {
             "name": "wp-plugin/pressidium-cookie-consent",
@@ -9564,15 +10246,15 @@
         },
         {
             "name": "wp-plugin/redis-cache",
-            "version": "3.0.2",
+            "version": "3.1.1",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/redis-cache/",
-                "reference": "tags/3.0.2"
+                "reference": "tags/3.1.1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/redis-cache.3.0.2.zip"
+                "url": "https://downloads.wordpress.org/plugin/redis-cache.3.1.1.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -9591,7 +10273,7 @@
                 "issues": "https://wordpress.org/support/plugin/redis-cache",
                 "source": "https://plugins.svn.wordpress.org/redis-cache"
             },
-            "time": "2026-11-26T19:46:32+00:00"
+            "time": "2026-12-09T18:10:35+00:00"
         },
         {
             "name": "wp-plugin/simple-smtp",
@@ -9687,15 +10369,15 @@
         },
         {
             "name": "wp-plugin/user-switching",
-            "version": "1.12.3",
+            "version": "1.13.0",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/user-switching/",
-                "reference": "tags/1.12.3"
+                "reference": "tags/1.13.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/user-switching.1.12.3.zip"
+                "url": "https://downloads.wordpress.org/plugin/user-switching.1.13.0.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -9714,7 +10396,7 @@
                 "issues": "https://wordpress.org/support/plugin/user-switching",
                 "source": "https://plugins.svn.wordpress.org/user-switching"
             },
-            "time": "2026-11-28T00:46:54+00:00"
+            "time": "2026-12-08T20:50:35+00:00"
         },
         {
             "name": "wp-plugin/username-changer",
@@ -9841,15 +10523,15 @@
         },
         {
             "name": "wp-plugin/wp-multi-network",
-            "version": "3.2.0",
+            "version": "3.2.1",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/wp-multi-network/",
-                "reference": "tags/3.2.0"
+                "reference": "tags/3.2.1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/wp-multi-network.3.2.0.zip"
+                "url": "https://downloads.wordpress.org/plugin/wp-multi-network.3.2.1.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -9868,7 +10550,7 @@
                 "issues": "https://wordpress.org/support/plugin/wp-multi-network",
                 "source": "https://plugins.svn.wordpress.org/wp-multi-network"
             },
-            "time": "2026-10-11T22:54:59+00:00"
+            "time": "2026-12-04T13:46:00+00:00"
         },
         {
             "name": "wp-plugin/wp-nested-pages",
@@ -9921,10 +10603,10 @@
         },
         {
             "name": "wpengine/advanced-custom-fields-pro",
-            "version": "6.8.12",
+            "version": "6.8.13",
             "dist": {
                 "type": "zip",
-                "url": "https://connect.advancedcustomfields.com/v2/plugins/composer_download?s=composer&p=pro&t=6.8.12"
+                "url": "https://connect.advancedcustomfields.com/v2/plugins/composer_download?s=composer&p=pro&t=6.8.13"
             },
             "require": {
                 "composer/installers": "~1.0 || ~2.0"

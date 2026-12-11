@@ -2,6 +2,7 @@
 # Smoke test for a built image: runtime tuning defaults, overrides, restarts
 # and validation.
 #   docker/tests/ols_smoke.sh municipio-ols:local
+# Set EXPECTED_PHP_VERSION (e.g. 8.4) to also assert the web PHP version.
 set -euo pipefail
 
 if [ "$#" -ne 1 ]; then
@@ -124,18 +125,26 @@ echo "== overrides"
 start --memory 3g -e OLS_PHP_CHILDREN=6 -e OLS_PHP_KEEPALIVE_TIMEOUT=30 -e PHP_MEMORY_LIMIT=1G
 expect_settings 1 6 30 1G overrides
 
+if [ -n "${EXPECTED_PHP_VERSION:-}" ]; then
+  expect_web "web PHP is $EXPECTED_PHP_VERSION" 'PHP_MAJOR_VERSION . "." . PHP_MINOR_VERSION' "$EXPECTED_PHP_VERSION"
+fi
+
 echo "== extensions are always loaded"
-for ext in tidy tideways; do
+for ext in tidy tideways redis relay; do
   expect_web "$ext loaded in web PHP" "var_export(extension_loaded(\"$ext\"), true)" true
 done
 
+expect_web "Relay pinned version" 'phpversion("relay")' 0.62.0
+expect_web "Relay default memory is zero" 'ini_get("relay.maxmemory")' 0
+
 echo "== container environment stays out of web PHP; Tideways via ini"
 start -e WP_CONF_SMOKE_SETTING=wp-value -e TIDEWAYS_APIKEY=tw-key -e TIDEWAYS_SERVICE=smoke \
-  -e TIDEWAYS_SERVICE_HOST=10.0.0.1 -e PHP_INI_SETTINGS=$'max_input_vars=4321\n\n  display_errors = Off  \n'
+  -e TIDEWAYS_SERVICE_HOST=10.0.0.1 -e PHP_INI_SETTINGS=$'max_input_vars=4321\nrelay.maxmemory=16M\n\n  display_errors = Off  \n'
 expect_web "WP_CONF_* not in web PHP env" 'var_export(getenv("WP_CONF_SMOKE_SETTING"), true)' false
 expect_web "TIDEWAYS_* not in web PHP env" 'var_export(getenv("TIDEWAYS_APIKEY"), true)' false
 expect_web "TIDEWAYS_APIKEY -> tideways.api_key" 'ini_get("tideways.api_key")' tw-key
 expect_web "TIDEWAYS_SERVICE -> tideways.service" 'ini_get("tideways.service")' smoke
+expect_web "Relay memory override applied" 'ini_get("relay.maxmemory")' 16M
 expect_web "ini setting applied" 'ini_get("max_input_vars")' 4321
 expect_conf "no forwarded env lines" "^ +env +(WP_CONF|TIDEWAYS)_" 0
 expect_conf "PHP_LSAPI_CHILDREN kept once" "PHP_LSAPI_CHILDREN=" 1
