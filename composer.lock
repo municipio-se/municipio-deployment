@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "1fc4b44994fed740434994e3675f6877",
+    "content-hash": "dd32b040e1b3d52fb78bfcae6030bca9",
     "packages": [
         {
             "name": "adbario/php-dot-notation",
@@ -2693,16 +2693,16 @@
         },
         {
             "name": "helsingborg-stad/like-posts",
-            "version": "3.1.19",
+            "version": "3.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/modularity-like.git",
-                "reference": "cdc584cca98dfffcbf2f441a854ab602fe033545"
+                "reference": "6155d4f9327ef071a1a8a4879bcfae05a4639845"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/modularity-like/zipball/cdc584cca98dfffcbf2f441a854ab602fe033545",
-                "reference": "cdc584cca98dfffcbf2f441a854ab602fe033545",
+                "url": "https://api.github.com/repos/helsingborg-stad/modularity-like/zipball/6155d4f9327ef071a1a8a4879bcfae05a4639845",
+                "reference": "6155d4f9327ef071a1a8a4879bcfae05a4639845",
                 "shasum": ""
             },
             "require": {
@@ -2751,9 +2751,9 @@
             "description": "Lets the users like a post.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/modularity-like/issues",
-                "source": "https://github.com/helsingborg-stad/modularity-like/tree/3.1.19"
+                "source": "https://github.com/helsingborg-stad/modularity-like/tree/3.2.0"
             },
-            "time": "2026-12-07T12:54:16+00:00"
+            "time": "2026-12-11T08:24:03+00:00"
         },
         {
             "name": "helsingborg-stad/lix-calculator",
