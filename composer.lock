@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "5acc076de6d9fe9cd4bf42cfe1b65600",
+    "content-hash": "708e6fe724b959b9484338a2b1ec0c67",
     "packages": [
         {
             "name": "adbario/php-dot-notation",
@@ -3759,16 +3759,16 @@
         },
         {
             "name": "helsingborg-stad/municipio",
-            "version": "8.8.21",
+            "version": "8.8.27",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/Municipio.git",
-                "reference": "f55d9f826f57c01891c2f3eef3900d399144799e"
+                "reference": "96ba85cb75eeaed64e276265a4190289869c77c1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/Municipio/zipball/f55d9f826f57c01891c2f3eef3900d399144799e",
-                "reference": "f55d9f826f57c01891c2f3eef3900d399144799e",
+                "url": "https://api.github.com/repos/helsingborg-stad/Municipio/zipball/96ba85cb75eeaed64e276265a4190289869c77c1",
+                "reference": "96ba85cb75eeaed64e276265a4190289869c77c1",
                 "shasum": ""
             },
             "require": {
@@ -3785,7 +3785,7 @@
                 "helsingborg-stad/acfservice": "^1.0.0",
                 "helsingborg-stad/psr-logger": "^0.2.9",
                 "helsingborg-stad/schema-library": "1.0.0",
-                "helsingborg-stad/styleguide": "4.3.7",
+                "helsingborg-stad/styleguide": "4.3.10",
                 "helsingborg-stad/wpservice": "^3.0",
                 "helsingborg-stad/wputilservice": "0.3.6",
                 "jeradin/acf-dynamic-table-field": "dev-master",
@@ -3861,9 +3861,9 @@
             "description": "A bootstrap theme for creating municipality sites.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/Municipio/issues",
-                "source": "https://github.com/helsingborg-stad/Municipio/tree/8.8.21"
+                "source": "https://github.com/helsingborg-stad/Municipio/tree/8.8.27"
             },
-            "time": "2026-12-11T09:31:10+00:00"
+            "time": "2026-12-11T12:19:50+00:00"
         },
         {
             "name": "helsingborg-stad/municipio-clone",
@@ -4155,16 +4155,16 @@
         },
         {
             "name": "helsingborg-stad/styleguide",
-            "version": "4.3.7",
+            "version": "4.3.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/styleguide.git",
-                "reference": "a6ae2fa6a0b11fd78d3801aa311c1d205c411b33"
+                "reference": "5e20867f7e11828385602c9883219b568bf895fd"
             },
             "dist": {
                 "type": "zip",
                 "url": "https://github.com/helsingborg-stad/styleguide/releases/download/%prettyVersion%/styleguide-%prettyVersion%.zip",
-                "reference": "a6ae2fa6a0b11fd78d3801aa311c1d205c411b33"
+                "reference": "5e20867f7e11828385602c9883219b568bf895fd"
             },
             "require": {
                 "erusev/parsedown": "^1.7",
@@ -4227,9 +4227,9 @@
             ],
             "support": {
                 "issues": "https://github.com/helsingborg-stad/styleguide/issues",
-                "source": "https://github.com/helsingborg-stad/styleguide/tree/4.3.7"
+                "source": "https://github.com/helsingborg-stad/styleguide/tree/4.3.10"
             },
-            "time": "2026-12-10T18:09:18+00:00"
+            "time": "2026-12-11T10:44:39+00:00"
         },
         {
             "name": "helsingborg-stad/visit-custom-posttypes-taxonomies",
