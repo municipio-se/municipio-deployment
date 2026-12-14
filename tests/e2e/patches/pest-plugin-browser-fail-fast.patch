@@ -1,0 +1,93 @@
+--- a/src/Playwright/Client.php
++++ b/src/Playwright/Client.php
+@@ -4,6 +4,8 @@
+ 
+ namespace Pest\Browser\Playwright;
+ 
++use Amp\CancelledException;
++use Amp\TimeoutCancellation;
+ use Amp\Websocket\Client\WebsocketConnection;
+ use Generator;
+ use Pest\Browser\Exceptions\PlaywrightOutdatedException;
+@@ -32,6 +34,11 @@
+     private int $timeout = 5_000;
+ 
+     /**
++     * Milliseconds to wait for an answer after a request's timeout.
++     */
++    private const DEADLINE_MARGIN = 500;
++
++    /**
+      * Returns the current client instance.
+      */
+     public static function instance(): self
+@@ -75,23 +82,33 @@
+         assert($this->websocketConnection instanceof WebsocketConnection, 'WebSocket client is not connected.');
+ 
+         $requestId = uniqid();
++        $params = ['timeout' => $this->timeout, ...$params];
+ 
+         $requestJson = (string) json_encode([
+             'id' => $requestId,
+             'guid' => $guid,
+             'method' => $method,
+-            'params' => ['timeout' => $this->timeout, ...$params],
++            'params' => $params,
+             'metadata' => $meta,
+         ]);
+ 
+         $this->websocketConnection->sendText($requestJson);
+ 
++        // Playwright doesn't always answer when its timeout runs out (e.g. a
++        // click on a missing element with Playwright 1.65), so stop waiting a
++        // little after it should have.
++        $deadline = microtime(true) + ((int) $params['timeout'] + self::DEADLINE_MARGIN) / 1_000;
++
+         while (true) {
+-            $responseJson = $this->fetch($this->websocketConnection);
++            $responseJson = $this->fetch($this->websocketConnection, $deadline, $method);
+             /** @var array{id: string|null, params: array{add: string|null}, error: array{error: array{message: string|null}}} $response */
+             $response = json_decode($responseJson, true);
+ 
+-            if (isset($response['error']['error']['message'])) {
++            // Ignore late errors for earlier requests that were given up on.
++            if (
++                isset($response['error']['error']['message'])
++                && (! isset($response['id']) || $response['id'] === $requestId)
++            ) {
+                 $message = $response['error']['error']['message'];
+ 
+                 if (str_contains($message, 'Playwright was just installed or updated')) {
+@@ -131,8 +148,17 @@
+     /**
+      * Fetches the response from the Playwright server.
+      */
+-    private function fetch(WebsocketConnection $client): string
++    private function fetch(WebsocketConnection $client, float $deadline, string $method): string
+     {
+-        return (string) $client->receive()?->read();
++        try {
++            $cancellation = new TimeoutCancellation(max(0.001, $deadline - microtime(true)));
++
++            return (string) $client->receive($cancellation)?->read($cancellation);
++        } catch (CancelledException) {
++            throw new ExpectationFailedException(sprintf(
++                'Playwright did not answer "%s" in time. Is the element missing or not actionable?',
++                $method,
++            ));
++        }
+     }
+ }
+--- a/src/Execution.php
++++ b/src/Execution.php
+@@ -156,7 +156,9 @@
+             self::instance()->tick();
+         }
+ 
+-        return $callback();
++        // The timeout is used up: one last quick try rather than waiting for
++        // the whole timeout again.
++        return Playwright::usingTimeout(1_000, $callback);
+     }
+ 
+     /**

@@ -14,8 +14,8 @@
         },
         "phpVersion": {
             "type": "string",
-            "default": "8.3",
-            "description": "lsphp version to build Xdebug for"
+            "default": "",
+            "description": "lsphp version to build Xdebug for, e.g. 8.4. Empty detects the single lsphp installed in the image"
         },
         "clientPort": {
             "type": "string",

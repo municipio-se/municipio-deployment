@@ -1,4 +1,13 @@
+# Build context for docker/Dockerfile. BuildKit reads this file instead of the
+# repository's .dockerignore, because it sits next to the Dockerfile.
+#
+# Keep the context to the tracked source. The Dockerfile installs dependencies
+# itself (composer-local-merge.php install + build.php), so locally installed
+# copies only make the context slower to send and the image differ from CI's.
+# A clean CI checkout has none of these paths, so CI images are unaffected.
+
 .git
+**/.git
 .github
 .devcontainer
 .claude
@@ -9,3 +18,30 @@ guide
 images
 tests
 update-sub-packages.sh
+**/node_modules
+
+# Installed by Composer
+/vendor/
+/wp/
+/wp-content/*
+!/wp-content/advanced-cache.php
+!/wp-content/php-error.php
+!/wp-content/sunrise.php
+!/wp-content/mu-plugins
+/wp-content/mu-plugins/*
+!/wp-content/mu-plugins/loader.php
+!/wp-content/mu-plugins/xmlrpc.php
+!/wp-content/plugins
+/wp-content/plugins/*
+!/wp-content/plugins/cookies-and-content-security-policy-vars.php
+
+# Local-only files (see .gitignore)
+/config/*
+/.composer-local.generated.json
+composer.*.bkup
+.composer-merge-active
+auth.json
+.secrets
+*.pem
+*.key
+*.crt

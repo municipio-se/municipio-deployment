@@ -54,6 +54,7 @@ $removables = [
     'test-composer-merge.sh',
     'franken',
     '.composerignore',
+    'tests',
 ];
 
 

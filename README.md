@@ -125,6 +125,9 @@ All neccesary configuration-example files can be found in the ./config-example f
 
 The configuration files should be reviewed in full in order to configure the site to your likings. 
 
+## E2E tests
+Browser end-to-end tests live in [tests/e2e](tests/e2e/README.md) and are written with [Pest](https://pestphp.com) and its browser plugin (Playwright). They have their own `composer.json` and are never part of the deployed package. Run them from the repository root with `composer test:e2e`. See [tests/e2e/README.md](tests/e2e/README.md) for setup.
+
 ## Contribution
 You may contribute to this repository if you feel that anything is missing. Simply send a pull request, and we will review it as soon as possible. 
 

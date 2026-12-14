@@ -1,0 +1,81 @@
+# Clean Municipio environment for the e2e tests: a subfolder multisite network
+# (main site + /subsite/) built from the current checkout.
+#
+# The database lives on tmpfs, so every `up` after a `down` starts from a fresh
+# install. Normally started by environment/test-clean.sh (composer test:clean).
+#
+# Building needs ACF_PRO_KEY in the environment (passed as a BuildKit secret).
+# Set E2E_IMAGE to test a prebuilt image instead, e.g.
+#   E2E_IMAGE=ghcr.io/municipio-se/municipio-deployment:latest docker compose -f environment/docker-compose.yml up -d --wait
+name: municipio-e2e
+
+services:
+  municipio:
+    image: ${E2E_IMAGE:-municipio-e2e:local}
+    build:
+      context: ../../..
+      dockerfile: docker/Dockerfile
+      secrets:
+        - acf_pro_key
+    environment:
+      WP_CONF_DB_NAME: municipio
+      WP_CONF_DB_USER: municipio
+      WP_CONF_DB_PASSWORD: municipio
+      WP_CONF_DB_HOST: db
+      WP_CONF_DB_TABLE_PREFIX: mun_
+      WP_CONF_WP_HOME: http://localhost:${E2E_PORT:-9090}
+      WP_CONF_WP_SITEURL: http://localhost:${E2E_PORT:-9090}/wp
+      WP_CONF_WP_SITE_TITLE: Municipio E2E
+      WP_CONF_WP_ADMIN_USER: ${E2E_ADMIN_USER:-superadmin}
+      WP_CONF_WP_ADMIN_PASSWORD: ${E2E_ADMIN_PASSWORD:-superadmin}
+      WP_CONF_WP_ADMIN_EMAIL: admin@example.com
+      WP_CONF_WP_REDIS_DISABLED: true
+      # Multisite, subfolder mode
+      WP_CONF_WP_ALLOW_MULTISITE: true
+      WP_CONF_SUBDOMAIN_INSTALL: false
+      WP_CONF_DOMAIN_CURRENT_SITE: localhost:${E2E_PORT:-9090}
+    # Runs after WordPress is installed and the server has started, on every
+    # start, so only create the subsite if it doesn't exist yet.
+    command:
+      - bash
+      - -c
+      - >-
+        wp site list --field=path --allow-root | grep -qx /subsite/ ||
+        wp site create --slug=subsite --title=Subsite --email=admin@example.com --allow-root
+    # The image's healthcheck requests http://localhost/ and expects a 200, but
+    # WordPress redirects that to the canonical localhost:<port>. Send that host.
+    healthcheck:
+      test: >-
+        test "$$(curl -s -o /dev/null -w '%{http_code}'
+        -H 'Host: localhost:${E2E_PORT:-9090}' http://localhost/)" = 200
+      interval: 5s
+      timeout: 10s
+      retries: 60
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "${E2E_PORT:-9090}:80"
+    # Test data files, e.g. the JSON source for the external content tests.
+    # Tests get this path as E2E_FIXTURES_DIR.
+    volumes:
+      - ./fixtures:/e2e-fixtures:ro
+
+  db:
+    image: mariadb:12.0.2
+    environment:
+      MARIADB_DATABASE: municipio
+      MARIADB_USER: municipio
+      MARIADB_PASSWORD: municipio
+      MARIADB_ROOT_PASSWORD: root
+    tmpfs:
+      - /var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 2s
+      timeout: 5s
+      retries: 30
+
+secrets:
+  acf_pro_key:
+    environment: ACF_PRO_KEY

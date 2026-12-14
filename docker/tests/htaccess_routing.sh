@@ -115,6 +115,11 @@ common_checks() {
   # WordPress decides (and renders its own 404 page); the mock index.php returns 200.
   expect "$f: missing upload goes to WordPress" /wp-content/uploads/missing.png 200 - "index q="
   expect "$f: missing PHP file goes to WordPress" /missing.php 200 - "index q="
+  # REST API: straight to WordPress, query string kept. wp/v2 must not be
+  # mistaken for core's wp/ folder (the media uploader posts to .../sideload).
+  expect "$f: REST index" /wp-json/ 200 - "index q="
+  expect "$f: REST route keeps query" "/wp-json/wp/v2/media/1/sideload?image_size=thumbnail" 200 - "index q=image_size=thumbnail"
+  expect "$f: REST plugin route" "/wp-json/wp-site-health/v1/tests?x=1" 200 - "index q=x=1"
   expect_header "$f: HSTS" / Strict-Transport-Security "max-age=31536000"
   expect_header "$f: nosniff" / X-Content-Type-Options nosniff
   expect_header "$f: Referrer-Policy" / Referrer-Policy strict-origin-when-cross-origin
@@ -156,6 +161,7 @@ multisite_core_checks multisite-subfolder
 f=multisite-subfolder
 expect "$f: site page" /sub/some-page/ 200 - "index q="
 expect "$f: site page slash appended" /sub/some-page 301 https://localhost/sub/some-page/ -
+expect "$f: site REST route keeps query" "/sub/wp-json/wp/v2/posts?per_page=1" 200 - "index q=per_page=1"
 expect "$f: site admin via /wp/" /sub/wp/wp-admin/edit.php 200 - "core:wp-admin/edit"
 expect "$f: site admin without /wp/" /sub/wp-admin/edit.php 200 - "core:wp-admin/edit"
 expect "$f: site admin trailing slash" /sub/wp-admin 301 - -

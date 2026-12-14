@@ -7,6 +7,10 @@ services:
       context: ..
       dockerfile: docker/Dockerfile
       target: ols
+      args:
+        # Set PHP_VERSION in .devcontainer/.env (8.3, 8.4 or 8.5) and rebuild
+        # the dev container to test another PHP version.
+        PHP_VERSION: 8.3
     environment:
       # Dev-only PHP settings, applied by the image's ols-hbg-configure on every
       # start (written to mods-available/60-hbg-ini-settings.ini, read by both
@@ -43,7 +47,7 @@ services:
     volumes:
       - valkey-socket:/var/run/valkey
     healthcheck:
-      test: ["CMD", "valkey-cli", "ping"]
+      test: [ "CMD", "valkey-cli", "ping" ]
       interval: 2s
       timeout: 3s
       retries: 15
@@ -61,7 +65,7 @@ services:
       MYSQL_USER: mariadb
       MYSQL_PASSWORD: mariadb
     healthcheck:
-      test: ["CMD", "mariadb-admin", "ping", "--host=localhost", "--user=root", "--password=mariadb"]
+      test: [ "CMD", "mariadb-admin", "ping", "--host=localhost", "--user=root", "--password=mariadb" ]
       interval: 2s
       timeout: 3s
       retries: 30
@@ -84,7 +88,7 @@ services:
       - typesense-data:/data
     command: '--data-dir /data --api-key=xyz --enable-cors'
     healthcheck:
-      test: ["CMD", "bash", "-c", "exec 3<>/dev/tcp/127.0.0.1/8108 && printf 'GET /health HTTP/1.1\\r\\nHost: localhost\\r\\nConnection: close\\r\\n\\r\\n' >&3 && IFS= read -r -t 2 status <&3 && [[ $$status == *' 200 '* ]]"]
+      test: [ "CMD", "bash", "-c", "exec 3<>/dev/tcp/127.0.0.1/8108 && printf 'GET /health HTTP/1.1\\r\\nHost: localhost\\r\\nConnection: close\\r\\n\\r\\n' >&3 && IFS= read -r -t 2 status <&3 && [[ $$status == *' 200 '* ]]" ]
       interval: 2s
       timeout: 3s
       retries: 15
@@ -135,4 +139,3 @@ volumes:
   typesense-data:
   minio-data: {}
   composer-cache:
- 

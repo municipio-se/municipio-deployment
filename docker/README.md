@@ -44,6 +44,20 @@ docker build \
   -t municipio:local .
 ```
 
+### PHP version
+
+The image uses PHP 8.3 by default, the version that runs in production. To test a newer PHP version, set the `PHP_VERSION` build argument to `8.4` or `8.5`:
+
+```sh
+docker build \
+  --secret id=acf_pro_key,env=ACF_PRO_KEY \
+  --build-arg PHP_VERSION=8.4 \
+  -f docker/Dockerfile \
+  -t municipio:php8.4 .
+```
+
+The argument selects both the OpenLiteSpeed/lsphp base image and the PHP image used to build Municipio. Any other value fails the build. See [`ols/README.md`](ols/README.md#php-versions) for how to add a version.
+
 The `acf_pro_key` secret is required for the build. It is mounted only while Composer installs the dependencies and is not retained in the resulting image.
 
 The build context is the repository root, and the checked-out source is copied into the image. Check out the branch or tag you want to build before running the command.
