@@ -28,10 +28,24 @@ function publishFromAdmin(string $menu, string $title)
         ->click($menu)
         ->click('.page-title-action');
 
-    return waitForPageLoad($page)
+    return suspendAutosave(waitForPageLoad($page))
         ->fill('[name="post_title"]', $title)
         ->click('#publish')
         ->assertPresent('#message');
+}
+
+/**
+ * Turn off autosave in the classic editor open in a page or frame.
+ *
+ * WordPress autosaves a new post shortly after its title field loses focus,
+ * and ignores clicks on "Publish" while it does. On a slow machine a test
+ * can click at just that moment, and the post is never published.
+ */
+function suspendAutosave($page)
+{
+    $page->script('() => wp.autosave.server.suspend()');
+
+    return $page;
 }
 
 function createPost(string $title = 'Test Post')

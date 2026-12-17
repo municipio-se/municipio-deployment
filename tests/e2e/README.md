@@ -21,7 +21,7 @@ tests/e2e/
     ├── Pest.php         Browser configuration
     ├── Helpers/         Shared helpers, loaded by Pest automatically
     │   ├── site.php        siteUrl(), requireEnv(), waitUntil()
-    │   ├── admin.php       loginAsSuperadmin(), createPost(), createPage()
+    │   ├── admin.php       loginAsSuperadmin(), createPost(), createPage(), suspendAutosave()
     │   ├── blockEditor.php publishOnePage(), insertBlock(), waitForBlockContent(), saveInBlockEditor()
     │   ├── modularity.php  openModularityEditor(), openArchiveModulesEditor(), openPostTypeModulesEditor(), addTextModule(), ...
     │   ├── externalContent.php  setSchemaTypeForPostType(), setJsonImportSource(), syncExternalContent(), fixturePath(), ...
