@@ -1,6 +1,9 @@
 name: Composer Update
 on:
   workflow_dispatch:
+permissions:
+  contents: read
+
 jobs:
   composer-update:
     runs-on: ubuntu-latest

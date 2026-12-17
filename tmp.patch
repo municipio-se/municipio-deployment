@@ -1,0 +1,123 @@
+From 9036b9d056eb8d7f005cb56fdefaf91a8b67b9c4 Mon Sep 17 00:00:00 2001
+From: Thor Brink <thor.brink@helsingborg.se>
+Date: Thu, 17 Dec 2026 07:24:36 +0100
+Subject: [PATCH] fix(security): resolve Dependabot and code scanning alerts
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ .github/workflows/composer-update.yml            | 3 +++
+ .github/workflows/deploy-intranet-production.yml | 6 ++++++
+ .github/workflows/deploy-intranet-stage.yml      | 6 ++++++
+ .github/workflows/deploy-production.yml          | 6 ++++++
+ .github/workflows/deploy-stage.yml               | 6 ++++++
+ .github/workflows/e2e.yml                        | 3 +++
+ 6 files changed, 30 insertions(+)
+
+diff --git a/.github/workflows/composer-update.yml b/.github/workflows/composer-update.yml
+index 2f623c791..ec70ced69 100644
+--- a/.github/workflows/composer-update.yml
++++ b/.github/workflows/composer-update.yml
+@@ -1,6 +1,9 @@
+ name: Composer Update
+ on:
+   workflow_dispatch:
++permissions:
++  contents: read
++
+ jobs:
+   composer-update:
+     runs-on: ubuntu-latest
+diff --git a/.github/workflows/deploy-intranet-production.yml b/.github/workflows/deploy-intranet-production.yml
+index d917ada69..bc379b151 100644
+--- a/.github/workflows/deploy-intranet-production.yml
++++ b/.github/workflows/deploy-intranet-production.yml
+@@ -7,9 +7,15 @@ on:
+     paths-ignore:
+       - .github/**
+ 
++permissions:
++  contents: read
++
+ jobs:
+   build:
+     runs-on: ubuntu-latest
++    permissions:
++      contents: read
++      packages: read
+ 
+     steps:
+     - uses: actions/checkout@v2
+diff --git a/.github/workflows/deploy-intranet-stage.yml b/.github/workflows/deploy-intranet-stage.yml
+index b54349e55..d5bbc0f1c 100644
+--- a/.github/workflows/deploy-intranet-stage.yml
++++ b/.github/workflows/deploy-intranet-stage.yml
+@@ -7,9 +7,15 @@ on:
+     paths-ignore:
+       - .github/**
+ 
++permissions:
++  contents: read
++
+ jobs:
+   build:
+     runs-on: ubuntu-latest
++    permissions:
++      contents: read
++      packages: read
+ 
+     steps:
+     - uses: actions/checkout@v2
+diff --git a/.github/workflows/deploy-production.yml b/.github/workflows/deploy-production.yml
+index ca917e9b9..0af93f368 100644
+--- a/.github/workflows/deploy-production.yml
++++ b/.github/workflows/deploy-production.yml
+@@ -7,9 +7,15 @@ on:
+     paths-ignore:
+       - .github/**
+ 
++permissions:
++  contents: read
++
+ jobs:
+   build:
+     runs-on: ubuntu-latest
++    permissions:
++      contents: read
++      packages: read
+ 
+     steps:
+     - uses: actions/checkout@v2
+diff --git a/.github/workflows/deploy-stage.yml b/.github/workflows/deploy-stage.yml
+index 8b410e074..49911c983 100644
+--- a/.github/workflows/deploy-stage.yml
++++ b/.github/workflows/deploy-stage.yml
+@@ -7,9 +7,15 @@ on:
+     paths-ignore:
+       - .github/**
+ 
++permissions:
++  contents: read
++
+ jobs:
+   build:
+     runs-on: ubuntu-latest
++    permissions:
++      contents: read
++      packages: read
+ 
+     steps:
+     - uses: actions/checkout@v2
+diff --git a/.github/workflows/e2e.yml b/.github/workflows/e2e.yml
+index 14093179d..36558d2b6 100644
+--- a/.github/workflows/e2e.yml
++++ b/.github/workflows/e2e.yml
+@@ -2,6 +2,9 @@ name: E2E Tests
+ 
+ on:
+   workflow_dispatch:  # Enable manual trigger
++permissions:
++  contents: read
++
+ jobs:
+   sitemap-tests:
+     uses: helsingborg-stad/municipio-e2e-action/.github/workflows/sitemap-tests.yml@main
