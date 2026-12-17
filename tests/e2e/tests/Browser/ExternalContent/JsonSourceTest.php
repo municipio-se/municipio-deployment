@@ -11,7 +11,7 @@
 it('syncs events from a JSON file and shows them on the site', function () {
     $page = setSchemaTypeForPostType(E2E_EVENT_POST_TYPE, 'Event');
 
-    addJsonExternalContentSource($page, E2E_EVENT_POST_TYPE, fixturePath('events.json'));
+    setJsonImportSource($page, E2E_EVENT_POST_TYPE, fixturePath('events.json'));
     syncExternalContent($page, E2E_EVENT_POST_TYPE);
 
     $page->navigate(siteUrl('/?post_type=' . E2E_EVENT_POST_TYPE))
