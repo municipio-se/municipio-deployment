@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "3959dc12b978e415722643e3f8dbf00d",
+    "content-hash": "58207fff9a9d3951cae0e6fbe35bd281",
     "packages": [
         {
             "name": "adbario/php-dot-notation",
@@ -3817,16 +3817,16 @@
         },
         {
             "name": "helsingborg-stad/municipio",
-            "version": "8.12.2",
+            "version": "8.15.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/Municipio.git",
-                "reference": "3794e0b759d578d3fd720e6479e874e38a2a1ec0"
+                "reference": "ada71100ba685df4e80db75fe9d8e1c9faaef784"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/Municipio/zipball/3794e0b759d578d3fd720e6479e874e38a2a1ec0",
-                "reference": "3794e0b759d578d3fd720e6479e874e38a2a1ec0",
+                "url": "https://api.github.com/repos/helsingborg-stad/Municipio/zipball/ada71100ba685df4e80db75fe9d8e1c9faaef784",
+                "reference": "ada71100ba685df4e80db75fe9d8e1c9faaef784",
                 "shasum": ""
             },
             "require": {
@@ -3919,10 +3919,10 @@
             "description": "A bootstrap theme for creating municipality sites.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/Municipio/issues",
-                "source": "https://github.com/helsingborg-stad/Municipio/tree/8.12.2"
+                "source": "https://github.com/helsingborg-stad/Municipio/tree/8.15.0"
             },
-            "time": "2026-12-17T12:20:05+00:00",
-            "published-time": "2026-12-17T12:23:33+00:00"
+            "time": "2026-12-17T13:19:37+00:00",
+            "published-time": "2026-12-17T13:19:53+00:00"
         },
         {
             "name": "helsingborg-stad/municipio-clone",
