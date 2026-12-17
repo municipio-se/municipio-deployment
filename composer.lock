@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "2d60794583b30c024f6a341d60f56437",
+    "content-hash": "e654dbd04f7d60d76a4e7e4fdfccde05",
     "packages": [
         {
             "name": "adbario/php-dot-notation",
@@ -264,16 +264,16 @@
         },
         {
             "name": "aws/aws-sdk-php",
-            "version": "3.415.0",
+            "version": "3.415.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/aws/aws-sdk-php.git",
-                "reference": "cbf1aa2a2ef39bd4cd1057e849daf8de35486dd4"
+                "reference": "238ffa1d73839c50089a9615594dbdbcc0fd2d72"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/cbf1aa2a2ef39bd4cd1057e849daf8de35486dd4",
-                "reference": "cbf1aa2a2ef39bd4cd1057e849daf8de35486dd4",
+                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/238ffa1d73839c50089a9615594dbdbcc0fd2d72",
+                "reference": "238ffa1d73839c50089a9615594dbdbcc0fd2d72",
                 "shasum": ""
             },
             "require": {
@@ -355,9 +355,9 @@
             "support": {
                 "forum": "https://github.com/aws/aws-sdk-php/discussions",
                 "issues": "https://github.com/aws/aws-sdk-php/issues",
-                "source": "https://github.com/aws/aws-sdk-php/tree/3.415.0"
+                "source": "https://github.com/aws/aws-sdk-php/tree/3.415.1"
             },
-            "time": "2026-12-15T19:05:09+00:00"
+            "time": "2026-12-16T19:06:20+00:00"
         },
         {
             "name": "brick/math",
@@ -1346,16 +1346,16 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "8.8.0",
+            "version": "8.8.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "e36dbec8b6ba03509000a76fbc4752a6a06feb19"
+                "reference": "fbc5dc33a2e3acbac915b72caa9a61340c4103e4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/e36dbec8b6ba03509000a76fbc4752a6a06feb19",
-                "reference": "e36dbec8b6ba03509000a76fbc4752a6a06feb19",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/fbc5dc33a2e3acbac915b72caa9a61340c4103e4",
+                "reference": "fbc5dc33a2e3acbac915b72caa9a61340c4103e4",
                 "shasum": ""
             },
             "require": {
@@ -1453,7 +1453,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/8.8.0"
+                "source": "https://github.com/guzzle/guzzle/tree/8.8.1"
             },
             "funding": [
                 {
@@ -1469,7 +1469,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-15T23:26:41+00:00"
+            "time": "2026-12-17T00:46:46+00:00"
         },
         {
             "name": "guzzlehttp/promises",
@@ -1557,16 +1557,16 @@
         },
         {
             "name": "guzzlehttp/psr7",
-            "version": "3.6.2",
+            "version": "3.7.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/psr7.git",
-                "reference": "508025c8526a1b38b6a00e2323e574aeab168e48"
+                "reference": "97cc897a292daba6e5d89d864d9012edb8d2d2f4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/psr7/zipball/508025c8526a1b38b6a00e2323e574aeab168e48",
-                "reference": "508025c8526a1b38b6a00e2323e574aeab168e48",
+                "url": "https://api.github.com/repos/guzzle/psr7/zipball/97cc897a292daba6e5d89d864d9012edb8d2d2f4",
+                "reference": "97cc897a292daba6e5d89d864d9012edb8d2d2f4",
                 "shasum": ""
             },
             "require": {
@@ -1658,7 +1658,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/psr7/issues",
-                "source": "https://github.com/guzzle/psr7/tree/3.6.2"
+                "source": "https://github.com/guzzle/psr7/tree/3.7.0"
             },
             "funding": [
                 {
@@ -1674,7 +1674,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-15T23:17:36+00:00"
+            "time": "2026-12-17T02:59:12+00:00"
         },
         {
             "name": "helsingborg-stad/acf-export-manager",
@@ -3155,16 +3155,16 @@
         },
         {
             "name": "helsingborg-stad/modularity-frontend-form",
-            "version": "0.84.40",
+            "version": "0.84.44",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/modularity-frontend-form.git",
-                "reference": "851456b4f808b6c4ed220bb0b21f9c7d8e2b447e"
+                "reference": "c24180a9cca82624bc2434f39df88c6baabe8202"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/modularity-frontend-form/zipball/851456b4f808b6c4ed220bb0b21f9c7d8e2b447e",
-                "reference": "851456b4f808b6c4ed220bb0b21f9c7d8e2b447e",
+                "url": "https://api.github.com/repos/helsingborg-stad/modularity-frontend-form/zipball/c24180a9cca82624bc2434f39df88c6baabe8202",
+                "reference": "c24180a9cca82624bc2434f39df88c6baabe8202",
                 "shasum": ""
             },
             "require": {
@@ -3202,9 +3202,9 @@
             "description": "Frontend Form for Modularity.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/modularity-frontend-form/issues",
-                "source": "https://github.com/helsingborg-stad/modularity-frontend-form/tree/0.84.40"
+                "source": "https://github.com/helsingborg-stad/modularity-frontend-form/tree/0.84.44"
             },
-            "time": "2026-12-14T06:57:34+00:00"
+            "time": "2026-12-17T08:31:38+00:00"
         },
         {
             "name": "helsingborg-stad/modularity-guides",
@@ -3900,16 +3900,16 @@
         },
         {
             "name": "helsingborg-stad/psr-logger",
-            "version": "0.2.9",
+            "version": "0.2.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/psr-logger.git",
-                "reference": "7796b81afd3bdc77dd4bb5fffc7b4556e74d9445"
+                "reference": "05d918f2a6a68ae6ec4785cfed2c5be814fb43fe"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/psr-logger/zipball/7796b81afd3bdc77dd4bb5fffc7b4556e74d9445",
-                "reference": "7796b81afd3bdc77dd4bb5fffc7b4556e74d9445",
+                "url": "https://api.github.com/repos/helsingborg-stad/psr-logger/zipball/05d918f2a6a68ae6ec4785cfed2c5be814fb43fe",
+                "reference": "05d918f2a6a68ae6ec4785cfed2c5be814fb43fe",
                 "shasum": ""
             },
             "require": {
@@ -3943,9 +3943,9 @@
             "description": "Implementation of PSR-3: Logger Interface.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/psr-logger/issues",
-                "source": "https://github.com/helsingborg-stad/psr-logger/tree/0.2.9"
+                "source": "https://github.com/helsingborg-stad/psr-logger/tree/0.2.10"
             },
-            "time": "2026-06-16T14:27:27+00:00"
+            "time": "2026-12-17T06:54:25+00:00"
         },
         {
             "name": "helsingborg-stad/redirection-extended",
