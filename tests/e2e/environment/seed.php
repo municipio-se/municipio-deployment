@@ -23,8 +23,12 @@ const E2E_POST_TITLE = 'E2E Post';
  */
 const E2E_EVENT_POST_TYPE = 'e2e-event';
 
-/** Municipio's custom post types option (ACF repeater avabile_dynamic_post_types). */
+/** Municipio's list of custom post types (ACF repeater avabile_dynamic_post_types). */
 const MUNICIPIO_POST_TYPES_FIELD = 'field_56b347f3ffb6c';
+
+/** Settings on a post type's own settings page, on the "Post type" tab. */
+const MUNICIPIO_POST_TYPE_DISPLAY_NAME_FIELD = 'field_6912b0c4a7e51';
+const MUNICIPIO_POST_TYPE_HIERARCHICAL_FIELD = 'field_56b364336050a';
 
 const MODULARITY_OPTIONS = 'modularity-options';
 
@@ -61,6 +65,10 @@ WP_CLI::success(sprintf(
 /**
  * Add a post type to Municipio's custom post types, which registers it with an
  * archive (has_archive).
+ *
+ * The list only has the post type's slug. Its settings are stored under the
+ * post type's own settings page (mun_post_type_<post type>); those not set
+ * here keep Municipio's defaults.
  */
 function createMunicipioPostType(string $postType, string $displayName): void
 {
@@ -71,23 +79,15 @@ function createMunicipioPostType(string $postType, string $displayName): void
         return;
     }
 
-    $postTypes[] = [
-        'post_type_name' => $postType,
-        'display_name' => $displayName,
-        'slug' => $postType,
-        'with_front' => true,
-        'menu_position' => '25',
-        'public' => true,
-        'exclude_from_search' => false,
-        'show_in_nav_menus' => true,
-        'hierarchical' => false,
-        'place_under_pages_menu' => false,
-        'show_posts_in_sidebar_menu' => false,
-        'supports' => [],
-        'display_age_notification_on_posts' => false,
-    ];
+    $postTypes[] = ['post_type_name' => $postType];
 
     update_field(MUNICIPIO_POST_TYPES_FIELD, $postTypes, 'option');
+
+    $settings = 'mun_post_type_' . $postType;
+    update_field(MUNICIPIO_POST_TYPE_DISPLAY_NAME_FIELD, $displayName, $settings);
+    // Hierarchical is the default, and would show posts with the page template.
+    // 0, not false: WordPress doesn't store false for an option that is missing.
+    update_field(MUNICIPIO_POST_TYPE_HIERARCHICAL_FIELD, 0, $settings);
 
     // The post type registers on the next request. Have WordPress rebuild its
     // rewrite rules then, so the post type's URLs resolve.

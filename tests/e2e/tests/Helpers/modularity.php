@@ -68,7 +68,7 @@ function addTextModule($page, string $areaId, string $title, string $content)
     $page->withinFrame('.modularity-modal-iframe', function ($frame) use ($title, $content) {
         $frame->assertSee('Add new Text');
 
-        waitForPageLoad($frame)
+        suspendAutosave(waitForPageLoad($frame))
             ->fill('[name="post_title"]', $title)
             // Use the "Code" tab: the Visual editor hides the #content textarea.
             ->click('#content-html')
@@ -92,7 +92,8 @@ function dragModuleToArea($page, string $moduleId, string $areaId)
     $source = sprintf('.modularity-js-draggable[data-module-id="%s"]', $moduleId);
     $target = sprintf('[data-area-id="%s"]', $areaId);
 
-    $page->assertPresent($source)->assertPresent($target);
+    // Modularity makes the modules draggable once the page has loaded.
+    waitForPageLoad($page)->assertPresent($source)->assertPresent($target);
 
     $sourceJs = json_encode($source);
     $targetJs = json_encode($target);

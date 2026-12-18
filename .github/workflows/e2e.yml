@@ -2,6 +2,9 @@ name: E2E Tests
 
 on:
   workflow_dispatch:  # Enable manual trigger
+permissions:
+  contents: read
+
 jobs:
   sitemap-tests:
     uses: helsingborg-stad/municipio-e2e-action/.github/workflows/sitemap-tests.yml@main

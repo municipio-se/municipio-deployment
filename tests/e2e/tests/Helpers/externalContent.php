@@ -19,13 +19,14 @@ const E2E_EVENT_POST_TYPE = 'e2e-event';
 const ACF_OPTIONS_SAVED_NOTICE = '.acf-admin-notice.notice-success';
 
 /**
- * Log in and connect a post type to a schema type, e.g. "Event", on the post
- * type's settings page.
+ * Log in and connect a post type to a schema type, e.g. "Event", on the
+ * "Content" tab of the post type's settings page.
  */
 function setSchemaTypeForPostType(string $postType, string $schemaType)
 {
     return loginAsSuperadmin()
         ->navigate(postTypeSettingsUrl($postType))
+        ->click('.acf-tab-group .acf-tab-button[data-key="field_6940b7a1c3d21"]') // Content
         ->select('[data-key="field_66da9e4dffa66"] select', $schemaType) // schema_type
         ->click('#publish')
         ->assertPresent(ACF_OPTIONS_SAVED_NOTICE);
