@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "58207fff9a9d3951cae0e6fbe35bd281",
+    "content-hash": "26d37ac2ea8a5ea668d13d2908a577fb",
     "packages": [
         {
             "name": "adbario/php-dot-notation",
@@ -268,16 +268,16 @@
         },
         {
             "name": "aws/aws-sdk-php",
-            "version": "3.415.1",
+            "version": "3.415.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/aws/aws-sdk-php.git",
-                "reference": "238ffa1d73839c50089a9615594dbdbcc0fd2d72"
+                "reference": "293c414b9539b51b22e78f25f00c31ac62b665e0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/238ffa1d73839c50089a9615594dbdbcc0fd2d72",
-                "reference": "238ffa1d73839c50089a9615594dbdbcc0fd2d72",
+                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/293c414b9539b51b22e78f25f00c31ac62b665e0",
+                "reference": "293c414b9539b51b22e78f25f00c31ac62b665e0",
                 "shasum": ""
             },
             "require": {
@@ -359,10 +359,10 @@
             "support": {
                 "forum": "https://github.com/aws/aws-sdk-php/discussions",
                 "issues": "https://github.com/aws/aws-sdk-php/issues",
-                "source": "https://github.com/aws/aws-sdk-php/tree/3.415.1"
+                "source": "https://github.com/aws/aws-sdk-php/tree/3.415.2"
             },
-            "time": "2026-12-16T19:06:20+00:00",
-            "published-time": "2026-12-16T19:14:05+00:00"
+            "time": "2026-12-17T19:08:01+00:00",
+            "published-time": "2026-12-17T19:15:42+00:00"
         },
         {
             "name": "brick/math",
@@ -3817,16 +3817,16 @@
         },
         {
             "name": "helsingborg-stad/municipio",
-            "version": "8.15.0",
+            "version": "8.16.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/Municipio.git",
-                "reference": "ada71100ba685df4e80db75fe9d8e1c9faaef784"
+                "reference": "45a36a50b2efc3fb39e0787db4a7cafa0b7bac11"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/Municipio/zipball/ada71100ba685df4e80db75fe9d8e1c9faaef784",
-                "reference": "ada71100ba685df4e80db75fe9d8e1c9faaef784",
+                "url": "https://api.github.com/repos/helsingborg-stad/Municipio/zipball/45a36a50b2efc3fb39e0787db4a7cafa0b7bac11",
+                "reference": "45a36a50b2efc3fb39e0787db4a7cafa0b7bac11",
                 "shasum": ""
             },
             "require": {
@@ -3919,10 +3919,10 @@
             "description": "A bootstrap theme for creating municipality sites.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/Municipio/issues",
-                "source": "https://github.com/helsingborg-stad/Municipio/tree/8.15.0"
+                "source": "https://github.com/helsingborg-stad/Municipio/tree/8.16.0"
             },
-            "time": "2026-12-17T13:19:37+00:00",
-            "published-time": "2026-12-17T13:19:53+00:00"
+            "time": "2026-12-18T09:46:06+00:00",
+            "published-time": "2026-12-18T09:46:23+00:00"
         },
         {
             "name": "helsingborg-stad/municipio-clone",
@@ -6562,16 +6562,16 @@
         },
         {
             "name": "nesbot/carbon",
-            "version": "3.15.2",
+            "version": "3.16.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/CarbonPHP/carbon.git",
-                "reference": "43b160763c066ffa86450b215fde6253e5c866b1"
+                "reference": "17cc63d03fd9ccef4e72e5c6f9bfe884f3d3467c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/43b160763c066ffa86450b215fde6253e5c866b1",
-                "reference": "43b160763c066ffa86450b215fde6253e5c866b1",
+                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/17cc63d03fd9ccef4e72e5c6f9bfe884f3d3467c",
+                "reference": "17cc63d03fd9ccef4e72e5c6f9bfe884f3d3467c",
                 "shasum": ""
             },
             "require": {
@@ -6658,14 +6658,10 @@
                 {
                     "url": "https://opencollective.com/Carbon#sponsor",
                     "type": "opencollective"
-                },
-                {
-                    "url": "https://tidelift.com/subscription/pkg/packagist-nesbot-carbon?utm_source=packagist-nesbot-carbon&utm_medium=referral&utm_campaign=readme",
-                    "type": "tidelift"
                 }
             ],
-            "time": "2026-12-02T10:25:43+00:00",
-            "published-time": "2026-12-02T10:36:48+00:00"
+            "time": "2026-12-17T21:43:21+00:00",
+            "published-time": "2026-12-17T21:57:37+00:00"
         },
         {
             "name": "nette/schema",
@@ -10187,15 +10183,15 @@
         },
         {
             "name": "wp-plugin/fakerpress",
-            "version": "0.12.0",
+            "version": "0.12.1",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/fakerpress/",
-                "reference": "tags/0.12.0"
+                "reference": "tags/0.12.1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/fakerpress.0.12.0.zip"
+                "url": "https://downloads.wordpress.org/plugin/fakerpress.0.12.1.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -10214,8 +10210,8 @@
                 "issues": "https://wordpress.org/support/plugin/fakerpress",
                 "source": "https://plugins.svn.wordpress.org/fakerpress"
             },
-            "time": "2026-12-09T07:25:35+00:00",
-            "published-time": "2026-12-09T07:25:35+00:00"
+            "time": "2026-12-18T07:00:31+00:00",
+            "published-time": "2026-12-18T07:00:31+00:00"
         },
         {
             "name": "wp-plugin/litespeed-cache",
