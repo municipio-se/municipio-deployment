@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "01b6b525775f7d401bdb2131b196575a",
+    "content-hash": "eae88c71b0e5ecb69849257c19395036",
     "packages": [
         {
             "name": "adbario/php-dot-notation",
@@ -1739,16 +1739,16 @@
         },
         {
             "name": "helsingborg-stad/acf-icon-field",
-            "version": "0.2.48",
+            "version": "0.2.50",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/acf-icon-field.git",
-                "reference": "0a22ddfd9575f907889dd3a6caa33f22f2750717"
+                "reference": "bffc7e5f647b8f1cb52660790c54b053cda39022"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/acf-icon-field/zipball/0a22ddfd9575f907889dd3a6caa33f22f2750717",
-                "reference": "0a22ddfd9575f907889dd3a6caa33f22f2750717",
+                "url": "https://api.github.com/repos/helsingborg-stad/acf-icon-field/zipball/bffc7e5f647b8f1cb52660790c54b053cda39022",
+                "reference": "bffc7e5f647b8f1cb52660790c54b053cda39022",
                 "shasum": ""
             },
             "type": "wordpress-muplugin",
@@ -1769,10 +1769,10 @@
             ],
             "support": {
                 "issues": "https://github.com/helsingborg-stad/acf-icon-field/issues",
-                "source": "https://github.com/helsingborg-stad/acf-icon-field/tree/0.2.48"
+                "source": "https://github.com/helsingborg-stad/acf-icon-field/tree/0.2.50"
             },
-            "time": "2026-12-14T06:20:46+00:00",
-            "published-time": "2026-12-14T06:23:46+00:00"
+            "time": "2026-12-18T11:57:55+00:00",
+            "published-time": "2026-12-18T11:57:59+00:00"
         },
         {
             "name": "helsingborg-stad/acf-openstreetmap-field",
@@ -1935,16 +1935,16 @@
         },
         {
             "name": "helsingborg-stad/active-directory-api-wp-integration",
-            "version": "3.2.4",
+            "version": "3.2.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/active-directory-api-wp-integration.git",
-                "reference": "536cddc4e27f1026217849afc8095eca13afff8b"
+                "reference": "f245e25ac1d863418a2a836d1ea5df09b1c18dfe"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/active-directory-api-wp-integration/zipball/536cddc4e27f1026217849afc8095eca13afff8b",
-                "reference": "536cddc4e27f1026217849afc8095eca13afff8b",
+                "url": "https://api.github.com/repos/helsingborg-stad/active-directory-api-wp-integration/zipball/f245e25ac1d863418a2a836d1ea5df09b1c18dfe",
+                "reference": "f245e25ac1d863418a2a836d1ea5df09b1c18dfe",
                 "shasum": ""
             },
             "require": {
@@ -1976,23 +1976,23 @@
             "description": "Simple plugin for verification of existing WordPress users with api.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/active-directory-api-wp-integration/issues",
-                "source": "https://github.com/helsingborg-stad/active-directory-api-wp-integration/tree/3.2.4"
+                "source": "https://github.com/helsingborg-stad/active-directory-api-wp-integration/tree/3.2.6"
             },
-            "time": "2026-12-07T12:44:12+00:00",
-            "published-time": "2026-12-07T12:44:17+00:00"
+            "time": "2026-12-18T11:57:51+00:00",
+            "published-time": "2026-12-18T11:57:56+00:00"
         },
         {
             "name": "helsingborg-stad/api-alarm-integration",
-            "version": "5.0.33",
+            "version": "5.0.35",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/api-alarm-integration.git",
-                "reference": "53500c775c3c4026a8e13f5be17081554eedc553"
+                "reference": "ad3598f2166cee1bfc64e5667cee9a0f1efe7788"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/api-alarm-integration/zipball/53500c775c3c4026a8e13f5be17081554eedc553",
-                "reference": "53500c775c3c4026a8e13f5be17081554eedc553",
+                "url": "https://api.github.com/repos/helsingborg-stad/api-alarm-integration/zipball/ad3598f2166cee1bfc64e5667cee9a0f1efe7788",
+                "reference": "ad3598f2166cee1bfc64e5667cee9a0f1efe7788",
                 "shasum": ""
             },
             "require": {
@@ -2038,10 +2038,10 @@
             ],
             "support": {
                 "issues": "https://github.com/helsingborg-stad/api-alarm-integration/issues",
-                "source": "https://github.com/helsingborg-stad/api-alarm-integration/tree/5.0.33"
+                "source": "https://github.com/helsingborg-stad/api-alarm-integration/tree/5.0.35"
             },
-            "time": "2026-12-17T10:32:47+00:00",
-            "published-time": "2026-12-17T10:32:53+00:00"
+            "time": "2026-12-18T11:58:34+00:00",
+            "published-time": "2026-12-18T11:58:39+00:00"
         },
         {
             "name": "helsingborg-stad/api-event-manager-integration",
@@ -2174,16 +2174,16 @@
         },
         {
             "name": "helsingborg-stad/attachment-revisions",
-            "version": "3.0.17",
+            "version": "3.0.19",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/attachment-revisions.git",
-                "reference": "78d9e99b66f9914cfb473dcdde659ab8ea05f3fd"
+                "reference": "9e21f5be6d42bf398d49ef500b55a581d04d6c74"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/attachment-revisions/zipball/78d9e99b66f9914cfb473dcdde659ab8ea05f3fd",
-                "reference": "78d9e99b66f9914cfb473dcdde659ab8ea05f3fd",
+                "url": "https://api.github.com/repos/helsingborg-stad/attachment-revisions/zipball/9e21f5be6d42bf398d49ef500b55a581d04d6c74",
+                "reference": "9e21f5be6d42bf398d49ef500b55a581d04d6c74",
                 "shasum": ""
             },
             "require": {
@@ -2217,23 +2217,23 @@
             "description": "Enables attachment revisions and media file swapping",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/attachment-revisions/issues",
-                "source": "https://github.com/helsingborg-stad/attachment-revisions/tree/3.0.17"
+                "source": "https://github.com/helsingborg-stad/attachment-revisions/tree/3.0.19"
             },
-            "time": "2026-12-17T06:40:35+00:00",
-            "published-time": "2026-12-17T06:40:40+00:00"
+            "time": "2026-12-18T11:58:36+00:00",
+            "published-time": "2026-12-18T11:58:41+00:00"
         },
         {
             "name": "helsingborg-stad/better-post-ui",
-            "version": "3.1.10",
+            "version": "3.1.12",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/better-post-UI.git",
-                "reference": "4de09d567a77e1d19e3be5ce676a9d290422d301"
+                "reference": "32421c95846d3680e4d00ff5d3b36ae8df1390ba"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/better-post-UI/zipball/4de09d567a77e1d19e3be5ce676a9d290422d301",
-                "reference": "4de09d567a77e1d19e3be5ce676a9d290422d301",
+                "url": "https://api.github.com/repos/helsingborg-stad/better-post-UI/zipball/32421c95846d3680e4d00ff5d3b36ae8df1390ba",
+                "reference": "32421c95846d3680e4d00ff5d3b36ae8df1390ba",
                 "shasum": ""
             },
             "require": {
@@ -2267,10 +2267,10 @@
             "description": "Improves the UI and UX of the WordPress admin post form.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/better-post-UI/issues",
-                "source": "https://github.com/helsingborg-stad/better-post-UI/tree/3.1.10"
+                "source": "https://github.com/helsingborg-stad/better-post-UI/tree/3.1.12"
             },
-            "time": "2026-12-14T12:32:17+00:00",
-            "published-time": "2026-12-14T12:32:22+00:00"
+            "time": "2026-12-18T11:58:48+00:00",
+            "published-time": "2026-12-18T11:58:53+00:00"
         },
         {
             "name": "helsingborg-stad/blade",
@@ -2497,16 +2497,16 @@
         },
         {
             "name": "helsingborg-stad/custom-short-links",
-            "version": "3.1.4",
+            "version": "3.1.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/custom-short-links.git",
-                "reference": "c374a61bac22616990eb88622c688e3b249994dc"
+                "reference": "8d42356d329171ba683781ff2f01f8f2871c3117"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/custom-short-links/zipball/c374a61bac22616990eb88622c688e3b249994dc",
-                "reference": "c374a61bac22616990eb88622c688e3b249994dc",
+                "url": "https://api.github.com/repos/helsingborg-stad/custom-short-links/zipball/8d42356d329171ba683781ff2f01f8f2871c3117",
+                "reference": "8d42356d329171ba683781ff2f01f8f2871c3117",
                 "shasum": ""
             },
             "require": {
@@ -2539,23 +2539,23 @@
             "description": "Create shortlinks for any type of content",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/custom-short-links/issues",
-                "source": "https://github.com/helsingborg-stad/custom-short-links/tree/3.1.4"
+                "source": "https://github.com/helsingborg-stad/custom-short-links/tree/3.1.6"
             },
-            "time": "2026-12-14T12:35:01+00:00",
-            "published-time": "2026-12-14T12:35:06+00:00"
+            "time": "2026-12-18T11:59:07+00:00",
+            "published-time": "2026-12-18T11:59:13+00:00"
         },
         {
             "name": "helsingborg-stad/customer-feedback",
-            "version": "4.3.0",
+            "version": "4.3.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/Customer-feedback.git",
-                "reference": "ed2028ed747772f25e95f5a0cad766b393156b31"
+                "reference": "68949a266bb0cf4a3150c2dd8cab261ede5bbbfe"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/Customer-feedback/zipball/ed2028ed747772f25e95f5a0cad766b393156b31",
-                "reference": "ed2028ed747772f25e95f5a0cad766b393156b31",
+                "url": "https://api.github.com/repos/helsingborg-stad/Customer-feedback/zipball/68949a266bb0cf4a3150c2dd8cab261ede5bbbfe",
+                "reference": "68949a266bb0cf4a3150c2dd8cab261ede5bbbfe",
                 "shasum": ""
             },
             "require": {
@@ -2590,10 +2590,10 @@
             "description": "This WordPress plugin adds a feedback form to the end of every page (or any other activated post type).",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/Customer-feedback/issues",
-                "source": "https://github.com/helsingborg-stad/Customer-feedback/tree/4.3.0"
+                "source": "https://github.com/helsingborg-stad/Customer-feedback/tree/4.3.2"
             },
-            "time": "2026-12-15T15:44:48+00:00",
-            "published-time": "2026-12-15T15:44:53+00:00"
+            "time": "2026-12-18T11:57:53+00:00",
+            "published-time": "2026-12-18T11:57:59+00:00"
         },
         {
             "name": "helsingborg-stad/force-ssl",
@@ -2796,16 +2796,16 @@
         },
         {
             "name": "helsingborg-stad/lix-calculator",
-            "version": "4.1.5",
+            "version": "4.1.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/lix-calculator.git",
-                "reference": "5e87fbab83b32b920972e632a29f1798eed42623"
+                "reference": "2c82bc813e805e77ab2b0fc5b55622f568dd5efe"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/lix-calculator/zipball/5e87fbab83b32b920972e632a29f1798eed42623",
-                "reference": "5e87fbab83b32b920972e632a29f1798eed42623",
+                "url": "https://api.github.com/repos/helsingborg-stad/lix-calculator/zipball/2c82bc813e805e77ab2b0fc5b55622f568dd5efe",
+                "reference": "2c82bc813e805e77ab2b0fc5b55622f568dd5efe",
                 "shasum": ""
             },
             "type": "wordpress-plugin",
@@ -2827,10 +2827,10 @@
             "description": "WordPress plugin that calculates the lix value of your post's content.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/lix-calculator/issues",
-                "source": "https://github.com/helsingborg-stad/lix-calculator/tree/4.1.5"
+                "source": "https://github.com/helsingborg-stad/lix-calculator/tree/4.1.7"
             },
-            "time": "2026-12-17T06:50:19+00:00",
-            "published-time": "2026-12-17T06:50:25+00:00"
+            "time": "2026-12-18T11:58:56+00:00",
+            "published-time": "2026-12-18T11:59:01+00:00"
         },
         {
             "name": "helsingborg-stad/material-design-icons-json-svg-font-reduced",
@@ -2867,16 +2867,16 @@
         },
         {
             "name": "helsingborg-stad/media-usage",
-            "version": "3.0.10",
+            "version": "3.0.12",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/media-usage.git",
-                "reference": "5ff90d27c2f7c7e9e1c35cb2510d9b27b1f87d32"
+                "reference": "5dff2c4da3cdd6c8ed55d861bfc992467bf35500"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/media-usage/zipball/5ff90d27c2f7c7e9e1c35cb2510d9b27b1f87d32",
-                "reference": "5ff90d27c2f7c7e9e1c35cb2510d9b27b1f87d32",
+                "url": "https://api.github.com/repos/helsingborg-stad/media-usage/zipball/5dff2c4da3cdd6c8ed55d861bfc992467bf35500",
+                "reference": "5dff2c4da3cdd6c8ed55d861bfc992467bf35500",
                 "shasum": ""
             },
             "type": "wordpress-plugin",
@@ -2898,10 +2898,10 @@
             "description": "Track the use of attachments across posts, meta and options",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/media-usage/issues",
-                "source": "https://github.com/helsingborg-stad/media-usage/tree/3.0.10"
+                "source": "https://github.com/helsingborg-stad/media-usage/tree/3.0.12"
             },
-            "time": "2026-12-17T06:50:38+00:00",
-            "published-time": "2026-12-17T06:50:44+00:00"
+            "time": "2026-12-18T11:59:19+00:00",
+            "published-time": "2026-12-18T11:59:25+00:00"
         },
         {
             "name": "helsingborg-stad/miniorange-saml-20-single-sign-on",
@@ -2973,16 +2973,16 @@
         },
         {
             "name": "helsingborg-stad/mod-my-pages",
-            "version": "2.0.9",
+            "version": "2.0.11",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/mod-my-pages.git",
-                "reference": "880fb86955d790ce835b15bacae5df7d1e1be515"
+                "reference": "13d3679380ebf0bbaad2e784f66142c596367975"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/mod-my-pages/zipball/880fb86955d790ce835b15bacae5df7d1e1be515",
-                "reference": "880fb86955d790ce835b15bacae5df7d1e1be515",
+                "url": "https://api.github.com/repos/helsingborg-stad/mod-my-pages/zipball/13d3679380ebf0bbaad2e784f66142c596367975",
+                "reference": "13d3679380ebf0bbaad2e784f66142c596367975",
                 "shasum": ""
             },
             "require": {
@@ -3016,10 +3016,10 @@
             "description": "Modularity Wordpress Plugin",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/mod-my-pages/issues",
-                "source": "https://github.com/helsingborg-stad/mod-my-pages/tree/2.0.9"
+                "source": "https://github.com/helsingborg-stad/mod-my-pages/tree/2.0.11"
             },
-            "time": "2026-12-14T06:47:38+00:00",
-            "published-time": "2026-12-14T06:47:44+00:00"
+            "time": "2026-12-18T11:59:46+00:00",
+            "published-time": "2026-12-18T11:59:51+00:00"
         },
         {
             "name": "helsingborg-stad/modularity-contact-banner",
@@ -3082,16 +3082,16 @@
         },
         {
             "name": "helsingborg-stad/modularity-entryscape",
-            "version": "5.0.30",
+            "version": "5.0.32",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/modularity-entryscape.git",
-                "reference": "a76d6719dbcd64bf3f5404368e39b5a32af936c6"
+                "reference": "8feb3a9a5ffe61814f35ebecb6885fb599a44875"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/modularity-entryscape/zipball/a76d6719dbcd64bf3f5404368e39b5a32af936c6",
-                "reference": "a76d6719dbcd64bf3f5404368e39b5a32af936c6",
+                "url": "https://api.github.com/repos/helsingborg-stad/modularity-entryscape/zipball/8feb3a9a5ffe61814f35ebecb6885fb599a44875",
+                "reference": "8feb3a9a5ffe61814f35ebecb6885fb599a44875",
                 "shasum": ""
             },
             "require": {
@@ -3134,23 +3134,23 @@
             "description": "Modularity Entryscape",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/modularity-entryscape/issues",
-                "source": "https://github.com/helsingborg-stad/modularity-entryscape/tree/5.0.30"
+                "source": "https://github.com/helsingborg-stad/modularity-entryscape/tree/5.0.32"
             },
-            "time": "2026-12-17T10:35:54+00:00",
-            "published-time": "2026-12-17T10:36:00+00:00"
+            "time": "2026-12-18T12:00:13+00:00",
+            "published-time": "2026-12-18T12:00:18+00:00"
         },
         {
             "name": "helsingborg-stad/modularity-form-builder",
-            "version": "4.0.36",
+            "version": "4.0.38",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/modularity-form-builder.git",
-                "reference": "717da5f710e78acf4deee98dc624af1cdce72d75"
+                "reference": "5dbad2ccc9b27e2c0b2078a16319114daa16fa25"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/modularity-form-builder/zipball/717da5f710e78acf4deee98dc624af1cdce72d75",
-                "reference": "717da5f710e78acf4deee98dc624af1cdce72d75",
+                "url": "https://api.github.com/repos/helsingborg-stad/modularity-form-builder/zipball/5dbad2ccc9b27e2c0b2078a16319114daa16fa25",
+                "reference": "5dbad2ccc9b27e2c0b2078a16319114daa16fa25",
                 "shasum": ""
             },
             "require": {
@@ -3201,10 +3201,10 @@
             ],
             "support": {
                 "issues": "https://github.com/helsingborg-stad/modularity-form-builder/issues",
-                "source": "https://github.com/helsingborg-stad/modularity-form-builder/tree/4.0.36"
+                "source": "https://github.com/helsingborg-stad/modularity-form-builder/tree/4.0.38"
             },
-            "time": "2026-12-17T10:11:29+00:00",
-            "published-time": "2026-12-17T10:11:36+00:00"
+            "time": "2026-12-18T12:00:25+00:00",
+            "published-time": "2026-12-18T12:00:30+00:00"
         },
         {
             "name": "helsingborg-stad/modularity-frontend-form",
@@ -3262,16 +3262,16 @@
         },
         {
             "name": "helsingborg-stad/modularity-guides",
-            "version": "5.2.6",
+            "version": "5.2.8",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/modularity-guides.git",
-                "reference": "de2518667166d71f966d6a2bb8e49d2fa08b21d7"
+                "reference": "4e2d96efe2671ec6a9a1af3ee7941d707111a63e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/modularity-guides/zipball/de2518667166d71f966d6a2bb8e49d2fa08b21d7",
-                "reference": "de2518667166d71f966d6a2bb8e49d2fa08b21d7",
+                "url": "https://api.github.com/repos/helsingborg-stad/modularity-guides/zipball/4e2d96efe2671ec6a9a1af3ee7941d707111a63e",
+                "reference": "4e2d96efe2671ec6a9a1af3ee7941d707111a63e",
                 "shasum": ""
             },
             "require": {
@@ -3323,10 +3323,10 @@
             "description": "Addon for Modularity for creating guides",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/modularity-guides/issues",
-                "source": "https://github.com/helsingborg-stad/modularity-guides/tree/5.2.6"
+                "source": "https://github.com/helsingborg-stad/modularity-guides/tree/5.2.8"
             },
-            "time": "2026-12-17T10:37:11+00:00",
-            "published-time": "2026-12-17T10:37:17+00:00"
+            "time": "2026-12-18T12:00:36+00:00",
+            "published-time": "2026-12-18T12:00:41+00:00"
         },
         {
             "name": "helsingborg-stad/modularity-json-render",
@@ -3390,16 +3390,16 @@
         },
         {
             "name": "helsingborg-stad/modularity-open-street-map",
-            "version": "3.1.40",
+            "version": "3.1.42",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/modularity-openstreetmap.git",
-                "reference": "ce41cdbf7b59387f29d571aab65c4c7750eb1794"
+                "reference": "dea9fde47ffe9643d1cd017542549714029018b7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/modularity-openstreetmap/zipball/ce41cdbf7b59387f29d571aab65c4c7750eb1794",
-                "reference": "ce41cdbf7b59387f29d571aab65c4c7750eb1794",
+                "url": "https://api.github.com/repos/helsingborg-stad/modularity-openstreetmap/zipball/dea9fde47ffe9643d1cd017542549714029018b7",
+                "reference": "dea9fde47ffe9643d1cd017542549714029018b7",
                 "shasum": ""
             },
             "require": {
@@ -3442,23 +3442,23 @@
             "description": "Open Street Map integration",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/modularity-openstreetmap/issues",
-                "source": "https://github.com/helsingborg-stad/modularity-openstreetmap/tree/3.1.40"
+                "source": "https://github.com/helsingborg-stad/modularity-openstreetmap/tree/3.1.42"
             },
-            "time": "2026-12-17T10:19:16+00:00",
-            "published-time": "2026-12-17T10:19:22+00:00"
+            "time": "2026-12-18T12:00:36+00:00",
+            "published-time": "2026-12-18T12:02:01+00:00"
         },
         {
             "name": "helsingborg-stad/modularity-products",
-            "version": "4.0.14",
+            "version": "4.0.16",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/modularity-products.git",
-                "reference": "cc873565d3018befab9569c07e0f5afed72fa952"
+                "reference": "2c37a2bf3f5cd0e8ce3913791848f82146b2a724"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/modularity-products/zipball/cc873565d3018befab9569c07e0f5afed72fa952",
-                "reference": "cc873565d3018befab9569c07e0f5afed72fa952",
+                "url": "https://api.github.com/repos/helsingborg-stad/modularity-products/zipball/2c37a2bf3f5cd0e8ce3913791848f82146b2a724",
+                "reference": "2c37a2bf3f5cd0e8ce3913791848f82146b2a724",
                 "shasum": ""
             },
             "require": {
@@ -3501,23 +3501,23 @@
             "description": "An addon for displaying products.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/modularity-products/issues",
-                "source": "https://github.com/helsingborg-stad/modularity-products/tree/4.0.14"
+                "source": "https://github.com/helsingborg-stad/modularity-products/tree/4.0.16"
             },
-            "time": "2026-12-17T10:38:29+00:00",
-            "published-time": "2026-12-17T10:38:35+00:00"
+            "time": "2026-12-18T12:00:51+00:00",
+            "published-time": "2026-12-18T12:00:57+00:00"
         },
         {
             "name": "helsingborg-stad/modularity-recommend",
-            "version": "4.2.14",
+            "version": "4.2.16",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/modularity-recommend.git",
-                "reference": "57065149cc01bd0274c7b3537f7fb995b535aefd"
+                "reference": "3c432f01ff2c1521fc4d0eacee0ad86846e02b2d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/modularity-recommend/zipball/57065149cc01bd0274c7b3537f7fb995b535aefd",
-                "reference": "57065149cc01bd0274c7b3537f7fb995b535aefd",
+                "url": "https://api.github.com/repos/helsingborg-stad/modularity-recommend/zipball/3c432f01ff2c1521fc4d0eacee0ad86846e02b2d",
+                "reference": "3c432f01ff2c1521fc4d0eacee0ad86846e02b2d",
                 "shasum": ""
             },
             "require": {
@@ -3560,23 +3560,23 @@
             "description": "Modularity RekAI",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/modularity-recommend/issues",
-                "source": "https://github.com/helsingborg-stad/modularity-recommend/tree/4.2.14"
+                "source": "https://github.com/helsingborg-stad/modularity-recommend/tree/4.2.16"
             },
-            "time": "2026-12-14T07:49:58+00:00",
-            "published-time": "2026-12-14T07:50:30+00:00"
+            "time": "2026-12-18T12:00:52+00:00",
+            "published-time": "2026-12-18T12:00:58+00:00"
         },
         {
             "name": "helsingborg-stad/modularity-sections",
-            "version": "4.1.4",
+            "version": "4.1.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/modularity-sections.git",
-                "reference": "1d77001344bd44a7ab9985f5357063c6c77333ec"
+                "reference": "56cacbaf0e055095c1346fcc3666a2084764f1a2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/modularity-sections/zipball/1d77001344bd44a7ab9985f5357063c6c77333ec",
-                "reference": "1d77001344bd44a7ab9985f5357063c6c77333ec",
+                "url": "https://api.github.com/repos/helsingborg-stad/modularity-sections/zipball/56cacbaf0e055095c1346fcc3666a2084764f1a2",
+                "reference": "56cacbaf0e055095c1346fcc3666a2084764f1a2",
                 "shasum": ""
             },
             "require": {
@@ -3623,23 +3623,23 @@
             ],
             "support": {
                 "issues": "https://github.com/helsingborg-stad/modularity-sections/issues",
-                "source": "https://github.com/helsingborg-stad/modularity-sections/tree/4.1.4"
+                "source": "https://github.com/helsingborg-stad/modularity-sections/tree/4.1.6"
             },
-            "time": "2026-12-14T12:47:50+00:00",
-            "published-time": "2026-12-14T12:47:55+00:00"
+            "time": "2026-12-18T12:00:58+00:00",
+            "published-time": "2026-12-18T12:01:03+00:00"
         },
         {
             "name": "helsingborg-stad/modularity-testimonials",
-            "version": "4.0.10",
+            "version": "4.0.12",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/modularity-testimonials.git",
-                "reference": "b0f111657118ffe337b0208b9a8002ab17f63901"
+                "reference": "e3fec26d08eb1e5a875ff80c54c875af7ee65237"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/modularity-testimonials/zipball/b0f111657118ffe337b0208b9a8002ab17f63901",
-                "reference": "b0f111657118ffe337b0208b9a8002ab17f63901",
+                "url": "https://api.github.com/repos/helsingborg-stad/modularity-testimonials/zipball/e3fec26d08eb1e5a875ff80c54c875af7ee65237",
+                "reference": "e3fec26d08eb1e5a875ff80c54c875af7ee65237",
                 "shasum": ""
             },
             "require": {
@@ -3681,23 +3681,23 @@
             ],
             "support": {
                 "issues": "https://github.com/helsingborg-stad/modularity-testimonials/issues",
-                "source": "https://github.com/helsingborg-stad/modularity-testimonials/tree/4.0.10"
+                "source": "https://github.com/helsingborg-stad/modularity-testimonials/tree/4.0.12"
             },
-            "time": "2026-12-14T13:32:16+00:00",
-            "published-time": "2026-12-14T13:32:22+00:00"
+            "time": "2026-12-18T12:00:46+00:00",
+            "published-time": "2026-12-18T12:00:51+00:00"
         },
         {
             "name": "helsingborg-stad/modularity-timeline",
-            "version": "5.1.6",
+            "version": "5.1.8",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/modularity-timeline.git",
-                "reference": "10684c6e9a8144c176fa532e10ed8dec3d68ec9a"
+                "reference": "2ebb7aee4e969f90f83f38eaf60df49b499ec108"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/modularity-timeline/zipball/10684c6e9a8144c176fa532e10ed8dec3d68ec9a",
-                "reference": "10684c6e9a8144c176fa532e10ed8dec3d68ec9a",
+                "url": "https://api.github.com/repos/helsingborg-stad/modularity-timeline/zipball/2ebb7aee4e969f90f83f38eaf60df49b499ec108",
+                "reference": "2ebb7aee4e969f90f83f38eaf60df49b499ec108",
                 "shasum": ""
             },
             "require": {
@@ -3740,10 +3740,10 @@
             "description": "A module to display a timeline.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/modularity-timeline/issues",
-                "source": "https://github.com/helsingborg-stad/modularity-timeline/tree/5.1.6"
+                "source": "https://github.com/helsingborg-stad/modularity-timeline/tree/5.1.8"
             },
-            "time": "2026-12-17T10:38:43+00:00",
-            "published-time": "2026-12-17T10:38:49+00:00"
+            "time": "2026-12-18T12:00:58+00:00",
+            "published-time": "2026-12-18T12:01:03+00:00"
         },
         {
             "name": "helsingborg-stad/multi-network-urls",
@@ -3779,16 +3779,16 @@
         },
         {
             "name": "helsingborg-stad/multisite-role-propagation",
-            "version": "3.0.7",
+            "version": "3.0.9",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/multisite-role-propagation.git",
-                "reference": "10e101ffe097b969eb830456ce1a0a260f3b1523"
+                "reference": "7457508f10857b32ba5a92d28054e59eeb9d5175"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/multisite-role-propagation/zipball/10e101ffe097b969eb830456ce1a0a260f3b1523",
-                "reference": "10e101ffe097b969eb830456ce1a0a260f3b1523",
+                "url": "https://api.github.com/repos/helsingborg-stad/multisite-role-propagation/zipball/7457508f10857b32ba5a92d28054e59eeb9d5175",
+                "reference": "7457508f10857b32ba5a92d28054e59eeb9d5175",
                 "shasum": ""
             },
             "type": "wordpress-plugin",
@@ -3810,23 +3810,23 @@
             "description": "Plugin to quickly set a role for a multisite user on multiple blogs in a network",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/multisite-role-propagation/issues",
-                "source": "https://github.com/helsingborg-stad/multisite-role-propagation/tree/3.0.7"
+                "source": "https://github.com/helsingborg-stad/multisite-role-propagation/tree/3.0.9"
             },
-            "time": "2025-11-20T09:44:15+00:00",
-            "published-time": "2025-11-20T09:44:18+00:00"
+            "time": "2026-12-18T12:01:16+00:00",
+            "published-time": "2026-12-18T12:02:38+00:00"
         },
         {
             "name": "helsingborg-stad/municipio",
-            "version": "8.16.2",
+            "version": "8.17.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/Municipio.git",
-                "reference": "42181a5107331501e92ed468490160c6c3a39ec0"
+                "reference": "a56ab88149dc58b8bb64449c686fd527ebb1827c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/Municipio/zipball/42181a5107331501e92ed468490160c6c3a39ec0",
-                "reference": "42181a5107331501e92ed468490160c6c3a39ec0",
+                "url": "https://api.github.com/repos/helsingborg-stad/Municipio/zipball/a56ab88149dc58b8bb64449c686fd527ebb1827c",
+                "reference": "a56ab88149dc58b8bb64449c686fd527ebb1827c",
                 "shasum": ""
             },
             "require": {
@@ -3919,10 +3919,10 @@
             "description": "A bootstrap theme for creating municipality sites.",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/Municipio/issues",
-                "source": "https://github.com/helsingborg-stad/Municipio/tree/8.16.2"
+                "source": "https://github.com/helsingborg-stad/Municipio/tree/8.17.0"
             },
-            "time": "2026-12-18T10:22:11+00:00",
-            "published-time": "2026-12-18T10:23:05+00:00"
+            "time": "2026-12-18T12:33:20+00:00",
+            "published-time": "2026-12-18T12:33:36+00:00"
         },
         {
             "name": "helsingborg-stad/municipio-clone",
@@ -4016,16 +4016,16 @@
         },
         {
             "name": "helsingborg-stad/redirection-extended",
-            "version": "3.1.0",
+            "version": "3.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/redirection-extended.git",
-                "reference": "7c2f0e9c85d0267ff9f17e4d2e96a9405793c7ce"
+                "reference": "8c5d74d1399175a5bd1b511065a340ea3baec0f2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/redirection-extended/zipball/7c2f0e9c85d0267ff9f17e4d2e96a9405793c7ce",
-                "reference": "7c2f0e9c85d0267ff9f17e4d2e96a9405793c7ce",
+                "url": "https://api.github.com/repos/helsingborg-stad/redirection-extended/zipball/8c5d74d1399175a5bd1b511065a340ea3baec0f2",
+                "reference": "8c5d74d1399175a5bd1b511065a340ea3baec0f2",
                 "shasum": ""
             },
             "require-dev": {
@@ -4054,10 +4054,10 @@
             "description": "Extends the Wordpress Redirection plugin",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/redirection-extended/issues",
-                "source": "https://github.com/helsingborg-stad/redirection-extended/tree/3.1.0"
+                "source": "https://github.com/helsingborg-stad/redirection-extended/tree/3.1.2"
             },
-            "time": "2026-11-12T14:03:03+00:00",
-            "published-time": "2026-11-12T14:03:09+00:00"
+            "time": "2026-12-18T12:01:49+00:00",
+            "published-time": "2026-12-18T12:01:54+00:00"
         },
         {
             "name": "helsingborg-stad/s3-local-index",
@@ -4435,16 +4435,16 @@
         },
         {
             "name": "helsingborg-stad/wp-page-for-post-type",
-            "version": "2.0.18",
+            "version": "2.0.20",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/wp-page-for-posttype.git",
-                "reference": "e8a48adc1c599be801d275f5a1814076fdec2c8d"
+                "reference": "d9477636469604a58fb06444d334c6ef778b6e5e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/wp-page-for-posttype/zipball/e8a48adc1c599be801d275f5a1814076fdec2c8d",
-                "reference": "e8a48adc1c599be801d275f5a1814076fdec2c8d",
+                "url": "https://api.github.com/repos/helsingborg-stad/wp-page-for-posttype/zipball/d9477636469604a58fb06444d334c6ef778b6e5e",
+                "reference": "d9477636469604a58fb06444d334c6ef778b6e5e",
                 "shasum": ""
             },
             "require": {
@@ -4481,23 +4481,23 @@
             ],
             "support": {
                 "issues": "https://github.com/helsingborg-stad/wp-page-for-posttype/issues",
-                "source": "https://github.com/helsingborg-stad/wp-page-for-posttype/tree/2.0.18"
+                "source": "https://github.com/helsingborg-stad/wp-page-for-posttype/tree/2.0.20"
             },
-            "time": "2026-12-07T12:43:59+00:00",
-            "published-time": "2026-12-07T12:44:08+00:00"
+            "time": "2026-12-18T12:01:33+00:00",
+            "published-time": "2026-12-18T12:01:39+00:00"
         },
         {
             "name": "helsingborg-stad/wp-search-statistics",
-            "version": "1.0.12",
+            "version": "1.0.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/search-statistics.git",
-                "reference": "53cfb8429d9de6a209289ffc80a4b673742dbfe8"
+                "reference": "9eda694b3a5064d48af0e5a35c81e0cfb7006228"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/search-statistics/zipball/53cfb8429d9de6a209289ffc80a4b673742dbfe8",
-                "reference": "53cfb8429d9de6a209289ffc80a4b673742dbfe8",
+                "url": "https://api.github.com/repos/helsingborg-stad/search-statistics/zipball/9eda694b3a5064d48af0e5a35c81e0cfb7006228",
+                "reference": "9eda694b3a5064d48af0e5a35c81e0cfb7006228",
                 "shasum": ""
             },
             "require": {
@@ -4531,10 +4531,10 @@
             "description": "Adds search statistics for WordPress",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/search-statistics/issues",
-                "source": "https://github.com/helsingborg-stad/search-statistics/tree/1.0.12"
+                "source": "https://github.com/helsingborg-stad/search-statistics/tree/1.0.14"
             },
-            "time": "2026-12-17T06:57:21+00:00",
-            "published-time": "2026-12-17T06:57:26+00:00"
+            "time": "2026-12-18T12:01:41+00:00",
+            "published-time": "2026-12-18T12:01:50+00:00"
         },
         {
             "name": "helsingborg-stad/wpmu-acf-fatal-error-when-used-too-early",
@@ -4698,16 +4698,16 @@
         },
         {
             "name": "helsingborg-stad/wpmu-focus-point",
-            "version": "0.2.10",
+            "version": "0.2.12",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/wpmu-focus-point.git",
-                "reference": "3fed671d2104472c357c0e6bf506ad1fdbd83c68"
+                "reference": "8138395e2089292bfb3e5497940f6c292720461a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/wpmu-focus-point/zipball/3fed671d2104472c357c0e6bf506ad1fdbd83c68",
-                "reference": "3fed671d2104472c357c0e6bf506ad1fdbd83c68",
+                "url": "https://api.github.com/repos/helsingborg-stad/wpmu-focus-point/zipball/8138395e2089292bfb3e5497940f6c292720461a",
+                "reference": "8138395e2089292bfb3e5497940f6c292720461a",
                 "shasum": ""
             },
             "type": "wordpress-muplugin",
@@ -4723,10 +4723,10 @@
             ],
             "support": {
                 "issues": "https://github.com/helsingborg-stad/wpmu-focus-point/issues",
-                "source": "https://github.com/helsingborg-stad/wpmu-focus-point/tree/0.2.10"
+                "source": "https://github.com/helsingborg-stad/wpmu-focus-point/tree/0.2.12"
             },
-            "time": "2026-12-17T06:58:38+00:00",
-            "published-time": "2026-12-17T06:58:46+00:00"
+            "time": "2026-12-18T11:56:36+00:00",
+            "published-time": "2026-12-18T11:56:41+00:00"
         },
         {
             "name": "helsingborg-stad/wpmu-invalidate-login-pagecache",
@@ -5136,16 +5136,16 @@
         },
         {
             "name": "helsingborg/modularity-dynamic-guides",
-            "version": "2.2.6",
+            "version": "2.2.8",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/modularity-dynamic-guides.git",
-                "reference": "dc763b7fb51e08ac75e5683bc40d4006a0e881bd"
+                "reference": "58b29a3edaab50132fae3d0d6040d7a218a6a5ce"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/modularity-dynamic-guides/zipball/dc763b7fb51e08ac75e5683bc40d4006a0e881bd",
-                "reference": "dc763b7fb51e08ac75e5683bc40d4006a0e881bd",
+                "url": "https://api.github.com/repos/helsingborg-stad/modularity-dynamic-guides/zipball/58b29a3edaab50132fae3d0d6040d7a218a6a5ce",
+                "reference": "58b29a3edaab50132fae3d0d6040d7a218a6a5ce",
                 "shasum": ""
             },
             "require": {
@@ -5188,10 +5188,10 @@
             "description": "A plugin to create dynamic guides",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/modularity-dynamic-guides/issues",
-                "source": "https://github.com/helsingborg-stad/modularity-dynamic-guides/tree/2.2.6"
+                "source": "https://github.com/helsingborg-stad/modularity-dynamic-guides/tree/2.2.8"
             },
-            "time": "2026-12-17T10:35:20+00:00",
-            "published-time": "2026-12-17T10:38:03+00:00"
+            "time": "2026-12-18T12:00:02+00:00",
+            "published-time": "2026-12-18T12:00:09+00:00"
         },
         {
             "name": "humanmade/s3-uploads",
