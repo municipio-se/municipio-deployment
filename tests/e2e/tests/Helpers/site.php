@@ -30,6 +30,21 @@ function siteUrl(string $path = '/'): string
 }
 
 /**
+ * The path of the network's subsite (E2E_SUBSITE_PATH), e.g. "/subsite/".
+ * Skips the test when it isn't set, as for a single site.
+ */
+function subsitePath(): string
+{
+    $path = getenv('E2E_SUBSITE_PATH');
+
+    if ($path === false || $path === '') {
+        test()->markTestSkipped('Needs a subsite (E2E_SUBSITE_PATH).');
+    }
+
+    return '/' . trim($path, '/') . '/';
+}
+
+/**
  * Wait until a JavaScript condition is true in the page, e.g. after a
  * debounced update. Fails when it isn't true within the timeout.
  *

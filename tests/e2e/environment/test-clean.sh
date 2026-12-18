@@ -67,6 +67,7 @@ done
 E2E_BASE_URL="http://localhost:${port}" \
 E2E_SUBSITE_PATH=/subsite/ \
 E2E_FIXTURES_DIR=/e2e-fixtures \
+E2E_MAIL_CATCHER=1 \
 E2E_ADMIN_USER="${E2E_ADMIN_USER:-superadmin}" \
 E2E_ADMIN_PASSWORD="${E2E_ADMIN_PASSWORD:-superadmin}" \
     vendor/bin/pest "$@"

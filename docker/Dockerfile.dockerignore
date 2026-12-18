@@ -31,6 +31,7 @@ update-sub-packages.sh
 /wp-content/mu-plugins/*
 !/wp-content/mu-plugins/loader.php
 !/wp-content/mu-plugins/xmlrpc.php
+!/wp-content/mu-plugins/network-site-url-core-dir.php
 !/wp-content/plugins
 /wp-content/plugins/*
 !/wp-content/plugins/cookies-and-content-security-policy-vars.php
