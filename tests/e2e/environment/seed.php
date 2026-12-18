@@ -35,6 +35,16 @@ const MODULARITY_OPTIONS = 'modularity-options';
 /** Municipio's block editor option (ACF gutenberg_editor_mode). */
 const MUNICIPIO_GUTENBERG_MODE_FIELD = 'field_619fa3a2befb9';
 
+/**
+ * A user for the password reset tests, a member of every site. Tests use the
+ * same login and address (E2E_RESET_USER in tests/Helpers/mail.php). Its
+ * password is random: the tests set their own through a reset.
+ */
+const E2E_RESET_USER = 'e2e-reset';
+const E2E_RESET_USER_EMAIL = 'e2e-reset@example.com';
+
+useMainSiteScheme();
+
 createMunicipioPostType(E2E_POST_TYPE, 'E2E Post Type');
 createPost(E2E_POST_TYPE, E2E_POST_TITLE);
 createMunicipioPostType(E2E_EVENT_POST_TYPE, 'E2E Event');
@@ -49,6 +59,8 @@ enableModularity(['page', E2E_POST_TYPE], $templates, $areas, $modules);
 // default. A new install stores "disabled" instead (Municipio's upgrade sets
 // it). Other posts and pages keep the classic editor the other tests use.
 update_field(MUNICIPIO_GUTENBERG_MODE_FIELD, 'template', 'option');
+
+addResetUser(E2E_RESET_USER, E2E_RESET_USER_EMAIL);
 
 foreach (get_super_admins() as $login) {
     disableBlockEditorWelcomeGuide(get_user_by('login', $login));
@@ -209,6 +221,47 @@ function disableBlockEditorWelcomeGuide(WP_User|false $user): void
     $preferences['_modified'] = gmdate('c');
 
     update_user_meta($user->ID, $key, $preferences);
+}
+
+/**
+ * Give the current site the main site's URL scheme. The multi-network-urls
+ * mu-plugin sets https in the site URL of every new site, but the clean
+ * environment only serves http, so the subsite's login page redirected to
+ * https and could not be opened.
+ */
+function useMainSiteScheme(): void
+{
+    $scheme = parse_url(get_blog_option(get_main_site_id(), 'home'), PHP_URL_SCHEME);
+
+    foreach (['siteurl', 'home'] as $option) {
+        $url = get_option($option);
+        if ($scheme && $url !== set_url_scheme($url, $scheme)) {
+            update_option($option, set_url_scheme($url, $scheme));
+        }
+    }
+}
+
+/**
+ * Create the user unless it exists, and make it a subscriber of the current
+ * site.
+ */
+function addResetUser(string $login, string $email): void
+{
+    $user = get_user_by('login', $login);
+    $userId = $user ? $user->ID : wp_insert_user([
+        'user_login' => $login,
+        'user_email' => $email,
+        'user_pass' => wp_generate_password(32),
+        'role' => 'subscriber',
+    ]);
+
+    if (is_wp_error($userId)) {
+        WP_CLI::error($userId->get_error_message());
+    }
+
+    if (!is_user_member_of_blog($userId)) {
+        add_user_to_blog(get_current_blog_id(), $userId, 'subscriber');
+    }
 }
 
 function mergeUnique(array $first, array $second): array

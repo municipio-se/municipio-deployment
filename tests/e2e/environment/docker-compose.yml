@@ -60,6 +60,9 @@ services:
     # Tests get this path as E2E_FIXTURES_DIR.
     volumes:
       - ./fixtures:/e2e-fixtures:ro
+      # Keeps outgoing mail for the tests to read, e.g. password reset links
+      # (tests/Helpers/mail.php). Test environment only: it exposes the mail.
+      - ./mu-plugins/e2e-mail-catcher.php:/var/www/vhosts/localhost/html/wp-content/mu-plugins/e2e-mail-catcher.php:ro
 
   db:
     image: mariadb:12.0.2
