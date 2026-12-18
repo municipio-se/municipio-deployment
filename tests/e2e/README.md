@@ -14,18 +14,20 @@ tests/e2e/
 ├── environment/         Clean Docker environment (composer test:clean)
 │   ├── docker-compose.yml
 │   ├── fixtures/        Files mounted into the container, e.g. events.json
+│   ├── mu-plugins/      Mu-plugins mounted into the container (e2e-mail-catcher.php)
 │   ├── seed.php         Test data, runs once per network site
 │   └── test-clean.sh    Build, start, seed, test, tear down
 ├── patches/             Local fixes to dependencies
 └── tests/
     ├── Pest.php         Browser configuration
     ├── Helpers/         Shared helpers, loaded by Pest automatically
-    │   ├── site.php        siteUrl(), requireEnv(), waitUntil()
+    │   ├── site.php        siteUrl(), subsitePath(), requireEnv(), waitUntil()
     │   ├── admin.php       loginAsSuperadmin(), createPost(), createPage(), suspendAutosave()
     │   ├── blockEditor.php publishOnePage(), insertBlock(), waitForBlockContent(), saveInBlockEditor()
     │   ├── modularity.php  openModularityEditor(), openArchiveModulesEditor(), openPostTypeModulesEditor(), addTextModule(), ...
     │   ├── externalContent.php  setSchemaTypeForPostType(), setJsonImportSource(), syncExternalContent(), fixturePath(), ...
-    │   └── media.php       uploadMediaFile(), setFeaturedImage(), fetchImageInfo(), setInputFile(), localFixturePath(), ...
+    │   ├── media.php       uploadMediaFile(), setFeaturedImage(), fetchImageInfo(), setInputFile(), localFixturePath(), ...
+    │   └── mail.php        lastMailTo(), waitForMailTo(), passwordResetLink(), requireMailCatcher()
     ├── Fixtures/        Files the browser sends, e.g. uploads (localFixturePath())
     └── Browser/         Tests, one folder per area
         ├── Frontend/
@@ -80,7 +82,7 @@ Building needs an ACF Pro key. `ACF_PRO_KEY` is used if set; otherwise the key i
 
 After the stack is up, [`environment/seed.php`](environment/seed.php) runs once per network site through `wp eval-file`. Put test data and settings there, such as Modularity options, rather than setting them through the admin UI in tests. It only runs for `test:clean`, not against the dev container site.
 
-Besides Modularity options, the seed creates the `e2e-post-type` post type (through Municipio's custom post types option) with one post, "E2E Post", for the archive modules and post type modules tests. Tests refer to it as `E2E_POST_TYPE`. It also creates an empty `e2e-event` post type (`E2E_EVENT_POST_TYPE`) for the external content test, which connects it to the Event schema type and syncs it from `environment/fixtures/events.json`. It also sets Municipio's block editor option to "Only on template (onepage)", so pages with the One Page template open in the block editor and everything else in the classic editor, and turns off the block editor's welcome guide for the network admins. Tests that rely on seeded data fail against a site that wasn't seeded.
+Besides Modularity options, the seed creates the `e2e-post-type` post type (through Municipio's custom post types option) with one post, "E2E Post", for the archive modules and post type modules tests. Tests refer to it as `E2E_POST_TYPE`. It also creates an empty `e2e-event` post type (`E2E_EVENT_POST_TYPE`) for the external content test, which connects it to the Event schema type and syncs it from `environment/fixtures/events.json`. It also creates the `e2e-reset` user (`E2E_RESET_USER`), a subscriber on every site, for the password reset test, and gives the subsite the main site's `http` scheme: the `multi-network-urls` mu-plugin sets `https` on every new site, which the environment doesn't serve. It also sets Municipio's block editor option to "Only on template (onepage)", so pages with the One Page template open in the block editor and everything else in the classic editor, and turns off the block editor's welcome guide for the network admins. Tests that rely on seeded data fail against a site that wasn't seeded.
 
 `environment/fixtures/` is mounted read-only at `/e2e-fixtures` in the container, for files that WordPress reads from the server, such as JSON sources. Use `fixturePath('events.json')` to get a file's path as WordPress sees it. The events are dated far in the future, because the event archive hides past events.
 
@@ -91,7 +93,12 @@ The script sets these for Pest:
 | `E2E_BASE_URL` | `http://localhost:9090` (`E2E_PORT` changes the port) |
 | `E2E_SUBSITE_PATH` | `/subsite/`; tests that need it are skipped when it is unset |
 | `E2E_FIXTURES_DIR` | `/e2e-fixtures`, where `environment/fixtures/` is mounted in the container |
+| `E2E_MAIL_CATCHER` | `1`: the site keeps its mail for the tests; tests that need it are skipped when it is unset |
 | `E2E_ADMIN_USER` / `E2E_ADMIN_PASSWORD` | `superadmin` / `superadmin`, used both to install the site and to log in |
+
+### Mail
+
+The site sends no real mail here. [`environment/mu-plugins/e2e-mail-catcher.php`](environment/mu-plugins/e2e-mail-catcher.php) is mounted as a mu-plugin; it answers `wp_mail()` as sent and keeps the last 20 messages. Tests read the newest one to an address with `lastMailTo()` or `waitForMailTo()`, through `GET /wp-json/e2e/v1/mail?to=<address>`. Anyone who can reach the site can read that mail, password reset links included, so the plugin is only mounted by `environment/docker-compose.yml` and must never be part of the image. Tests that need it call `requireMailCatcher()` and are skipped unless `E2E_MAIL_CATCHER` is set.
 
 ## CI
 
