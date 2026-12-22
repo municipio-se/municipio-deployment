@@ -3771,12 +3771,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/Municipio.git",
-                "reference": "074a292535b2bfb3e5fad9bde4fce8842cc8d6b6"
+                "reference": "c5fd9f3ea80b5c7ef47bd8df60b31bff6767e221"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/Municipio/zipball/074a292535b2bfb3e5fad9bde4fce8842cc8d6b6",
-                "reference": "074a292535b2bfb3e5fad9bde4fce8842cc8d6b6",
+                "url": "https://api.github.com/repos/helsingborg-stad/Municipio/zipball/c5fd9f3ea80b5c7ef47bd8df60b31bff6767e221",
+                "reference": "c5fd9f3ea80b5c7ef47bd8df60b31bff6767e221",
                 "shasum": ""
             },
             "require": {
@@ -3881,8 +3881,8 @@
                 "issues": "https://github.com/helsingborg-stad/Municipio/issues",
                 "source": "https://github.com/helsingborg-stad/Municipio/tree/feat/cl-sl-migration"
             },
-            "time": "2026-12-22T08:59:57+00:00",
-            "published-time": "2026-12-22T09:00:12+00:00"
+            "time": "2026-12-22T09:39:38+00:00",
+            "published-time": "2026-12-22T09:40:40+00:00"
         },
         {
             "name": "helsingborg-stad/municipio-clone",
