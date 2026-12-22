@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: read
+  packages: read
 
 concurrency:
   group: e2e-browser-tests-${{ github.event.pull_request.number }}
@@ -47,6 +48,8 @@ jobs:
           load: true
           secrets: |
             "acf_pro_key=${{ secrets.ACF_PRO_KEY }}"
+            "npmrc=@helsingborg-stad:registry=https://npm.pkg.github.com
+            //npm.pkg.github.com/:_authToken=${{ secrets.GITHUB_TOKEN }}"
           cache-from: |
             type=gha,scope=e2e-linux-amd64
             type=gha,scope=municipio-linux-amd64
