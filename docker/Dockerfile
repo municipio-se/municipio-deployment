@@ -92,6 +92,7 @@ COPY . .
 # ext-imagick is only needed at runtime (the runtime image provides it), so it
 # is not installed here just to satisfy Composer's platform check.
 RUN --mount=type=secret,id=acf_pro_key,required=true \
+    --mount=type=secret,id=npmrc,target=/root/.npmrc \
     ACF_PRO_KEY="$(cat /run/secrets/acf_pro_key)" && \
     export COMPOSER_AUTH='{"http-basic": {"connect.advancedcustomfields.com": {"username": "'"$ACF_PRO_KEY"'", "password": "http://localhost"}}}' && \
     php composer-local-merge.php install --prefer-dist --no-progress --optimize-autoloader --classmap-authoritative --ignore-platform-req=ext-imagick && \

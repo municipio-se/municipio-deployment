@@ -150,6 +150,8 @@ jobs:
             municipio-se.run=${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
           secrets: |
             "acf_pro_key=${{ secrets.ACF_PRO_KEY }}"
+            "npmrc=@helsingborg-stad:registry=https://npm.pkg.github.com
+            //npm.pkg.github.com/:_authToken=${{ secrets.GITHUB_TOKEN }}"
           cache-from: type=gha,scope=municipio-${{ env.platform_slug }}
           cache-to: type=gha,mode=min,scope=municipio-${{ env.platform_slug }}
 
