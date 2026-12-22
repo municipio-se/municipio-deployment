@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "eae88c71b0e5ecb69849257c19395036",
+    "content-hash": "b5ef4950192b598ade7156d995e07e14",
     "packages": [
         {
             "name": "adbario/php-dot-notation",
@@ -2330,16 +2330,16 @@
         },
         {
             "name": "helsingborg-stad/broken-link-detector",
-            "version": "4.2.38",
+            "version": "4.2.40",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/broken-link-detector.git",
-                "reference": "54b1ed81003f559cefe72def967677a3b3d55ec5"
+                "reference": "41f056e6080b864d97bddfae97f1dd2462ef0a11"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/broken-link-detector/zipball/54b1ed81003f559cefe72def967677a3b3d55ec5",
-                "reference": "54b1ed81003f559cefe72def967677a3b3d55ec5",
+                "url": "https://api.github.com/repos/helsingborg-stad/broken-link-detector/zipball/41f056e6080b864d97bddfae97f1dd2462ef0a11",
+                "reference": "41f056e6080b864d97bddfae97f1dd2462ef0a11",
                 "shasum": ""
             },
             "require": {
@@ -2392,10 +2392,10 @@
             "description": "Detects broken links",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/broken-link-detector/issues",
-                "source": "https://github.com/helsingborg-stad/broken-link-detector/tree/4.2.38"
+                "source": "https://github.com/helsingborg-stad/broken-link-detector/tree/4.2.40"
             },
-            "time": "2026-12-14T07:37:58+00:00",
-            "published-time": "2026-12-14T07:38:04+00:00"
+            "time": "2026-12-21T14:46:41+00:00",
+            "published-time": "2026-12-21T14:46:46+00:00"
         },
         {
             "name": "helsingborg-stad/component-library",
@@ -2546,26 +2546,26 @@
         },
         {
             "name": "helsingborg-stad/customer-feedback",
-            "version": "4.3.2",
+            "version": "4.3.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/helsingborg-stad/Customer-feedback.git",
-                "reference": "68949a266bb0cf4a3150c2dd8cab261ede5bbbfe"
+                "reference": "88e0f6c0a1d5b5e849795f97f73c1d8005f49af3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/helsingborg-stad/Customer-feedback/zipball/68949a266bb0cf4a3150c2dd8cab261ede5bbbfe",
-                "reference": "68949a266bb0cf4a3150c2dd8cab261ede5bbbfe",
+                "url": "https://api.github.com/repos/helsingborg-stad/Customer-feedback/zipball/88e0f6c0a1d5b5e849795f97f73c1d8005f49af3",
+                "reference": "88e0f6c0a1d5b5e849795f97f73c1d8005f49af3",
                 "shasum": ""
             },
             "require": {
                 "helsingborg-stad/acf-export-manager": ">=1.0.0",
-                "helsingborg-stad/component-library": "^6.0.0",
                 "helsingborg-stad/wpservice": "^3.0",
                 "helsingborg-stad/wputilservice": "^0.3"
             },
             "require-dev": {
                 "carthage-software/mago": "^1.0.0-rc.3",
+                "helsingborg-stad/component-library": "^6.0.0",
                 "phpunit/phpunit": "^11.5"
             },
             "suggest": {
@@ -2590,10 +2590,10 @@
             "description": "This WordPress plugin adds a feedback form to the end of every page (or any other activated post type).",
             "support": {
                 "issues": "https://github.com/helsingborg-stad/Customer-feedback/issues",
-                "source": "https://github.com/helsingborg-stad/Customer-feedback/tree/4.3.2"
+                "source": "https://github.com/helsingborg-stad/Customer-feedback/tree/4.3.4"
             },
-            "time": "2026-12-18T11:57:53+00:00",
-            "published-time": "2026-12-18T11:57:59+00:00"
+            "time": "2026-12-21T14:46:39+00:00",
+            "published-time": "2026-12-21T14:47:18+00:00"
         },
         {
             "name": "helsingborg-stad/force-ssl",
